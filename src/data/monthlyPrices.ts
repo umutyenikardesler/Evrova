@@ -411,7 +411,7 @@ export const MONTHLY_PRICES: Record<string, Record<string, number>> = {
     'skoda-enyaq-coupe-e-rs-340-ps-4x4': 5650900,
     'skywell-et5-72-kwh-agustos': 1449000,
     'smart-1-proplus-66-kwh-agustos': 2050000,
-    'tesla-model-y': 2474985,
+    'tesla-model-y': 3229332,
     'tesla-model-y-performance-dort-ceker': 4966500,
     'tesla-model-y-premium-uzun-menzil-arkadan-cekis': 3906000,
     'tesla-model-y-premium-uzun-menzil-dort-ceker': 4620000,
