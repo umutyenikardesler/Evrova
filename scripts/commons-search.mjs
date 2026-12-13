@@ -1,7 +1,7 @@
 // Wikimedia Commons'ta serbest lisanslı görsel arar (haber görseli seçimi için).
 //   node scripts/commons-search.mjs "Tesla Supercharger" ["başka sorgu" ...]
 // Çıktı: dosya adı, boyut, lisans, yazar. En az 1200 px genişlikteki JPEG'ler listelenir.
-const UA = 'evrova-image-fetch/1.0 (umutyenikardesler@gmail.com)';
+const UA = `evrova-image-fetch/1.0${process.env.COMMONS_UA_CONTACT ? ` (${process.env.COMMONS_UA_CONTACT})` : ''}`;
 const strip = (h) => (h ?? '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
 for (const q of process.argv.slice(2)) {
   const u = 'https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&gsrsearch='

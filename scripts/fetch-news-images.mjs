@@ -16,7 +16,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import sharp from 'sharp';
 
-const UA = 'evrova-image-fetch/1.0 (umutyenikardesler@gmail.com)';
+const UA = `evrova-image-fetch/1.0${process.env.COMMONS_UA_CONTACT ? ` (${process.env.COMMONS_UA_CONTACT})` : ''}`;
 const DIR = 'assets/news';
 const CREDITS = `${DIR}/credits.json`;
 const OUT = 'src/data/newsImages.ts';

@@ -1,5 +1,469 @@
 [
   {
+    "id": "n65",
+    "cat": "battery",
+    "published": "2026-12-11",
+    "readMin": 2,
+    "source": {
+      "name": "electrive.com",
+      "url": "https://www.electrive.com/2026/12/11/researchers-increase-energy-density-of-solid-state-lithium-sulphur-batteries/"
+    },
+    "images": [
+      "All-solid lithium-sulfur battery (8977838852).jpg"
+    ],
+    "title": {
+      "tr": "Stanford ve SLAC'tan katı hal lityum-kükürt bataryada yüzde 25'lik enerji artışı",
+      "en": "Stanford and SLAC boost energy density of solid-state lithium-sulfur batteries by 25%"
+    },
+    "body": {
+      "tr": [
+        "Stanford Üniversitesi ve SLAC Ulusal Hızlandırıcı Laboratuvarı'ndan 19 kişilik bir araştırma ekibi, deneysel bir katı hal lityum-kükürt bataryasının kullanılabilir enerjisini, benzer araştırma yaklaşımlarına kıyasla yaklaşık yüzde 25 artırdı. Yukio Cho liderliğindeki ekibin bulguları 20 Kasım'da Nature Materials dergisinde yayımlandı. Kükürt, bugünün NMC katotlarında kullanılan nikel ve kobaltın yerini alıyor; her kükürt atomu iki lityum iyonuyla reaksiyona girebildiğinden ve kükürdün atom kütlesi düşük olduğundan teorik olarak yüksek gravimetrik enerji yoğunluğu vadediyor.",
+        "Ekip, katı hal lityum-kükürt katotlarının karmaşık mikro yapısının iyon ve elektron taşınmasını zorlaştırdığı sorununu iki adımda çözdü. Kükürdün oksijen ve nemle temas ettiğinde oluşan ince oksit tabakası, kükürt ile karbon arasındaki elektron akışını engelliyordu; malzeme 48 saat vakumda bekletilerek bu tabaka kaldırıldı ve malzeme havayla tekrar temas etmediği sürece yeniden oluşmadı. Ayrıca katot malzemesinin yüksek hızda öğütülmesi hem bileşenleri daha ince karıştırdı hem de kükürt-sülfit ara yüzeyinde iyon taşınmasına yardımcı olan bir kimyasal reaksiyonu tetikledi. Deneylerde kükürdün yaklaşık yüzde 90'ı şarj/deşarj reaksiyonlarında kullanılabildi; yaklaşık 60 dakikalık şarj hızında test edilen hücrelerin, endüstriyel koşullara ölçeklendiğinde hücre bazında yaklaşık 500 Wh/kg'a ulaşabileceği belirtiliyor. Cho, benzer katı hal lityum-kükürt bataryalar için bugüne kadar yayımlanmış en iyi değerin yaklaşık 400 Wh/kg olduğunu söylüyor.",
+        "Asıl engel çevrim ömrü: gerçekçi üretim ve kullanım koşullarında hücreler yaklaşık 500 çevrimden sonra kapasitelerinin yüzde 20'sini kaybediyor; günümüz lityum-iyon bataryaları ise benzer bir kayba ulaşmadan önce yaklaşık 2000 çevrim dayanabiliyor. Anot tarafında da iplik şeklinde lityum birikintilerinin iç kısa devrelere yol açabilmesi nedeniyle ayrı araştırmalara ihtiyaç var. Ekip bulgular için geçici bir ABD patent başvurusu yaptı ve teknolojiyi öncelikle elektrikli araçlarla birlikte drone ve küçük elektrikli uçaklar gibi ağırlığa duyarlı uygulamalarda hedefliyor."
+      ],
+      "en": [
+        "A 19-member research team from Stanford University and the SLAC National Accelerator Laboratory, led by scientist Yukio Cho, has raised the usable energy of an experimental solid-state lithium-sulfur battery by roughly 25% compared with similar research approaches, according to findings published in Nature Materials on November 20. Sulfur replaces the nickel and cobalt used in today's NMC cathodes; because each sulfur atom can react with two lithium ions and sulfur has a low atomic mass, the chemistry promises a high theoretical gravimetric energy density.",
+        "The team tackled a known problem: the complex microstructure of solid-state lithium-sulfur cathodes hampers ion and electron transport. A thin sulfur-oxide layer forms when sulfur is exposed to oxygen and moisture, blocking electron flow between sulfur and carbon; storing the material in a vacuum for 48 hours removes that layer, and it doesn't reform as long as the material isn't re-exposed to air. High-speed milling of the cathode material further mixes the components more finely and triggers a chemical reaction at the sulfur-sulfide interface that aids ion transport. In testing, about 90% of the sulfur was put to use in charge and discharge reactions; charged at a rate equivalent to roughly 60 minutes, the cells could reach around 500 Wh/kg at the cell level once scaled to industrial conditions. Cho says the best published figure for comparable solid-state lithium-sulfur batteries to date is about 400 Wh/kg.",
+        "Cycle life remains the main hurdle: under realistic production and operating conditions, the cells lose about 20% of their capacity after roughly 500 cycles, while today's lithium-ion batteries can reach about 2,000 cycles before a comparable loss. More work is also needed on the anode side, where filament-like lithium deposits can cause internal short circuits. The team has filed a provisional US patent application and is targeting electric vehicles as well as weight-sensitive uses such as drones and small electric aircraft."
+      ]
+    }
+  },
+  {
+    "id": "n66",
+    "cat": "battery",
+    "published": "2026-12-10",
+    "readMin": 2,
+    "source": {
+      "name": "electrive.com",
+      "url": "https://www.electrive.com/2026/12/10/cyberattack-on-lg-energy-solution-raises-questions-about-centralised-plant-control/"
+    },
+    "images": [
+      "18650 and 21700 lithium ion battery cell.jpg"
+    ],
+    "title": {
+      "tr": "LG Energy Solution'a siber saldırı, merkezi fabrika kontrolünü sorgulatıyor",
+      "en": "Cyberattack on LG Energy Solution raises questions about centralized plant control"
+    },
+    "body": {
+      "tr": [
+        "LG Energy Solution'ın 15 fabrikasından 13'ünde batarya üretimi yeniden başlarken, Endonezya ve Çin'deki tesislerde güvenlik kontrolleri sürüyor. Şirket 2023'ten bu yana Güney Kore'deki Ochang tesisini bir \"ana fabrika\" olarak kullanıyor; süreçler burada geliştirilip dijital olarak diğer tesislere aktarılıyor ve grup genelinde standartlaştırılıyor. Ochang'da fidye yazılımı şüphesi uyandıran şüpheli etkinlik fark edilince şirket birkaç saat içinde küresel ağını devre dışı bıraktı; bu adım saldırının yurt dışındaki bağlı şirketlere yayılmasını önledi, ancak tüm batarya üretimini durdurdu.",
+        "Ewha Kadın Üniversitesi İşletme Bölümü'nden Profesör Chae Sang-mi, Chosun gazetesine yaptığı açıklamada merkezi sistemlerin net bir saldırı noktası oluşturduğunu belirterek, konuma ve üretim hattına göre ağ segmentasyonu yapılan daha ayrık yapılar önerdi. Benzer \"ana fabrika\" modelleri sektörde yaygın: SK On araştırmayı Daejeon'da, üretimi Seosan'da yürütüyor; Samsung SDI pilot hatları ve katı hal batarya geçişini Suwon'daki ana tesisinden yönetiyor; VW'nin PowerCo'su bilgi birikimini Salzgitter'den Sagunt'a aktarıyor; Hyundai ise yeni Ulsan tesisini geliştirme ve bilgi aktarımı için kullanıyor.",
+        "Yetkililer ve LG Energy Solution veri sızıntısı olup olmadığını araştırıyor. Samsung Electronics, SK Hynix ve Hyundai Motor da kendi BT güvenliklerini gözden geçiriyor; uzmanlar 24 saat içinde koordineli kriz müdahalesi, daha güçlü çok faktörlü kimlik doğrulama ve operasyonel dayanıklılığa odaklanılmasını öneriyor."
+      ],
+      "en": [
+        "Battery production has resumed at 13 of LG Energy Solution's 15 plants, while security checks continue at its sites in Indonesia and China. Since 2023, the company has run its Ochang plant in South Korea as a \"mother factory,\" where processes are developed and then transferred digitally to other sites and standardized across the group. When suspicious activity suggesting a possible ransomware attack was detected at Ochang, the company disconnected its global network within hours — a move that kept the attack from spreading to overseas subsidiaries but halted all battery production.",
+        "Chae Sang-mi, a professor of business administration at Ewha Womans University, told the newspaper Chosun that centralized systems create a clear point of attack, and recommended more decoupled structures with network segmentation by location and production line. Similar \"mother factory\" models are common in the industry: SK On runs research in Daejeon and production in Seosan, Samsung SDI manages pilot lines and its solid-state rollout from a mother plant in Suwon, Volkswagen's PowerCo transfers know-how from Salzgitter to Sagunt, and Hyundai uses its new Ulsan plant for development and knowledge transfer.",
+        "Authorities and LG Energy Solution are investigating whether any data was leaked. Samsung Electronics, SK Hynix and Hyundai Motor are also reviewing their own IT security, and experts are calling for coordinated crisis response within 24 hours, stronger multi-factor authentication, and a greater focus on operational resilience."
+      ]
+    }
+  },
+  {
+    "id": "n67",
+    "cat": "charging",
+    "published": "2026-12-10",
+    "readMin": 2,
+    "source": {
+      "name": "electrive.com",
+      "url": "https://www.electrive.com/2026/12/10/byd-brings-flash-charging-to-norway/"
+    },
+    "images": [
+      "BYD Flash Charging in Guilin 3.jpg"
+    ],
+    "title": {
+      "tr": "BYD, Flash Charging teknolojisini Norveç'e getiriyor",
+      "en": "BYD brings Flash Charging technology to Norway"
+    },
+    "body": {
+      "tr": [
+        "Çinli otomotiv devi BYD, Norveçli şarj operatörü Kople ile anlaşma imzalayarak megavat sınıfı Flash Charging teknolojisini ülkenin seçili kamuya açık noktalarına getiriyor; şirket bunu Avrupa'da bir kamu şarj operatörüyle yaptığı ilk ortaklık olarak tanımlıyor. Tek bağlantıdan 1.500 kW'a kadar güç verebilen sistemin ilk durağı, Oslo'nun kuzeyinde Kolomoen yakınlarındaki E6 karayolu üzerindeki Innlandsporten dinlenme tesisi olacak; inşaat sürüyor ve birkaç hafta içinde hizmete girmesi bekleniyor. Kople, 7.500'den fazla kamuya açık şarj noktasıyla Norveç'in en büyük operatörlerinden biri; Cube Infrastructure Managers ve Ringerikskraft şirketi destekliyor.",
+        "BYD, kasım ayında Avusturya'da ilk Flash Charger'ını devreye almıştı ve bölgede 2027 sonuna kadar binlerce benzer istasyon kurmayı planladığını açıklamıştı. Norveç'in seçilme nedeni, ekim 2026 sonu itibarıyla ülkedeki yeni otomobil satışlarının yüzde 98'inin tamamen elektrikli araçlardan oluşması; BYD önümüzdeki aylarda başka Avrupa pazarlarında da benzer ortaklıklar kuracağını belirtiyor. Altyapı CCS2 ile uyumlu; tam güçten yararlanabilen modeller arasında Denza Z9GT, D9, Z ile BYD Atto 8 bulunuyor.",
+        "BYD'nin kendi verdiği rakamlara göre sistem, yüzde 10'dan yüzde 70'e şarjı 5 dakikada, yüzde 10'dan yüzde 97'ye şarjı ise 9 dakikada tamamlıyor (kalan yüzde 3'lük pay rejeneratif frenleme için ayrılıyor); -30°C'de yüzde 20'den yüzde 97'ye şarj ise 12 dakika sürüyor. Teknoloji, çok katmanlı katot, yapay zekâ ile optimize edilmiş elektrolit ve hızlı değişen anottan oluşan \"FlashPass\" sistemiyle donatılmış ikinci nesil Blade Battery'ye (LFP) dayanıyor; bu bileşenler iç direnci ve ısınmayı azaltıyor."
+      ],
+      "en": [
+        "Chinese automaker BYD has signed an agreement with Norwegian charging operator Kople to bring its megawatt-class Flash Charging technology to selected public sites in the country, calling it its first partnership with a public charging operator in Europe. The system can deliver up to 1,500 kW through a single connection; its first site will be the Innlandsporten rest stop on the E6 highway near Kolomoen, north of Oslo, where construction is underway and service is expected within a few weeks. Kople, one of Norway's largest charging operators with more than 7,500 public points, is backed by Cube Infrastructure Managers and Ringerikskraft.",
+        "BYD switched on its first Flash Charger in Austria in November and has said it plans thousands of similar stations across the region by the end of 2027. It chose Norway partly because fully electric vehicles made up 98% of new car sales there by the end of October 2026, and says further European partnerships will follow in the coming months. The infrastructure is CCS2-compatible, and models able to draw full power include the Denza Z9GT, D9 and Z, as well as the BYD Atto 8.",
+        "According to BYD's own figures, the system takes a vehicle from 10% to 70% charge in 5 minutes and from 10% to 97% in 9 minutes (with the remaining 3% reserved for regenerative braking), while a 20%-to-97% charge at -30°C takes 12 minutes. The technology relies on BYD's second-generation Blade Battery (LFP) paired with a \"FlashPass\" system — a multi-layer cathode, an AI-optimized electrolyte and a fast-swap anode — that together reduce internal resistance and heat buildup."
+      ]
+    }
+  },
+  {
+    "id": "n68",
+    "cat": "charging",
+    "published": "2026-12-12",
+    "readMin": 2,
+    "source": {
+      "name": "electrive.com",
+      "url": "https://www.electrive.com/2026/12/12/over-2500-charging-points-lidl-partners-with-iberdrola-and-bp-pulse/"
+    },
+    "images": [
+      "Lidl store in Pamplona.jpg"
+    ],
+    "title": {
+      "tr": "Lidl İspanya'da 2.500'den fazla şarj noktası için Iberdrola ve BP Pulse ile iş birliği yapıyor",
+      "en": "Lidl partners with Iberdrola and BP Pulse for over 2,500 charging points in Spain"
+    },
+    "body": {
+      "tr": [
+        "Lidl, İspanya'daki mağaza içi şarj ağını Iberdrola ve Iberdrola-BP Pulse ortak girişimiyle genişletiyor; hedef, ülkenin tüm özerk bölgelerinde 600'den fazla lokasyonda 2.500'den fazla şarj noktasına ulaşmak. Lidl'in İspanya'daki mağazalarında şu anda 600'den fazla şarj noktası bulunuyor; yeni istasyonların tamamı sertifikalı yenilenebilir elektrikle çalışacak. Noktaların yüzde 60'ı Iberdrola'nın işlettiği 50 kW'lık şarj cihazları (ortalama bir alışveriş süresinde yaklaşık 200 km menzil), yüzde 40'ı ise ortak girişimin işlettiği yüksek güçlü cihazlar (yaklaşık 400 km menzil) olacak; tüm noktalarda ayrıca 22 kW'lık bağlantılar da sunulacak.",
+        "Erişim Movilidad Iberdrola uygulaması üzerinden sağlanacak, ödeme ise Lidl Plus uygulamasına entegre Lidl Pay ile yapılacak. Lidl Plus üzerinden Iberdrola'ya geçen yeni müşteriler, ev hizmetleriyle birlikte yenilenebilir enerji tarifesi alacak ve 18 ay boyunca Lidl Plus hesaplarına yansıyan alışveriş kredisi kazanacak; Lidl Plus hesabını bağlayan mevcut Iberdrola müşterileri ise fatura enerji bedelinde yüzde 5'e varan indirim elde edecek.",
+        "Ortak girişimin Genel Müdürü Pablo Pirles, bu iş birliğinin İspanya genelinde günlük yaşam alanlarında yüksek güçte şarjı mümkün kılan bir sektör liderleri ittifakı olduğunu söyledi. Lidl İspanya Genişleme ve Gayrimenkul Genel Müdürü Albert Lavin, şirketin yüzde 100 yenilenebilir enerjiyle çalıştığını ve bu iş birliğinin şarj ağının yaygınlaşmasını hızlandıracağını belirtti; Iberdrola Energía España CEO'su David Martínez ise anlaşmanın İspanya'nın enerji bağımsızlığını ve elektrifikasyonunu desteklediğini, Lidl'i birçok aile için referans market olarak nitelendirdiğini söyledi."
+      ],
+      "en": [
+        "Lidl is expanding its in-store charging network in Spain through a partnership with Iberdrola and the Iberdrola-BP Pulse joint venture, aiming for more than 2,500 charging points at over 600 locations across all of Spain's autonomous communities. Lidl currently operates more than 600 charging points at its Spanish stores, and all new stations will run on certified renewable electricity. Sixty percent of the points will be 50 kW chargers operated by Iberdrola, adding roughly 200 km of range during an average shopping trip, while the remaining 40% will be higher-power units run by the joint venture, adding around 400 km of range; every site will also include 22 kW connections.",
+        "Access will go through the Movilidad Iberdrola app, with payment via Lidl Pay inside the Lidl Plus app. New customers who switch to Iberdrola through Lidl Plus will get a renewable energy tariff bundled with home services and earn shopping credit paid into their Lidl Plus account over 18 months, while existing Iberdrola customers who link their Lidl Plus account will get up to 5% off the energy portion of their bill.",
+        "Pablo Pirles, general director of the joint venture, called the deal an alliance of industry leaders that brings high-power charging into everyday settings across Spain. Albert Lavin, general director of expansion and real estate at Lidl Spain, said the company runs on 100% renewable energy and that the partnership would speed up its charging rollout, while Iberdrola Energía España CEO David Martínez said the deal supports Spain's energy independence and electrification, describing Lidl as a go-to supermarket for many families."
+      ]
+    }
+  },
+  {
+    "id": "n69",
+    "cat": "moto",
+    "published": "2026-12-11",
+    "readMin": 2,
+    "source": {
+      "name": "visordown.com",
+      "url": "https://visordown.com/news/livewire-files-bankruptcy-harley-davidson-steps-9m"
+    },
+    "images": [
+      "Harley Davidson LiveWire right noBG.jpg"
+    ],
+    "title": {
+      "tr": "LiveWire iflas başvurusunda bulundu, Harley-Davidson 9 milyon dolarlık acil finansmanla devreye girdi",
+      "en": "LiveWire files for bankruptcy as Harley-Davidson steps in with $9m emergency financing"
+    },
+    "body": {
+      "tr": [
+        "Harley-Davidson'ın çoğunluk hissesine sahip olduğu elektrikli motosiklet üreticisi LiveWire, ABD'de 9 Aralık'ta Bölüm 11 (Chapter 11) iflas koruması başvurusunda bulundu. Şirket geçen ay yatırımcılarına faaliyetlerini sürdürme konusunda ciddi şüphe duyduğunu bildirmişti. Bölüm 11, bir şirketin yeniden yapılanma veya varlık satışı sürecinde faaliyetine devam etmesine izin veriyor, ancak LiveWire'ın motosiklet üreticisi olarak ayakta kalacağının garantisi değil.",
+        "Hâlâ LiveWire'ın çoğunluk hissedarı olan Harley-Davidson, mahkeme gözetimindeki satış sürecinde şirkete 9 milyon dolara (yaklaşık 6,7 milyon sterlin) kadar acil durum finansmanı sağlayacak. Harley aynı zamanda belirli varlıklar için açılış teklifini veren alıcı konumunda; teklifi mevcut borçlara karşılık 25 milyon dolarlık kredi, ayrıca 2,5 milyon dolar nakit ödeme ve bazı yükümlülüklerin üstlenilmesini içeriyor. Harley, mevcut LiveWire motosikletleri için garanti, geri çağırma ve onarım desteğini de toplamda 10 milyon dolarla sınırlı olacak şekilde üstlenecek. Teklif kapsamındaki devralma seçili fikri mülkiyet, yazılım, stok ve sözleşmeleri kapsıyor, ancak STACYC ve LiveWire Labs bu anlaşmanın dışında tutuluyor.",
+        "LiveWire tüm varlıklar için rakip teklif almaya açık; ilk tekliflerin 25 Ocak 2027'ye kadar verilmesi, yeterli sayıda rakip teklif gelmesi halinde ise 28 Ocak'ta açık artırma yapılması planlanıyor. STACYC marka elektrikli denge bisikletleri siparişleri almaya ve göndermeye devam ediyor, ancak LiveWire'ın elektrikli motosiklet işinin geleceği çok daha belirsiz görünüyor."
+      ],
+      "en": [
+        "LiveWire, the electric motorcycle maker majority-owned by Harley-Davidson, filed for Chapter 11 bankruptcy protection in the US on December 9. The company had warned investors last month that it had substantial doubt about its ability to keep operating. Chapter 11 lets a company continue operating while it restructures or sells assets, but it doesn't guarantee LiveWire will survive as a motorcycle manufacturer.",
+        "Harley-Davidson, which remains LiveWire's majority shareholder, will provide up to $9 million (about £6.7 million) in emergency debtor-in-possession financing during the court-supervised sale process. Harley is also acting as the stalking-horse bidder for certain assets, with a proposed deal worth a $25 million credit against existing debts plus a further $2.5 million cash payment and the assumption of certain liabilities. Harley would additionally provide warranty, recall and repair support for existing LiveWire motorcycles, capped at $10 million overall. The proposed purchase covers selected intellectual property, software, inventory and contracts, but excludes STACYC and LiveWire Labs.",
+        "LiveWire is inviting competing bids for all of its assets, with initial offers due by January 25, 2027, and an auction set for January 28 if qualifying rival bids come in. STACYC, the brand's electric balance-bike line, continues taking and shipping orders, but the future of LiveWire's electric motorcycle business looks far less certain."
+      ]
+    }
+  },
+  {
+    "id": "n70",
+    "cat": "software",
+    "published": "2026-12-10",
+    "readMin": 2,
+    "source": {
+      "name": "electrive.com",
+      "url": "https://www.electrive.com/2026/12/10/rivian-unveils-d2-robotaxi-for-uber/"
+    },
+    "images": [
+      "RivianR2.jpg"
+    ],
+    "title": {
+      "tr": "Rivian, Uber için D2 robotaksi prototipini tanıttı",
+      "en": "Rivian unveils D2 robotaxi prototype for Uber"
+    },
+    "body": {
+      "tr": [
+        "Rivian, Çarşamba günü Palo Alto'da düzenlediği \"Autonomy & AI Day\" etkinliğinde, R2 SUV tabanlı D2 robotaksi prototipini tanıttı. Mart 2026'da duyurulan Uber ortaklığı kapsamında, San Francisco ve Miami'de 2028'de başlayıp zamanla 25 şehre yayılması planlanan, toplamda 50 bine kadar otonom elektrikli araçtan oluşacak bir filo hedefleniyor. Araçta renk değiştirebilen ön ve arka ışık şeritleri, yolcunun baş harflerini ve Uber logosunu gösteren saydam arka yan cam ekranları bulunuyor; LiDAR ise ayrı bir çatı sensörü yerine ön cam üstünde çatı yapısının içine yerleştirilmiş.",
+        "Dört kapı da elektrikli kapanıyor; bir yolcu kapıyı açık bırakırsa araç kapıyı kendisi kapatabiliyor, kapılar iç ekranlardan veya Uber uygulamasından da kapatılabiliyor (açma işlemi hâlâ elle yapılıyor). İç mekânda daha dayanıklı koltuk, kapı ve gösterge paneli malzemeleri kullanılmış; torpido gözleri ve bazı cepler kaldırılmış, orta konsol sabit kol dayama ve açık depolama alanıyla yeniden tasarlanmış. Çıkarılabilir bardaklıklar temizliği kolaylaştırırken, iç kameralar her yolculuktan sonra unutulan eşyaları kontrol ediyor. Uber ile birlikte geliştirilen arka yolcu dokunmatik ekranı iklimlendirme kontrolü, yapay zekâ sesli asistan ve telefon müzik bağlantısı sunuyor.",
+        "Sistemin temelinde, filo kameralarından ve radar verilerinden eğitilen Büyük Sürüş Modeli (LDM) ile Rivian'ın kendi RAP1 yapay zekâ çipinin güç verdiği, 1.600 TOPS'a kadar kapasiteli üçüncü nesil Autonomy Compute Module yer alıyor; araç 11 kamera, 5 radar ve 1 LiDAR ile donatılmış. Uber anlaşmasındaki ikinci kilometre taşının geçilmesi, Uber'den ilave 250 milyon dolarlık yatırımı tetikliyor; Uber'in ilk yatırımı 300 milyon dolardı ve şirket, gelecekteki kilometre taşlarına bağlı olarak 2031'e kadar Rivian'a toplam 1,25 milyar dolara kadar yatırım yapmayı planlıyor. İlk aşamada 10 bin robotaksi hedefleniyor; Uber'in 2030'dan itibaren 40 bin adede kadar ek araç alma opsiyonu bulunuyor."
+      ],
+      "en": [
+        "Rivian unveiled its D2 robotaxi prototype, based on the R2 SUV, at its \"Autonomy & AI Day\" event in Palo Alto on Wednesday. The vehicle is part of the Uber partnership announced in March 2026, which envisions a fleet of up to 50,000 autonomous EVs, starting in San Francisco and Miami in 2028 before expanding to 25 cities over time. The D2 features front and rear light strips that can change color and transparent rear side-window displays that show a passenger's initials alongside the Uber logo at pickup; its LiDAR sits above the windshield, built into the roof structure rather than mounted as a separate sensor.",
+        "All four doors close electrically — if a passenger leaves one open, the car can close it itself, and doors can also be shut from the interior displays or the Uber app, though opening remains manual. Inside, more durable materials cover the seats, doors and dashboard; the glove compartments and several storage pockets have been removed, and the center console has been redesigned with a fixed armrest and open storage. Removable cup holders make cleaning easier, while interior cameras check for items left behind after each trip. A rear-passenger touchscreen co-developed with Uber handles climate control, an AI voice assistant and phone-based music playback.",
+        "The system runs on a Large Driving Model trained on fleet camera and radar data, powered by Rivian's own RAP1 AI chip inside a third-generation Autonomy Compute Module rated at up to 1,600 TOPS; the vehicle carries 11 cameras, 5 radar sensors and 1 LiDAR unit. Clearing the second milestone in the Uber agreement triggers a further $250 million investment from Uber, which had already put in $300 million and plans to invest up to $1.25 billion in Rivian by 2031 as further milestones are met. The first phase targets 10,000 robotaxis, with Uber holding an option from 2030 to add up to 40,000 more vehicles."
+      ]
+    }
+  },
+  {
+    "id": "n71",
+    "cat": "commercial",
+    "published": "2026-12-10",
+    "readMin": 2,
+    "source": {
+      "name": "electrive.com",
+      "url": "https://www.electrive.com/2026/12/10/vietnam-tmt-group-and-grab-partner-to-deploy-5000-electric-taxis/"
+    },
+    "images": [
+      "Wuling Hongguang Mini EV 20210207.jpg"
+    ],
+    "title": {
+      "tr": "Vietnam'da TMT Group ve Grab, 5.000 elektrikli taksi için iş birliği yapıyor",
+      "en": "Vietnam: TMT Group and Grab partner to roll out 5,000 electric taxis"
+    },
+    "body": {
+      "tr": [
+        "Vietnamlı TMT Group ile Singapur merkezli mobilite platformu Grab, şirketin Hanoi'deki merkezinde bir mutabakat anlaşması imzaladı. TMT, Wuling marka elektrikli araçları, satış sonrası hizmeti ve şarj altyapısını sağlarken, Grab bu araçları kendi sürücü ağıyla buluşturacak; hedef, önümüzdeki yılın sonuna kadar Grab platformunda toplam 5.000 elektrikli aracın çalışır hale gelmesi. TMT, 2023'ten bu yana Vietnam'da SAIC-GM-Wuling elektrikli araçlarını üretme, montaj ve satma konusunda münhasır haklara sahip; Mini EV Macaron mikro otomobili, Bingo küçük hatchback, Grango kompakt MPV ve Darion büyük MPV olmak üzere dört model pazarlıyor.",
+        "TMT'nin şarj yan kuruluşu TMT-Egreen, şarj ağını açık bir API üzerinden Grab Sürücü uygulamasına entegre edecek; Grab sürücüleri seçili DC hızlı şarj noktalarına öncelikli erişim kazanacak. KDV hariç kWh başına tarife, düşük talep saatlerinde 3.651 dong (0,13 avro), normal saatlerde 4.984 dong (0,18 avro), yoğun saatlerde ise 7.436 dong (0,26 avro) olarak belirlendi. TMT-Egreen, Grab sürücülerinin platforma kazandırdığı ve hizmete soktuğu her 20 Wuling elektrikli araç için bir adet 60 kW'lık DC hızlı şarj cihazı kuracak.",
+        "Grab, içten yanmalı araçtan elektrikliye geçen sürücülerin enerji ve bakım maliyetlerinden tasarruf ederek kazançlarını artırmasını bekliyor. İki şirket ayrıca Hanoi'deki Noi Bai ve Ho Chi Minh Kenti'ndeki Tan Son Nhat havalimanları dahil olmak üzere elektrikli yolcu servis aracı pilot uygulaması da planlıyor."
+      ],
+      "en": [
+        "Vietnamese company TMT Group and Singapore-based mobility platform Grab signed a memorandum of understanding at TMT's headquarters in Hanoi. TMT will supply Wuling-brand electric vehicles, after-sales service and charging infrastructure, while Grab connects those vehicles with its driver network; the goal is to have all 5,000 EVs running on the Grab platform by the end of next year. TMT has held exclusive rights to manufacture, assemble and sell SAIC-GM-Wuling EVs in Vietnam since 2023, and currently markets four models: the Mini EV Macaron microcar, the Bingo small hatchback, the Grango compact MPV and the Darion large MPV.",
+        "TMT-Egreen, TMT's charging subsidiary, will integrate its charging network into the Grab Driver app through an open API, giving Grab drivers priority access to select DC fast chargers. Tariffs, excluding VAT, are set at 3,651 dong (€0.13) per kWh off-peak, 4,984 dong (€0.18) at normal times and 7,436 dong (€0.26) during peak hours. TMT-Egreen will install one 60 kW DC fast charger for every 20 Wuling EVs that Grab drivers buy and put into service on the platform.",
+        "Grab expects drivers switching from combustion vehicles to electric ones to save on energy and maintenance costs, boosting their earnings. The two companies are also planning a pilot for an electric passenger shuttle service at airports, including Noi Bai in Hanoi and Tan Son Nhat in Ho Chi Minh City."
+      ]
+    }
+  },
+  {
+    "id": "n72",
+    "cat": "commercial",
+    "published": "2026-12-11",
+    "readMin": 2,
+    "source": {
+      "name": "electrive.com",
+      "url": "https://www.electrive.com/2026/12/11/india-switch-mobility-secures-an-order-for-593-electric-buses/"
+    },
+    "images": [
+      "TGSRTC Electric Express Bus 1.jpg"
+    ],
+    "title": {
+      "tr": "Hindistan'da Switch Mobility'ye 593 elektrikli otobüs siparişi",
+      "en": "India: Switch Mobility secures order for 593 electric buses"
+    },
+    "body": {
+      "tr": [
+        "Hinduja Group'un bir parçası olan Switch Mobility, Telangana eyaletindeki Hyderabad merkezli Sai Green Projects'ten 593 elektrikli otobüs siparişi aldı. Otobüsler, Hindistan Konut ve Kentsel İşler Bakanlığı'nın PM E-Bus Sewa programının üçüncü ihalesi çerçevesinde teslim edilecek; CESL (Convergence Energy Services), Sai Green'e dört eyalet ve bir birlik bölgesinde toplam 1.236 standart tabanlı klimalı elektrikli otobüs tedarik etmesi, işletmesi ve bakımını yapması için 12 yıllık sözleşmeler vermişti. Switch'in alacağı 593 otobüs, bu sözleşmenin Andhra Pradesh ve Kerala ayaklarını karşılayacak.",
+        "Sipariş, temmuz ayında Prawaas 5.0 etkinliğinde tanıtılan dokuz metrelik EiV9 modelinden 313 adet ve 12 metrelik EiV12 modelinden 280 adet içeriyor; Sai Green, her iki modelin standart tabanlı klimalı versiyonunu alacak. EiV9, 213 kW motor, 183 kWh veya 284 kWh batarya seçenekleri ve şarj başına 200 km'den fazla menzil sunuyor; ön ve arka hava süspansiyonu ile koltuk başına USB şarj girişi de bulunuyor.",
+        "Switch Mobility CEO'su Ganesh Mani, EiV9 ve EiV12 otobüslerinin operatörler için yüksek çalışma süresi, üstün yolcu konforu ve rekabetçi toplam sahip olma maliyeti sunacak şekilde tasarlandığını söyledi. Şirket şimdiye kadar 3.000'den fazla elektrikli otobüs ve 3.000'den fazla elektrikli hafif ticari araç teslim etti; Mani, Press Trust of India'ya verdiği demeçte, şirketin ürün geliştirme ve genişlemeye 5 milyar rupi (yaklaşık 49,7 milyon avro) yatırım yapmayı ve önümüzdeki yıl altı ila yedi yeni model piyasaya sürmeyi planladığını belirtti."
+      ],
+      "en": [
+        "Switch Mobility, part of the Hinduja Group, has secured an order for 593 electric buses from Sai Green Projects, a company based in Hyderabad, Telangana. The buses will be delivered under the third tender round of India's PM E-Bus Sewa scheme, run by the Ministry of Housing and Urban Affairs; CESL (Convergence Energy Services) had awarded Sai Green 12-year contracts to supply, operate and maintain a total of 1,236 standard-floor air-conditioned electric buses across four states and one union territory. Switch's 593 buses will cover the Andhra Pradesh and Kerala portions of that contract.",
+        "The order comprises 313 units of the nine-metre EiV9, unveiled at the Prawaas 5.0 event in July, and 280 units of the twelve-metre EiV12; Sai Green will take the standard-floor air-conditioned version of both models. The EiV9 is built around a 213 kW motor with 183 kWh or 284 kWh battery options and more than 200 km of range per charge, and comes with front and rear air suspension plus a USB charging port at every seat.",
+        "Switch Mobility CEO Ganesh Mani said the EiV9 and EiV12 buses were engineered to deliver high uptime, superior passenger comfort and a competitive total cost of ownership for operators. The company has delivered more than 3,000 electric buses and over 3,000 electric light commercial vehicles to date; in comments to the Press Trust of India, Mani said Switch plans to invest 5 billion rupees (about €49.7 million) in product development and expansion, and will launch six to seven new models next year."
+      ]
+    }
+  },
+  {
+    "id": "n57",
+    "cat": "battery",
+    "published": "2026-11-16",
+    "readMin": 2,
+    "source": {
+      "name": "electrive.com",
+      "url": "https://www.electrive.com/2026/11/16/bmw-opens-battery-assembly-plant-for-the-new-ix5/"
+    },
+    "images": [
+      "BMW IX 3.jpg"
+    ],
+    "title": {
+      "tr": "BMW, ABD'de yeni iX5 için batarya montaj tesisini açtı",
+      "en": "BMW opens US battery assembly plant for the new iX5"
+    },
+    "body": {
+      "tr": [
+        "BMW, ABD'nin Güney Carolina eyaletindeki Woodruff'ta yeni iX5 modeli için altıncı nesil (Gen6) yüksek voltaj bataryalarının üretildiği montaj tesisini resmi olarak açtı ve seri üretime başladı. Tesis için hazırlıklar 2023 yazında başlamış, haziran 2023'te temel atılmış, 2024 sonbaharında ekipman kurulumu tamamlanmış ve 2025 yazında ön seri test üretimine geçilmişti.",
+        "Yeni bataryalar, modül kullanmadan doğrudan paket gövdesine yerleştirilen büyük silindirik hücrelerden (46120 tipi) oluşuyor; bu hücrelerin AESC tarafından tedarik edildiği bildiriliyor. 141 kWh'lik bu bataryalar, haziran 2026'da tanıtılan tamamen elektrikli ilk X5 modeli iX5'te kullanılacak. Woodruff, BMW'nin Gen6 bataryaları seri üretime geçiren Debrecen (Macaristan), Irlbach-Straßkirchen (Almanya) ve Shenyang'ın (Çin) ardından dördüncü tesisi oldu; hatta 300'den fazla çalışan ve 250 robot, üretim verilerini analiz eden yapay zekâ araçlarıyla birlikte çalışıyor.",
+        "BMW Üretimden Sorumlu Yönetim Kurulu Üyesi Raymond Wittmann, 2030'a kadar komşu Spartanburg fabrikasında en az altı tamamen elektrikli modelin üretileceğini ve Woodruff'un bunun temelini oluşturduğunu söyledi; Spartanburg'u şirketin küresel üretim ağındaki en büyük tesis olarak tanımladı. Woodruff, BMW'nin Spartanburg bölgesindeki elektrikli mobiliteye yönelik yaklaşık 1,7 milyar dolarlık yatırım planının bir parçası."
+      ],
+      "en": [
+        "BMW has officially opened its battery assembly plant in Woodruff, South Carolina, and started series production of sixth-generation (Gen6) high-voltage batteries for the new iX5. Preparations began in summer 2023, with a groundbreaking in June 2023, equipment installation completed by autumn 2024, and pre-series test production starting in summer 2025.",
+        "The new batteries use large cylindrical 46120-type cells, reportedly supplied by AESC, placed directly into the pack housing without modules. The 141 kWh battery will power BMW's first fully electric X5, the iX5, unveiled in June 2026. Woodruff becomes BMW's fourth site to produce Gen6 batteries in series, after Debrecen (Hungary), Irlbach-Straßkirchen (Germany) and Shenyang (China); more than 300 employees and 250 robots work alongside AI tools that analyze production data there.",
+        "Raymond Wittmann, BMW's board member for production, said at least six fully electric models will be built at the neighboring Spartanburg plant by 2030, calling Woodruff the foundation for that and describing Spartanburg as the largest plant in BMW's global network. Woodruff is part of a roughly $1.7 billion investment BMW has committed to electric mobility in the Spartanburg area."
+      ]
+    }
+  },
+  {
+    "id": "n58",
+    "cat": "battery",
+    "published": "2026-11-16",
+    "readMin": 2,
+    "source": {
+      "name": "electrive.com",
+      "url": "https://www.electrive.com/2026/11/16/us-researchers-identify-electrode-drying-risk-during-fast-charging/"
+    },
+    "images": [
+      "Prototype battery testing (5113771331).jpg"
+    ],
+    "title": {
+      "tr": "Maryland Üniversitesi'nden araştırma: hızlı şarjda pozitif elektrot kuruyor",
+      "en": "University of Maryland research: fast charging can dry out the positive electrode"
+    },
+    "body": {
+      "tr": [
+        "Maryland Üniversitesi'ndeki araştırmacılar, lityum iyonların bataryanın pozitif ve negatif elektrotları arasında hareket ederken yanlarında çözücü molekülleri de taşıdığını; hızlı şarjda bu çözücünün pozitif elektrota yeterince hızlı geri dönemediğini ve elektrotun kuruyarak şarjı yavaşlattığını buldu. Kimyacıların \"elektro-ozmotik sürüklenme\" dediği ve daha önce esas olarak yakıt hücrelerinde gözlenen bu etkinin lityum-iyon bataryalardaki rolü, Science dergisinde yayımlanan çalışmaya göre şimdiye kadar göz ardı edilmişti.",
+        "Ekip, çözücü moleküllerine flor içeren kimyasal gruplar ekleyerek çözücü ile lityum iyonları arasındaki çekimi azalttı; bu sayede çözücünün pozitif elektrota daha kolay geri dönmesini sağladı. 4 Ah'lik bir pouch hücresinde test edilen bu yeni elektrolitle bataryanın yüzde 80'e 12,8 dakikada, yüzde 90'a ise 14,7 dakikada şarj edilebildiği belirtildi.",
+        "Araştırmacılar, şarj süresini 10 dakikanın altına indirmeyi hedeflediklerini ve bu florlu çözücüyü, her iki elektrotu hızlı şarjın yükünden korumak üzere geliştirdikleri \"adaptif elektrolit\" yaklaşımıyla birleştirmeyi planladıklarını açıkladı."
+      ],
+      "en": [
+        "Researchers at the University of Maryland found that lithium ions drag solvent molecules along with them as they move between a battery's electrodes, and that during fast charging this solvent can't flow back to the positive electrode quickly enough, drying it out and slowing the charge. The study, published in the journal Science, says this effect — known among chemists as \"electro-osmotic drag\" and previously studied mainly in fuel cells — had been largely overlooked in lithium-ion batteries until now.",
+        "The team added fluorine-containing chemical groups to the solvent molecules, weakening their attraction to lithium ions so the solvent could flow back to the positive electrode more easily. Tested in a 4 Ah pouch cell, the new electrolyte let the cell reach 80% charge in 12.8 minutes and 90% in 14.7 minutes.",
+        "The researchers say they're aiming to cut charging time below ten minutes, and plan to pair the fluorinated solvent with a separate \"adaptive electrolyte\" they developed, designed to shield both electrodes from the stress of fast charging."
+      ]
+    }
+  },
+  {
+    "id": "n59",
+    "cat": "charging",
+    "published": "2026-11-12",
+    "readMin": 2,
+    "source": {
+      "name": "electrive.com",
+      "url": "https://www.electrive.com/2026/11/12/smatrics-enbw-deploys-first-xcharge-charger-with-480-kw-in-austria/"
+    },
+    "images": [
+      "Charging station at Kasernenstraße 13a, Eisenstadt, Burgenland, Austria-station PNr°0517.jpg"
+    ],
+    "title": {
+      "tr": "Smatrics EnBW, Avusturya'da ilk 480 kW'lık XCharge şarj cihazını devreye aldı",
+      "en": "Smatrics EnBW deploys Austria's first 480 kW XCharge charger"
+    },
+    "body": {
+      "tr": [
+        "Avusturya-Alman ortak girişimi Smatrics EnBW, Viyana'nın Liesing semtindeki bir Billa Plus süpermarketinin önünde sekiz şarj noktasından oluşan yeni bir hızlı şarj istasyonu açtı. İstasyon, XCharge'ın haziran 2026'da tanıttığı ve gücü önceki nesile göre 400 kW'tan 480 kW'a çıkarılan yeni C7 serisi cihazları Avusturya'da ilk kullanan tesis oldu.",
+        "Şirkete göre uygun koşullarda 20 dakikada araca bağlı olarak 640 km'ye kadar menzil eklenebiliyor; her kolonda aynı anda iki araç şarj olabiliyor ve güç bu iki araç arasında dinamik olarak paylaştırılıyor. C7 cihazları ayrıca uyarlanabilir termal yönetim, entegre kablo yönetimi, OCPP 2.0.1 desteği ve ISO 15118 standardında Plug & Charge özelliği sunuyor.",
+        "XCharge ile EnBW arasındaki iş birliği, önce on cihazlık bir saha testiyle başlamış ve 20 bini aşkın şarj oturumu kaydedilmişti; 2026 başında taraflar uzun vadeli bir çerçeve anlaşması imzalamıştı. EnBW, yıl sonuna kadar iki haneli sayıda ek hızlı şarj parkını bu teknolojiyle donatmayı planlıyor; Smatrics EnBW de Avusturya ağında daha fazla C7 istasyonu açmayı hedefliyor, ortak girişim bu yıl ülke genelinde 250 yeni hızlı şarj noktası eklemeyi planlıyor."
+      ],
+      "en": [
+        "Austrian-German joint venture Smatrics EnBW has opened a new fast-charging site with eight charging points outside a Billa Plus supermarket in Vienna's Liesing district. It's the first site in Austria to use XCharge's new C7-generation hardware, unveiled in June 2026, which raised peak output from 400 kW to 480 kW.",
+        "The operator says that, depending on the vehicle, up to 640 km of range can be added in 20 minutes under good conditions; two cars can charge at one column simultaneously, with power shared dynamically between them. The C7 units also add adaptive thermal management, integrated cable management, OCPP 2.0.1 support and Plug & Charge under the ISO 15118 standard.",
+        "XCharge and EnBW's partnership began with a ten-unit field trial that logged more than 20,000 charging sessions, and the two signed a long-term framework agreement in early 2026. EnBW plans to equip a double-digit number of additional fast-charging parks with the technology by the end of 2026, while Smatrics EnBW is aiming for more C7 sites in Austria as part of a plan to add 250 new fast-charging points across the country this year."
+      ]
+    }
+  },
+  {
+    "id": "n60",
+    "cat": "moto",
+    "published": "2026-11-16",
+    "readMin": 2,
+    "source": {
+      "name": "visordown.com",
+      "url": "https://visordown.com/news/stark-future-becomes-europes-first-electric-motorcycle-unicorn-eu12bn-valuation"
+    },
+    "images": [
+      "Stark Future - VARG.jpg"
+    ],
+    "title": {
+      "tr": "Stark Future, 1,2 milyar euroluk değerlemeyle Avrupa'nın ilk elektrikli motosiklet \"unicorn\"u oldu",
+      "en": "Stark Future becomes Europe's first electric-motorcycle 'unicorn' at €1.2bn valuation"
+    },
+    "body": {
+      "tr": [
+        "Barselona merkezli elektrikli motosiklet üreticisi Stark Future, 150 milyon euroyu aşan bir finansman turuyla 1,2 milyar euro değerlemeye ulaştı; şirket bunu bir Avrupalı elektrikli motosiklet üreticisine yapılan en büyük yatırım olarak tanımlıyor. Yatırıma İngiliz fon Highland Europe liderlik ederken, Morgan Stanley Investment Management'ın iklim odaklı 1GT stratejisi ve İspanyol Axon Partners Group de tura katıldı; şirket mevcut yatırımcılarla birlikte ikinci bir kapanışta birkaç yatırımcıya daha yer açtığını belirtti.",
+        "Şirket, yalnızca üç yıl önce müşterilere satış yapmaya başlayan VARG serisi elektrikli motokros, enduro ve supermoto motosikletleriyle tanınıyor; Barselona yakınlarındaki 20 bin metrekarelik tesiste üretim, mühendislik ve geliştirmeyi kendi bünyesinde yürütüyor. Stark'a göre VARG enduro modeli dünya çapında kategorisinde en çok satan motosiklet; Almanya'da ilk yılında enduro pazarının yaklaşık yarısını, Fransa ve İtalya'da ise pazar liderliğini ele geçirdi, ABD de artık satış hacmiyle en büyük pazarı durumunda.",
+        "Kurucu ve CEO Anton Wass, şirketin altı yıl önce elektriğin bir taviz değil daha iyi bir makine olabileceği inancıyla kurulduğunu söyledi. Stark, yaklaşık 3 milyar euroluk küresel off-road motosiklet pazarının üç yılda yüzde 5'ini ele geçirdiğini tahmin ediyor; yeni fonu uluslararası büyüme ve yeni elektrikli motosiklet platformları geliştirmek, ayrıca değerini 90 milyar euro olarak gördüğü diğer motosiklet kategorilerine açılmak için kullanmayı planlıyor."
+      ],
+      "en": [
+        "Barcelona-based electric motorcycle maker Stark Future has raised more than €150 million in a funding round that values the company at €1.2 billion, which it calls the largest investment ever made in a European electric-motorcycle maker. The round was led by UK investment firm Highland Europe, with participation from Morgan Stanley Investment Management's climate-focused 1GT strategy and Spain's Axon Partners Group; the company says it's leaving room for a few more investors in a second closing alongside existing shareholders.",
+        "Stark only began selling bikes to customers three years ago, building its VARG line of electric motocross, enduro and supermoto machines in-house — production, engineering and development included — at a 20,000 square-metre facility outside Barcelona. The company says its VARG enduro model is the best-selling bike in its category worldwide, captured roughly half of Germany's enduro market in its first year on sale, topped the market in France and Italy, and now sells more units in the US than anywhere else.",
+        "Founder and CEO Anton Wass said the company started six years ago on the belief that an electric motorcycle could be better, not just a compromise. Stark estimates it has captured about 5% of the roughly €3 billion global off-road motorcycle market in three years, and plans to use the new funding for international expansion, new electric-motorcycle platforms, and a push into other motorcycle categories it values at around €90 billion."
+      ]
+    }
+  },
+  {
+    "id": "n61",
+    "cat": "moto",
+    "published": "2026-11-12",
+    "readMin": 2,
+    "source": {
+      "name": "newatlas.com",
+      "url": "https://newatlas.com/motorcycles/emotiv-two-speed-transmission/"
+    },
+    "images": [
+      "Can-Am electric motorcycle EICMA 2024.jpg"
+    ],
+    "title": {
+      "tr": "Elektrikli motosikletlere kesintisiz vites değişimi: E-Motiv'in iki kademeli şanzımanı",
+      "en": "Seamless gear shifts for electric motorcycles: E-Motiv's two-speed transmission"
+    },
+    "body": {
+      "tr": [
+        "İngiliz mühendislik şirketi E-Motiv Shift Systems, EICMA 2026'da elektrikli motosikletler için güç kesintisi olmadan vites değiştiren iki kademeli bir şanzıman tanıttı. Sistem, yaklaşık 25 yıl önce içten yanmalı araçlar için geliştirilen Zeroshift teknolojisine dayanıyor; bu teknoloji 2015'te Aprilia'nın MotoGP takımına taşınmış ve E-Motiv'e göre 2026 İngiltere Grand Prix'sindeki 1-2-3 sonucu dahil 30'dan fazla podyum kazandırmıştı.",
+        "Zeroshift prensibinde özel tasarlanmış dişli halkaları, ikinci vites yük almadan önce devreye girdiği için klasik vites değişimlerindeki küçük güç kesintisini ortadan kaldırıyor. E-Motiv, üreticilerin şanzımanı ve vites değişim karakterini farklı motosikletlere göre uyarlayabileceğini, örneğin turing motosikletlerinde daha yumuşak, performans motosikletlerinde daha keskin tepkiler sunulabileceğini belirtiyor. Elektrikli motosikletlerin çoğu, motorun geniş tork aralığına güvenerek tek viteste çalışıyor; iki kademeli bir sistem motoru optimum çalışma aralığına yaklaştırarak düşük hızda daha güçlü ivmelenme, yüksek hızda ise daha verimli seyir sunabiliyor.",
+        "Proje, İngiltere hükümetinin Innovate UK Design and Build programından yaklaşık 1 milyon sterlin (yaklaşık 1,34 milyon dolar) hibe aldı; BSA, Bath Üniversitesi ve IAAPS (Institute of Advanced Automotive Propulsion Systems) ile birlikte yürütülüyor. Envisage firmasının tasarladığı, IAAPS tarafından inşa edilen \"Demo 1\" prototip motosiklet EICMA'da sergilendi; henüz üretim tarihi veya fiyat açıklanmadı."
+      ],
+      "en": [
+        "British engineering firm E-Motiv Shift Systems unveiled a two-speed transmission at EICMA 2026 that lets electric motorcycles shift gears without the usual interruption in power delivery. The system builds on Zeroshift technology, developed roughly 25 years ago for combustion applications, which reached Aprilia's MotoGP team in 2015 and, per E-Motiv, has since notched more than 30 podium finishes, including Aprilia's 1-2-3 result at the 2026 British Grand Prix.",
+        "The Zeroshift principle uses specially designed dog-engagement rings so the next gear is already engaged before the current one releases load, removing the small torque-delivery gap typical of conventional shifts. E-Motiv says manufacturers can tune the transmission's shift feel for different bikes — smoother for touring machines, sharper for performance models. Most electric motorcycles run a single gear, relying on the motor's broad torque band; a second ratio can keep the motor closer to its optimal range, giving stronger low-speed acceleration and more efficient high-speed cruising.",
+        "The project has received a roughly £1 million (about $1.34 million) grant from the UK government's Innovate UK Design and Build programme and involves BSA, the University of Bath and the Institute of Advanced Automotive Propulsion Systems (IAAPS). A \"Demo 1\" prototype motorcycle, designed by Envisage and built by IAAPS, was shown at EICMA; no production date or pricing has been announced."
+      ]
+    }
+  },
+  {
+    "id": "n62",
+    "cat": "software",
+    "published": "2026-11-13",
+    "readMin": 2,
+    "source": {
+      "name": "electrive.com",
+      "url": "https://www.electrive.com/2026/11/13/may-mobility-to-convert-10000-vw-id-buzz-vehicles-into-robotaxis/"
+    },
+    "images": [
+      "VW I.D. Buzz IAA 2019 JM 0576.jpg"
+    ],
+    "title": {
+      "tr": "May Mobility, 10 bin VW ID. Buzz'ı robotaksiye çevirmeyi planlıyor",
+      "en": "May Mobility plans to convert 10,000 VW ID. Buzz vans into robotaxis"
+    },
+    "body": {
+      "tr": [
+        "ABD'li otonom sürüş şirketi May Mobility, Volkswagen'in elektrikli ID. Buzz modelinden 2031 sonuna kadar küresel çapta 10 binden fazlasını otonom araca dönüştürmeyi planladığını açıkladı. Volkswagen aracı teknik olarak uyarlarken, May Mobility kendi otonom sürüş sistemi \"Autonomous Driving Kit\" (ADK) ile donatacak; Almanya merkezli Charlton Intelligence.ai ise araçların teslimat ve filoya dağıtım sürecinde destek verecek.",
+        "Plana göre ABD'de halka açık yollarda ilk testler 2027 başında başlayacak, dış filo operatörlerine seri teslimat ise 2028'de gerçekleşecek; taraflar araç başına toplam maliyeti yüzde 50'den fazla düşürmeyi hedefliyor. May Mobility'nin sürüş yazılımı tüm hesaplamayı bulut yerine aracın kendi bilgisayarında yaparak anlık tepki ve mobil ağdan bağımsızlık sağlıyor; sistem trafik durumlarını 10 saniye öncesinden tahmin eden bir model kullanıyor.",
+        "May Mobility kurucusu ve CEO'su Edwin Olson, otonom yolcu taşımacılığını büyütmenin büyük ölçüde araç platformuna bağlı olduğunu ve ID. Buzz'ın bu iş için uygun bir platform olduğunu söyledi. Şirket, \"varlık hafif\" iş modeliyle kendi filosunu işletmiyor, teknolojisini dış mobilite platformlarına sağlıyor; Lyft ile Atlanta'daki ortaklığı kapsamında ABD ve Japonya'da 600 binden fazla otonom yolculuk ve 1,1 milyon mil kat ettiğini belirtiyor."
+      ],
+      "en": [
+        "US autonomous-driving company May Mobility says it plans to convert more than 10,000 Volkswagen ID. Buzz electric vans into autonomous robotaxis worldwide by the end of 2031. Volkswagen will handle the vehicle's technical adaptation, while May Mobility supplies its own self-driving system, the Autonomous Driving Kit (ADK); Germany-based Charlton Intelligence.ai will support delivery and fleet deployment.",
+        "Public-road testing in the US is set to begin in early 2027, with series deliveries to external fleet operators starting in 2028; the partners aim to cut total cost per vehicle by more than 50%. May Mobility's software runs all computation on the vehicle's own onboard computers rather than in the cloud, for near-instant response independent of mobile networks, using a model that predicts traffic situations up to ten seconds ahead.",
+        "May Mobility founder and CEO Edwin Olson said scaling autonomous ride-hailing depends heavily on the vehicle platform, and that the ID. Buzz suits the task well. The company runs an \"asset-light\" model, supplying its technology to outside fleet operators rather than running vehicles itself; it points to an existing partnership with Lyft in Atlanta and says it has completed more than 600,000 autonomous trips and 1.1 million miles in the US and Japan."
+      ]
+    }
+  },
+  {
+    "id": "n63",
+    "cat": "commercial",
+    "published": "2026-11-14",
+    "readMin": 2,
+    "source": {
+      "name": "electrive.com",
+      "url": "https://www.electrive.com/2026/11/14/nevoya-seals-multi-year-deal-with-meta-to-deploy-25-electric-trucks-between-california-and-arizona/"
+    },
+    "images": [
+      "Tesla Semi Pepsi 2023-10-31-13-39-37 DSCF2583 dllu.jpg"
+    ],
+    "title": {
+      "tr": "Meta, Nevoya ile I-10 koridorunda 25 elektrikli kamyon için anlaşma yeniledi",
+      "en": "Meta renews deal with Nevoya for 25 electric trucks on the I-10 corridor"
+    },
+    "body": {
+      "tr": [
+        "ABD'li sıfır emisyonlu, yapay zekâ destekli nakliye girişimi Nevoya, Meta ile çok yıllı yeni bir anlaşma imzaladığını açıkladı; anlaşma, Kaliforniya'daki San Bernardino ile Arizona'daki Phoenix arasındaki I-10 karayolunda 25 adet Sınıf 8 elektrikli kamyonun devreye alınmasını destekliyor. Kamyonlar için kurulacak şarj altyapısının enerjisi tamamen yenilenebilir enerji sertifikalarıyla karşılanacak.",
+        "Meta, kamyonları doğrudan işletmiyor; bunun yerine bu sıfır emisyonlu nakliye hizmeti için çevresel nitelik sertifikaları (EAC) satın alıyor ve bu sertifikaları veri merkezi inşaatı gibi tedarik zincirlerindeki Scope 3 emisyonlarını dengelemek için kullanıyor. Bu, Meta'nın Nevoya ile ikinci anlaşması; ilk ortaklık, Google ve Center for Green Market Activation ile birlikte Teksas'ta Houston-Dallas koridorunda başlatılan ve sonrasında 63 kamyona büyüyen bir projeydi. I-10, Los Angeles ve Long Beach limanlarını Phoenix, El Paso, Houston ve Körfez bölgesine bağlıyor; bu limanlar da kamyon şarj altyapısı dahil operasyonlarını elektrikleştiriyor.",
+        "Nevoya Kurucu Ortağı ve Ticari Direktörü John Verdon, Meta'nın ikinci bir koridor için geri gelmesinin bu modelin işe yaradığının güçlü bir işareti olduğunu söyledi. Meta'nın Net Sıfır Stratejisi Başkanı Devon Lake ise ölçeklenebilir ve tekrarlanabilir ortaklıklar aradıklarını, çok yıllı taahhütlerin Scope 3 emisyonlarını azaltmaya yardımcı olduğunu ve elektrikli nakliyeyi şirketin veri merkezi inşa ettiği bölgelere hizmet eden rotalarda rekabetçi kıldığını belirtti."
+      ],
+      "en": [
+        "US zero-emission, AI-enabled trucking startup Nevoya says it has signed a new multi-year agreement with Meta supporting the deployment of 25 Class 8 battery-electric trucks on Interstate 10 between San Bernardino, California, and Phoenix, Arizona. Charging for the fleet will be matched entirely with renewable energy certificates.",
+        "Meta doesn't operate the trucks itself; instead it buys environmental attribute certificates (EACs) tied to the zero-emission freight service to offset Scope 3 emissions in its supply chain, including data-center construction. This marks Meta's second deal with Nevoya, after an earlier Texas partnership with Google and the Center for Green Market Activation that started on the Houston–Dallas corridor and has since grown to 63 trucks. I-10 links the ports of Los Angeles and Long Beach to Phoenix, El Paso, Houston and the Gulf; those ports are also electrifying their own truck-serving infrastructure.",
+        "Nevoya co-founder and chief commercial officer John Verdon said Meta returning for a second corridor is a strong signal the model works. Meta's head of net-zero strategy, Devon Lake, said the company looks for partnerships that can scale and repeat, that multi-year commitments help address Scope 3 emissions, and that they make electric trucking competitive on the routes serving the regions where Meta builds its data centers."
+      ]
+    }
+  },
+  {
+    "id": "n64",
+    "cat": "commercial",
+    "published": "2026-11-13",
+    "readMin": 2,
+    "source": {
+      "name": "electrive.com",
+      "url": "https://www.electrive.com/2026/11/13/daimler-buses-italia-to-supply-tua-abruzzo-with-40-new-electric-buses/"
+    },
+    "images": [
+      "Graz Linien eCitaro bei der Kasernstraße.jpg"
+    ],
+    "title": {
+      "tr": "Daimler Buses İtalya, Pescara'ya 40 yeni elektrikli otobüs tedarik edecek",
+      "en": "Daimler Buses Italia to supply 40 new electric buses to Pescara"
+    },
+    "body": {
+      "tr": [
+        "Daimler Buses Italia ve enerji/şarj altyapısı sağlayıcısı STI, İtalya'nın Abruzzo bölgesindeki ulaşım operatörü TUA'nın ihalesini kazandı; sözleşme 11 Kasım 2026'da resmen imzalandı. Anlaşma, 18 adedi 11 metreye kadar, 22 adedi ise 12,48 metreye kadar uzunlukta olan toplam 40 alçak tabanlı elektrikli şehir otobüsünü ve sekiz araçlık bir opsiyonu kapsıyor; sözleşme değeri, ilk tahmin olan 31,97 milyon euronun altında kalarak 28,04 milyon euro oldu.",
+        "Otobüslerin tam gün sefer yapıp yolda ek şarja gerek kalmadan dizel araçların yerini birebir alması hedefleniyor; bu nedenle batarya kapasitesi ve menzil, teklif değerlendirmesinde belirleyici kriterler arasında oldu. Konsorsiyum ayrıca TUA'nın Pescara'daki Via Aterno deposunda, güneş panelli 24 araçlık kapalı şarj alanı inşa edip işletecek; elektrik altyapısı ileride filo büyüdüğünde ek değişikliğe gerek kalmayacak şekilde daha yüksek kapasiteli tasarlanıyor. Şarj tesislerinin 2027'nin nisan-mayıs aylarında, otobüslerin ise haziran-temmuz 2027'de teslim edilmesi planlanıyor.",
+        "Proje, Avrupa Bölgesel Kalkınma Fonu ile İtalya'nın Sürdürülebilir Hareketlilik Ulusal Stratejik Planı kapsamındaki kamu kaynaklarıyla finanse ediliyor. Yeni araçlarla Pescara'nın elektrikli otobüs filosu 60 adede çıkacak; TUA Başkanı Gabriele De Angelis, yatırımın bölge ve belediye kaynaklarıyla filoyu sürekli yenileme taahhütlerini yansıttığını söyledi. TUA, 2027'den itibaren Pescara'da kent içi ulaşımı büyük ölçüde elektrikli, bir kısmı doğal gazlı otobüslerle dizelden tamamen arındırmayı hedefliyor."
+      ],
+      "en": [
+        "Daimler Buses Italia and energy and charging-infrastructure provider STI have won a tender from TUA, the transport operator for Italy's Abruzzo region, with the contract formally signed on 11 November 2026. The deal covers 40 low-floor electric city buses — 18 up to 11 metres long and 22 up to 12.48 metres — plus an option for eight more, at a contract value of €28.04 million, about €3.92 million below the original €31.97 million estimate.",
+        "The buses are meant to complete full daily shifts without mid-route charging, letting TUA replace diesel buses one-for-one, which made battery capacity and range key factors in the bid evaluation. The consortium will also build and operate a covered, solar-paneled charging area for 24 vehicles at TUA's depot on Via Aterno in Pescara, with electrical capacity sized for future fleet growth without major rework. Charging facilities are expected to be operational between April and May 2027, with the buses themselves delivered between June and July 2027.",
+        "The project is funded through the European Regional Development Fund and resources under Italy's National Strategic Plan for Sustainable Mobility. The new buses will bring Pescara's electric bus fleet to 60 vehicles; TUA president Gabriele De Angelis said the investment reflects the company's commitment to continuously renewing its fleet with support from regional and municipal funding. TUA aims to run Pescara's urban transport free of diesel from 2027, relying mainly on electric buses with some natural-gas vehicles."
+      ]
+    }
+  },
+  {
     "id": "n33",
     "cat": "battery",
     "published": "2026-10-29",
