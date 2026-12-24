@@ -1,6 +1,6 @@
 import type { Lang } from './index';
 
-export type LegalDocId = 'terms' | 'privacy';
+export type LegalDocId = 'terms' | 'privacy' | 'support' | 'delete-account';
 export interface LegalDoc {
   title: string;
   updated: string;
@@ -11,7 +11,7 @@ export interface LegalDoc {
 /**
  * Yasal metinlerde gösterilen iletişim adresi. Boşsa iletişim bölümü ve başvuru cümleleri adressiz yazılır.
  *  */
-export const CONTACT_EMAIL = 'info@evrova.com';
+export const CONTACT_EMAIL = 'info@mobirota.com';
 
 const contactTr = CONTACT_EMAIL ? `${CONTACT_EMAIL} adresine` : 'uygulama mağazası sayfasında yer alan iletişim bilgilerinden';
 const contactEn = CONTACT_EMAIL ? `at ${CONTACT_EMAIL}` : 'using the contact details on the app store page';
@@ -20,10 +20,10 @@ const TR: Record<LegalDocId, LegalDoc> = {
   terms: {
     title: 'Kullanım Koşulları',
     updated: 'Son güncelleme: 30 Ekim 2026',
-    intro: 'Evrova’yı kullanarak aşağıdaki koşulları kabul etmiş olursun. Lütfen kayıt olmadan önce dikkatle oku.',
+    intro: 'Mobirota’yı kullanarak aşağıdaki koşulları kabul etmiş olursun. Lütfen kayıt olmadan önce dikkatle oku.',
     sections: [
       { h: '1. Hizmetin kapsamı', p: [
-        'Evrova; elektrikli otomobil, motosiklet ve kamyonetlerin aylık fiyatlarını takip etmeni, fiyat değişimi alarmı kurmanı, elektrikli mobilite haberlerini okumanı, ÖTV/MTV bilgilerine ve vergi hesaplayıcıya ulaşmanı ve yakınındaki şarj noktalarını listelemeni sağlayan bir mobil uygulamadır.',
+        'Mobirota; elektrikli otomobil, motosiklet ve kamyonetlerin aylık fiyatlarını takip etmeni, fiyat değişimi alarmı kurmanı, elektrikli mobilite haberlerini okumanı, ÖTV/MTV bilgilerine ve vergi hesaplayıcıya ulaşmanı ve yakınındaki şarj noktalarını listelemeni sağlayan bir mobil uygulamadır.',
       ] },
       { h: '2. Bilgilendirme amaçlıdır', p: [
         'Uygulamadaki fiyatlar, markaların resmi sitelerinden ve fiyat listelerinden derlenir; kampanyalar, bayi farkları ve güncelleme gecikmeleri nedeniyle gerçek satış fiyatından farklı olabilir. Satın alma kararından önce fiyatı mutlaka yetkili satıcıdan doğrulamalısın.',
@@ -40,14 +40,14 @@ const TR: Record<LegalDocId, LegalDoc> = {
         'Uygulamayı yalnızca yasal amaçlarla ve kişisel olarak kullanabilirsin. Şunları yapmamayı kabul edersin: uygulamanın ya da sunucularının işleyişini aksatmak, otomatik araçlarla toplu veri çekmek, uygulamayı tersine mühendislikle çözmeye çalışmak, başkalarının hesabına erişmeye çalışmak, içeriği izinsiz ticari amaçla çoğaltmak veya dağıtmak.',
       ] },
       { h: '5. Fikri mülkiyet ve kaynaklar', p: [
-        'Uygulamanın tasarımı, yazılımı ve özgün içerikleri Evrova’ya aittir. Haberler, kaynak sayfalardan özetlenip yeniden yazılmıştır ve kaynağına bağlantı verir; haber kaynaklarının hakları kendilerine aittir.',
+        'Uygulamanın tasarımı, yazılımı ve özgün içerikleri Mobirota’ya aittir. Haberler, kaynak sayfalardan özetlenip yeniden yazılmıştır ve kaynağına bağlantı verir; haber kaynaklarının hakları kendilerine aittir.',
         'Araç ve haber fotoğrafları çoğunlukla Wikimedia Commons’tan serbest lisanslı olarak kullanılır; yazar ve lisans bilgisi fotoğrafların altında yer alır. Harita verisi © OpenStreetMap katkıcılarına aittir ve Açık Veri Tabanı Lisansı (ODbL) ile sunulur. Marka adları ve logoları ilgili sahiplerine aittir.',
       ] },
       { h: '6. Bildirimler', p: [
         'Fiyat alarmı açtığında, takip ettiğin aracın fiyatı belirgin biçimde değiştiğinde (%2’den fazla) sana bildirim gönderebiliriz. Bildirimleri uygulama içindeki ayarlardan veya cihazının ayarlarından istediğin zaman kapatabilirsin.',
       ] },
       { h: '7. Sorumluluğun sınırı', p: [
-        'Uygulama “olduğu gibi” sunulur. Kesintisiz veya hatasız çalışacağı, içeriğin tam ve güncel olacağı garanti edilmez. Yasaların izin verdiği ölçüde, uygulamadaki bilgilere dayanarak aldığın kararlardan doğan zararlardan Evrova sorumlu tutulamaz.',
+        'Uygulama “olduğu gibi” sunulur. Kesintisiz veya hatasız çalışacağı, içeriğin tam ve güncel olacağı garanti edilmez. Yasaların izin verdiği ölçüde, uygulamadaki bilgilere dayanarak aldığın kararlardan doğan zararlardan Mobirota sorumlu tutulamaz.',
       ] },
       { h: '8. Değişiklikler ve sona erme', p: [
         'Hizmeti ve bu koşulları güncelleyebiliriz; önemli değişiklikleri uygulama içinde duyururuz. Değişiklikten sonra uygulamayı kullanmaya devam etmen güncel koşulları kabul ettiğin anlamına gelir. Koşullara aykırı kullanımda hesabını kısıtlama veya kapatma hakkımız saklıdır.',
@@ -61,14 +61,14 @@ const TR: Record<LegalDocId, LegalDoc> = {
   },
   privacy: {
     title: 'Gizlilik Politikası',
-    updated: 'Son güncelleme: 30 Ekim 2026',
-    intro: 'Bu politika, Evrova’yı kullanırken hangi kişisel verilerini neden işlediğimizi, kimlerle paylaştığımızı ve haklarını 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında açıklar. Veri sorumlusu, Evrova uygulamasının geliştiricisidir.',
+    updated: 'Son güncelleme: 24 Aralık 2026',
+    intro: 'Bu politika, Mobirota’yı kullanırken hangi kişisel verilerini neden işlediğimizi, kimlerle paylaştığımızı ve haklarını 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında açıklar. Veri sorumlusu, Mobirota uygulamasının geliştiricisidir.',
     sections: [
       { h: '1. Hangi verileri işliyoruz?', p: [
         'Hesap bilgileri: ad, soyad ve e-posta adresin. Apple veya Google ile giriş yaptığında bu sağlayıcılar adını ve e-postanı (Apple’da gizli e-posta seçeneğini kullanabilirsin) bize iletir. Şifreni biz görmeyiz; kimlik doğrulama Google Firebase Authentication ile yapılır ve şifren orada özetlenmiş (hash) biçimde saklanır. Apple veya Google ile açtığın hesaba şifre eklersen hesabına e-posta ve şifre giriş yöntemi de bağlanır. E-postanı değiştirdiğinde yeni adrese bir doğrulama e-postası, şifreni unuttuğunda bir sıfırlama e-postası gönderilir; bu e-postalar Firebase üzerinden iletilir.',
         'Uygulama tercihlerin: takip ettiğin araçlar, kurduğun fiyat alarmları, okuduğun bildirimler, bildirim tercihi, dil, para birimi ve görünüm ayarın.',
         'Cihaz bildirim kodları: bildirim gönderebilmemiz için Expo bildirim kodu ile Apple (APNs) veya Google (FCM) cihaz kodu.',
-        'Konum: yalnızca Şarj noktaları sayfasında “Konumumu kullan” dediğinde ve izin verirsen, cihazının anlık konumu kullanılır. Bu konum, yakındaki istasyonları sıralamak ve bulunduğun il/ilçeyi göstermek için cihazında işlenir; sunucularımıza kaydedilmez. İl/ilçe adı cihazının işletim sisteminin (Apple veya Google) adres servisinden alınır.',
+        'Konum: yalnızca Şarj noktaları sayfasını açtığında veya “Konumumu bul” butonuna bastığında ve izin verirsen, cihazının anlık konumu kullanılır. Bu konum, yakındaki istasyonları sıralamak ve bulunduğun il/ilçeyi göstermek için cihazında işlenir; sunucularımıza kaydedilmez. İl/ilçe adı cihazının işletim sisteminin (Apple veya Google) adres servisinden alınır.',
       ] },
       { h: '2. Hangi amaçlarla kullanıyoruz?', p: [
         'Hesabını oluşturmak ve giriş yapmanı sağlamak; takip listeni ve tercihlerini cihazlarında senkronize etmek; fiyat alarmı ve duyuru bildirimlerini göndermek; yakındaki şarj noktalarını göstermek; hizmetin güvenliğini sağlamak ve yasal yükümlülüklerimizi yerine getirmek.',
@@ -91,11 +91,33 @@ const TR: Record<LegalDocId, LegalDoc> = {
         `KVKK’nın 11. maddesi uyarınca; verilerinin işlenip işlenmediğini öğrenme, işlenmişse bilgi isteme, amacına uygun kullanılıp kullanılmadığını öğrenme, aktarıldığı kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini isteme, silinmesini veya yok edilmesini isteme ve işlemeye itiraz etme haklarına sahipsin. Ad, e-posta ve şifreni Profil sayfasından kendin düzeltebilir, hesabını “Hesabı sil” butonuyla kendin silebilirsin. Diğer taleplerini ${contactTr} iletebilirsin; en geç 30 gün içinde yanıtlarız.`,
       ] },
       { h: '8. Çocuklar', p: [
-        'Evrova çocuklara yönelik değildir. Bir çocuğa ait veri topladığımızı fark edersek bu veriyi sileriz.',
+        'Mobirota çocuklara yönelik değildir. Bir çocuğa ait veri topladığımızı fark edersek bu veriyi sileriz.',
       ] },
       { h: '9. Değişiklikler', p: [
         'Bu politikayı güncelleyebiliriz. Önemli değişiklikleri uygulama içinde duyururuz; güncel metin her zaman bu ekranda yer alır.',
       ] },
+    ],
+  },
+  support: {
+    title: 'Destek',
+    updated: '',
+    intro: `Mobirota ile ilgili soru, hata bildirimi ve önerilerin için ${CONTACT_EMAIL} adresine yaz. En geç 30 gün içinde yanıtlarız.`,
+    sections: [
+      { h: 'Bize yazarken', p: ['Daha hızlı yardımcı olabilmemiz için telefon modelini, işletim sistemi sürümünü ve sorunun nasıl oluştuğunu ekle. Şifreni asla gönderme.'] },
+      { h: 'Şifremi unuttum', p: ['Giriş ekranında e-postanı yazıp “Şifremi unuttum” bağlantısına dokun.'] },
+      { h: 'Fiyatlar nereden geliyor?', p: ['Markaların resmi siteleri ve fiyat listelerinden derlenir. Satın almadan önce yetkili satıcıdan doğrula.'] },
+      { h: 'Bildirimleri nasıl kapatırım?', p: ['Uygulamada Profil sayfasından veya telefonunun ayarlarından kapatabilirsin.'] },
+      { h: 'Hesabımı nasıl silerim?', p: ['Profil sayfasındaki “Hesabı sil” butonuna dokun ve onayla.'] },
+    ],
+  },
+  'delete-account': {
+    title: 'Mobirota Hesap Silme',
+    updated: '',
+    intro: 'Mobirota hesabını ve verilerini istediğin zaman kalıcı olarak silebilirsin.',
+    sections: [
+      { h: 'Uygulamadan silme', p: ['1. Mobirota uygulamasını açıp giriş yap.', '2. Profil sayfasına git.', '3. “Hesabı sil” butonuna dokun.', '4. Kimliğini şifrenle ya da Apple/Google ile doğrulayıp onayla. Hesabın hemen silinir.'] },
+      { h: 'Uygulamaya erişemiyorsan', p: [`Hesabının e-posta adresinden ${CONTACT_EMAIL} adresine “Hesap silme” konulu bir e-posta gönder. Kimliğini doğruladıktan sonra en geç 30 gün içinde sileriz.`] },
+      { h: 'Silinen veriler', p: ['• Hesap kaydı: ad, soyad, e-posta ve giriş yöntemi.', '• Takip listen, fiyat alarmların, okuduğun bildirimler ve tercihlerin.', '• Cihaz bildirim kodların.', 'Silinen veriler geri getirilemez. Yasal olarak saklamak zorunda olduğumuz kayıtlar, yalnızca yasanın gerektirdiği süre boyunca tutulur.'] },
     ],
   },
 };
@@ -104,10 +126,10 @@ const EN: Record<LegalDocId, LegalDoc> = {
   terms: {
     title: 'Terms of Use',
     updated: 'Last updated: October 30, 2026',
-    intro: 'By using Evrova you agree to the terms below. Please read them carefully before you sign up.',
+    intro: 'By using Mobirota you agree to the terms below. Please read them carefully before you sign up.',
     sections: [
       { h: '1. What the service is', p: [
-        'Evrova is a mobile app that lets you track monthly prices of electric cars, motorcycles and vans, set price-change alerts, read electric mobility news, see Turkish ÖTV/MTV tax information and a tax calculator, and list nearby charging points.',
+        'Mobirota is a mobile app that lets you track monthly prices of electric cars, motorcycles and vans, set price-change alerts, read electric mobility news, see Turkish ÖTV/MTV tax information and a tax calculator, and list nearby charging points.',
       ] },
       { h: '2. For information only', p: [
         'Prices in the app are compiled from brands’ official websites and price lists. They may differ from the actual selling price because of promotions, dealer differences and update delays. Always confirm the price with an authorised seller before buying.',
@@ -124,14 +146,14 @@ const EN: Record<LegalDocId, LegalDoc> = {
         'You may use the app only lawfully and for personal use. You agree not to: disrupt the app or its servers, collect data in bulk with automated tools, reverse engineer the app, try to access other people’s accounts, or copy or distribute content commercially without permission.',
       ] },
       { h: '5. Intellectual property and sources', p: [
-        'The app’s design, software and original content belong to Evrova. News items are summarised and rewritten from source pages and link back to them; the news sources keep their own rights.',
+        'The app’s design, software and original content belong to Mobirota. News items are summarised and rewritten from source pages and link back to them; the news sources keep their own rights.',
         'Vehicle and news photos are mostly used from Wikimedia Commons under free licences; author and licence details appear under the photos. Map data is © OpenStreetMap contributors and available under the Open Database Licence (ODbL). Brand names and logos belong to their owners.',
       ] },
       { h: '6. Notifications', p: [
         'If you turn on a price alert, we may send you a notification when the price of a vehicle you follow changes significantly (more than 2%). You can turn notifications off at any time in the app or in your device settings.',
       ] },
       { h: '7. Limit of liability', p: [
-        'The app is provided “as is”. We do not guarantee that it will run without interruption or errors, or that content will be complete and up to date. To the extent the law allows, Evrova is not liable for losses from decisions you make based on information in the app.',
+        'The app is provided “as is”. We do not guarantee that it will run without interruption or errors, or that content will be complete and up to date. To the extent the law allows, Mobirota is not liable for losses from decisions you make based on information in the app.',
       ] },
       { h: '8. Changes and termination', p: [
         'We may update the service and these terms and will announce important changes in the app. Continuing to use the app after a change means you accept the updated terms. We may restrict or close accounts that break these terms.',
@@ -145,14 +167,14 @@ const EN: Record<LegalDocId, LegalDoc> = {
   },
   privacy: {
     title: 'Privacy Policy',
-    updated: 'Last updated: October 30, 2026',
-    intro: 'This policy explains what personal data we process when you use Evrova and why, who we share it with, and your rights under the Turkish Personal Data Protection Law (KVKK, Law No. 6698). The data controller is the developer of the Evrova app.',
+    updated: 'Last updated: December 24, 2026',
+    intro: 'This policy explains what personal data we process when you use Mobirota and why, who we share it with, and your rights under the Turkish Personal Data Protection Law (KVKK, Law No. 6698). The data controller is the developer of the Mobirota app.',
     sections: [
       { h: '1. What data we process', p: [
         'Account details: your first name, last name and email address. If you sign in with Apple or Google, those providers send us your name and email (with Apple you can choose to hide your email). We never see your password; sign-in is handled by Google Firebase Authentication, where your password is stored in hashed form. If you add a password to an account you opened with Apple or Google, an email and password sign-in method is also linked to your account. When you change your email we send a verification email to the new address, and when you forget your password a reset email; these emails are delivered through Firebase.',
         'Your app preferences: the vehicles you follow, the price alerts you set, the notifications you have read, your notification preference, language, currency and appearance setting.',
         'Device notification codes: an Expo push token and an Apple (APNs) or Google (FCM) device token so we can send you notifications.',
-        'Location: only when you tap “Use my location” on the Charging points page and allow it, your device’s current location is used. It is processed on your device to sort nearby stations and show your province/district, and it is not stored on our servers. The place name comes from your device operating system’s (Apple or Google) address service.',
+        'Location: only when you open the Charging points page or tap “Find my location”, and allow it, your device’s current location is used. It is processed on your device to sort nearby stations and show your province/district, and it is not stored on our servers. The place name comes from your device operating system’s (Apple or Google) address service.',
       ] },
       { h: '2. Why we use it', p: [
         'To create your account and let you sign in; to sync your watchlist and preferences; to send price alerts and announcements; to show nearby charging points; to keep the service secure and to meet our legal obligations.',
@@ -175,11 +197,33 @@ const EN: Record<LegalDocId, LegalDoc> = {
         `Under Article 11 of the KVKK you may: learn whether your data is processed, request information about it, learn its purpose and whether it is used accordingly, know who it is transferred to, ask for correction of incomplete or wrong data, ask for deletion or destruction, and object to processing. You can correct your name, email and password yourself on the Profile page and delete your account yourself with the “Delete account” button. You can send your other requests ${contactEn}; we reply within 30 days at the latest.`,
       ] },
       { h: '8. Children', p: [
-        'Evrova is not directed at children. If we find out that we collected a child’s data, we will delete it.',
+        'Mobirota is not directed at children. If we find out that we collected a child’s data, we will delete it.',
       ] },
       { h: '9. Changes', p: [
         'We may update this policy. We will announce important changes in the app, and the current text is always available on this screen.',
       ] },
+    ],
+  },
+  support: {
+    title: 'Support',
+    updated: '',
+    intro: `For questions, bug reports and suggestions about Mobirota, write to ${CONTACT_EMAIL}. We reply within 30 days at the latest.`,
+    sections: [
+      { h: 'When you write to us', p: ['To help us help you faster, include your phone model, operating system version and how the problem happens. Never send your password.'] },
+      { h: 'I forgot my password', p: ['Type your email on the sign-in screen and tap “Forgot password”.'] },
+      { h: 'Where do the prices come from?', p: ['They are compiled from brands’ official websites and price lists. Confirm with an authorised seller before buying.'] },
+      { h: 'How do I turn off notifications?', p: ['On the Profile page in the app or in your phone settings.'] },
+      { h: 'How do I delete my account?', p: ['Tap “Delete account” on the Profile page and confirm.'] },
+    ],
+  },
+  'delete-account': {
+    title: 'Delete your Mobirota account',
+    updated: '',
+    intro: 'You can permanently delete your Mobirota account and data at any time.',
+    sections: [
+      { h: 'Delete in the app', p: ['1. Open the Mobirota app and sign in.', '2. Go to the Profile page.', '3. Tap “Delete account”.', '4. Verify with your password or with Apple/Google and confirm. Your account is deleted immediately.'] },
+      { h: 'If you cannot access the app', p: [`Send an email with the subject “Delete account” to ${CONTACT_EMAIL} from your account’s email address. After verifying your identity we delete it within 30 days at the latest.`] },
+      { h: 'What is deleted', p: ['• Your account record: first name, last name, email and sign-in method.', '• Your watchlist, price alerts, read notifications and preferences.', '• Your device notification codes.', 'Deleted data cannot be restored. Records we are legally required to keep are retained only as long as the law requires.'] },
     ],
   },
 };

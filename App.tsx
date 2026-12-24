@@ -8,13 +8,14 @@ import {
 } from '@expo-google-fonts/manrope';
 import { StatusBar } from 'expo-status-bar';
 import React from 'react';
-import { View } from 'react-native';
+import { Platform, View } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { AppProvider, useApp } from './src/context/AppContext';
 import MainShell from './src/navigation/MainShell';
 import { NavProvider } from './src/navigation/NavContext';
 import LoginScreen from './src/screens/auth/LoginScreen';
 import { colors } from './src/theme/colors';
+import { WEB_MAX_WIDTH } from './src/utils/layout';
 import { ThemeProvider, useTheme } from './src/theme/ThemeContext';
 
 function Root() {
@@ -44,7 +45,7 @@ export default function App() {
   });
   if (!loaded) return <View style={{ flex: 1, backgroundColor: colors.bg }} />;
 
-  return (
+  const app = (
     <SafeAreaProvider>
       <AppProvider>
         <ThemeProvider>
@@ -52,5 +53,12 @@ export default function App() {
         </ThemeProvider>
       </AppProvider>
     </SafeAreaProvider>
+  );
+  // Web: mobil tasarım geniş ekranda esnemesin diye telefon genişliğinde ortalanır.
+  if (Platform.OS !== 'web') return app;
+  return (
+    <View style={{ flex: 1, backgroundColor: colors.bg, alignItems: 'center' }}>
+      <View style={{ flex: 1, width: '100%', maxWidth: WEB_MAX_WIDTH }}>{app}</View>
+    </View>
   );
 }

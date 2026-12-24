@@ -28,7 +28,7 @@ export async function ensurePermission(): Promise<boolean> {
   if (!supported) return false;
   if (Platform.OS === 'android') {
     await Notifications.setNotificationChannelAsync('default', {
-      name: 'Evrova',
+      name: 'Mobirota',
       importance: Notifications.AndroidImportance.DEFAULT,
       lightColor: '#B9F227',
     });

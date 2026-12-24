@@ -1,4 +1,4 @@
-# Evrova
+# Mobirota
 
 **Türkiye'de satılan elektrikli araçların liste fiyatlarını takip eden mobil uygulama.**
 React Native (Expo) · Android + iOS · Türkçe / English · Firebase (Auth, Firestore, bildirimler)
@@ -9,7 +9,7 @@ Tasarım kaynağı: `design-reference/EV App v3.dc.html`
 
 ## Uygulama ne işe yarar?
 
-Türkiye'de elektrikli araç fiyatları her ay değişiyor ve her marka listesini farklı yerde yayınlıyor. Evrova bunları tek yerde toplar:
+Türkiye'de elektrikli araç fiyatları her ay değişiyor ve her marka listesini farklı yerde yayınlıyor. Mobirota bunları tek yerde toplar:
 
 - hangi markanın hangi modeli ve paketi ne kadar, nasıl bir menzil/batarya/güç sunuyor,
 - bir aracın fiyatı aylar içinde nasıl değişti,
@@ -86,7 +86,7 @@ npm i -g eas-cli && eas login
 eas build --profile development --platform android   # ve/veya ios
 ```
 
-Geliştirme build'i `Evrova-Dev` (`com.tumurelsedrakiney.evrova.dev`), yayın build'i `Evrova` (`com.tumurelsedrakiney.evrova`) adıyla ayrı kurulur; ayrım `app.config.js` içinde `APP_VARIANT=development` ile yapılır. EAS'a FCM V1 servis hesabı anahtarını (Android) ve APNs anahtarını (iOS) yüklemeyi unutma.
+Geliştirme build'i `Mobirota-Dev` (`com.tumurelsedrakiney.evrova.dev`), yayın build'i `Mobirota` (`com.tumurelsedrakiney.evrova`) adıyla ayrı kurulur; ayrım `app.config.js` içinde `APP_VARIANT=development` ile yapılır. EAS'a FCM V1 servis hesabı anahtarını (Android) ve APNs anahtarını (iOS) yüklemeyi unutma.
 
 ## Firebase kurulumu (proje: `evrova-df707`)
 

@@ -27,8 +27,9 @@ export default function LoginScreen() {
               <Icon name="zap" size={22} color={colors.bg} strokeWidth={2.2} />
             </View>
             <View>
-              <AppText weight="extrabold" size={20} style={{ lineHeight: 22 }}>EVROVA</AppText>
-              <AppText size={12} color={colors.muted}>{t('auth.tagline')}</AppText>
+              <AppText weight="extrabold" size={20} style={{ lineHeight: 22 }}>MOBIROTA</AppText>
+              <AppText weight="bold" size={12} color={colors.lime}>{t('auth.tagline')}</AppText>
+              <AppText weight="semibold" size={9} color={colors.muted} style={{ letterSpacing: 0.8 }}>{t('auth.platform')}</AppText>
             </View>
           </View>
           <SimStats />

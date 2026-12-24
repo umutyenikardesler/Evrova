@@ -20,11 +20,13 @@
     "expo-localization": "~57.0.2",
     "expo-location": "~57.0.24",
     "expo-notifications": "~57.0.26",
+    "expo-splash-screen": "~57.0.12",
     "expo-status-bar": "~57.0.1",
     "firebase": "^12.19.0",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "react-native": "0.86.3",
+    "react-native-maps": "1.27.2",
     "react-native-safe-area-context": "~5.7.0",
     "react-native-svg": "15.15.4",
     "react-native-web": "^0.21.2"
@@ -44,13 +46,14 @@
     "web": "expo start --web",
     "typecheck": "tsc --noEmit",
     "seed": "node scripts/seed.mjs",
-    "logos": "node scripts/build-logos.mjs",
     "icons": "node scripts/build-icons.mjs",
     "prices": "node scripts/update-prices.mjs",
     "seed:news": "node scripts/seed.mjs --news-only",
     "news:build": "node scripts/fetch-news-images.mjs && node scripts/news-build.mjs",
     "news:due": "node scripts/news-add.mjs --due",
-    "lint": "expo lint"
+    "lint": "expo lint",
+    "build:web": "node scripts/build-web.mjs",
+    "logos": "node scripts/build-logos.mjs"
   },
   "private": true
 }

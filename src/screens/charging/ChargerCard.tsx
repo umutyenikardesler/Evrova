@@ -1,20 +1,14 @@
 import React from 'react';
-import { Linking, Platform, View } from 'react-native';
+import { View } from 'react-native';
 import AppText from '../../components/AppText';
 import Icon from '../../components/Icon';
 import Tap from '../../components/Tap';
 import { useApp } from '../../context/AppContext';
+import { openInMaps } from '../../services/maps';
 import { colors } from '../../theme/colors';
 import type { Charger } from '../../types';
 
 const SOCKET_LABEL: Record<keyof Charger['sockets'], string> = { ccs: 'CCS', chademo: 'CHAdeMO', type2: 'Type 2', type1: 'Type 1', tesla: 'Tesla' };
-
-const openMaps = (c: Charger) => {
-  const url = Platform.OS === 'ios'
-    ? `http://maps.apple.com/?ll=${c.lat},${c.lon}&q=${encodeURIComponent(c.name)}`
-    : `https://www.google.com/maps/search/?api=1&query=${c.lat},${c.lon}`;
-  Linking.openURL(url).catch(() => {});
-};
 
 function Badge({ label, tone }: { label: string; tone: 'lime' | 'card' }) {
   return (
@@ -27,6 +21,7 @@ function Badge({ label, tone }: { label: string; tone: 'lime' | 'card' }) {
 /** Tek istasyon: ad, işletmeci, soketler, mesafe; dokununca harita uygulamasında yol tarifi açar. */
 export default function ChargerCard({ charger: c, distanceM }: { charger: Charger; distanceM?: number }) {
   const { t } = useApp();
+  const open = (choose?: boolean) => { void openInMaps(c, { title: t('charging.openWith'), cancel: t('profile.cancel') }, choose); };
   const sockets = (Object.keys(SOCKET_LABEL) as (keyof Charger['sockets'])[]).filter((k) => c.sockets[k]);
   const dist = distanceM === undefined ? null
     : distanceM < 1000 ? t('charging.m', { d: Math.round(distanceM / 10) * 10 })
@@ -43,11 +38,16 @@ export default function ChargerCard({ charger: c, distanceM }: { charger: Charge
   ].filter(Boolean).join(' · ');
 
   return (
-    <Tap onPress={() => openMaps(c)} accessibilityRole="button" accessibilityLabel={`${c.name}, ${t('charging.directions')}`} pressedBg={colors.card2}
+    <Tap onPress={() => open()} onLongPress={() => open(true)} accessibilityRole="button" accessibilityLabel={`${c.name}, ${t('charging.directions')}`} pressedBg={colors.card2}
       style={{ backgroundColor: colors.card, borderRadius: 20, padding: 16, gap: 10 }}>
       <View style={{ flexDirection: 'row', alignItems: 'flex-start', gap: 12 }}>
         <AppText weight="bold" size={16} numberOfLines={1} style={{ flex: 1 }}>{title}</AppText>
-        {dist && <AppText weight="bold" size={14} color={colors.lime}>{dist}</AppText>}
+        {dist && (
+          <View style={{ alignItems: 'flex-end' }}>
+            <AppText weight="bold" size={14} color={colors.lime}>{dist}</AppText>
+            <AppText size={10} color={colors.muted}>{t('charging.straight')}</AppText>
+          </View>
+        )}
       </View>
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 6 }}>
         <Badge label={c.dc ? 'DC' : 'AC'} tone={c.dc ? 'lime' : 'card'} />

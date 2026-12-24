@@ -1,20 +1,20 @@
 import React, { useEffect, useState } from 'react';
-import { Animated, Easing, Modal, Pressable, ScrollView, useWindowDimensions, View } from 'react-native';
+import { Animated, Easing, Linking, Modal, Pressable, ScrollView, useWindowDimensions, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import AppText from '../../components/AppText';
 import { PrimaryButton } from '../../components/Buttons';
 import Icon from '../../components/Icon';
 import Tap from '../../components/Tap';
 import { useApp } from '../../context/AppContext';
-import { legalDoc, type LegalDocId } from '../../i18n/legal';
+import { CONTACT_EMAIL, legalDoc, type LegalDocId } from '../../i18n/legal';
 import { colors } from '../../theme/colors';
 
 /**
- * Kullanım koşulları / gizlilik politikası paneli: alttan kayar, içerik kaydırılır ve en altında "Kabul ediyorum" butonu vardır.
+ * Sözleşme / bilgi paneli: alttan kayar, içerik kaydırılır. `onAccept` verilirse (kayıt ekranı) en altında "Kabul ediyorum" butonu olur.
  * `doc` null ise kapalıdır.
  */
-export default function LegalSheet({ doc, accepted, onClose, onAccept }: {
-  doc: LegalDocId | null; accepted: boolean; onClose: () => void; onAccept: () => void;
+export default function LegalSheet({ doc, accepted = false, onClose, onAccept }: {
+  doc: LegalDocId | null; accepted?: boolean; onClose: () => void; onAccept?: () => void;
 }) {
   const { t, lang } = useApp();
   const insets = useSafeAreaInsets();
@@ -40,6 +40,8 @@ export default function LegalSheet({ doc, accepted, onClose, onAccept }: {
 
   if (!shown) return null;
   const content = legalDoc(lang, shown);
+  // İletişim adresi geçen paragrafa dokununca e-posta uygulaması açılır.
+  const mail = (text: string) => (text.includes(CONTACT_EMAIL) ? () => { Linking.openURL(`mailto:${CONTACT_EMAIL}`).catch(() => {}); } : undefined);
 
   return (
     <Modal visible transparent animationType="none" onRequestClose={() => dismiss(onClose)}>
@@ -59,23 +61,25 @@ export default function LegalSheet({ doc, accepted, onClose, onAccept }: {
             </Tap>
           </View>
           <ScrollView contentContainerStyle={{ paddingHorizontal: 22, paddingBottom: Math.max(insets.bottom, 16) + 8, gap: 16 }} showsVerticalScrollIndicator>
-            <AppText size={12} color={colors.muted}>{content.updated}</AppText>
-            <AppText size={14} style={{ lineHeight: 21 }}>{content.intro}</AppText>
+            {!!content.updated && <AppText size={12} color={colors.muted}>{content.updated}</AppText>}
+            <AppText size={14} style={{ lineHeight: 21 }} onPress={mail(content.intro)}>{content.intro}</AppText>
             {content.sections.map((s) => (
               <View key={s.h} style={{ gap: 6 }}>
                 <AppText weight="bold" size={15}>{s.h}</AppText>
-                {s.p.map((para, i) => <AppText key={i} size={13} color={colors.muted} style={{ lineHeight: 20 }}>{para}</AppText>)}
+                {s.p.map((para, i) => <AppText key={i} size={13} color={colors.muted} style={{ lineHeight: 20 }} onPress={mail(para)}>{para}</AppText>)}
               </View>
             ))}
-            <View style={{ gap: 10, marginTop: 4 }}>
-              {accepted && (
-                <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6 }}>
-                  <Icon name="check" size={16} color={colors.lime} strokeWidth={3} />
-                  <AppText weight="semibold" size={13} color={colors.lime}>{t('auth.accepted')}</AppText>
-                </View>
-              )}
-              <PrimaryButton label={t('auth.accept')} onPress={() => dismiss(onAccept)} />
-            </View>
+            {onAccept && (
+              <View style={{ gap: 10, marginTop: 4 }}>
+                {accepted && (
+                  <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6 }}>
+                    <Icon name="check" size={16} color={colors.lime} strokeWidth={3} />
+                    <AppText weight="semibold" size={13} color={colors.lime}>{t('auth.accepted')}</AppText>
+                  </View>
+                )}
+                <PrimaryButton label={t('auth.accept')} onPress={() => dismiss(onAccept)} />
+              </View>
+            )}
           </ScrollView>
         </Animated.View>
       </View>

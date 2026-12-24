@@ -1,0 +1,30 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "expo-web",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "expo",
+        "start",
+        "--web",
+        "--port",
+        "8082",
+        "-c"
+      ],
+      "port": 8082
+    },
+    {
+      "name": "web-pages",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "--yes",
+        "serve",
+        "web",
+        "-l",
+        "5055"
+      ],
+      "port": 5055
+    }
+  ]
+}

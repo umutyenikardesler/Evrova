@@ -86,6 +86,7 @@ const slug = (s: string) =>
 const EN_WORDS: [string, string][] = [
   ['Standart Menzil', 'Standard Range'], ['Uzun Menzil', 'Long Range'], ['Arkadan Çekiş', 'RWD'],
   ['Dört Çeker', 'AWD'], ['koltuk', 'seats'], ['Elektrik', 'Electric'],
+  ['(Ağustos)', '(August)'], ['(fiyat: 2023 lansman, güncel değil)', '(2023 launch price, outdated)'], ['Çift Bataryalı', 'Dual Battery'], ['Standart', 'Standard'], ['Minibüs', 'Minibus'],
 ];
 const toEn = (s: string) => EN_WORDS.reduce((acc, [tr, en]) => acc.replace(tr, en), s);
 

@@ -2,6 +2,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 import React, { useEffect, useMemo, useState } from 'react';
 import { Animated, Easing, StyleSheet, useWindowDimensions, View } from 'react-native';
 import Svg, { Defs, Ellipse, Path, RadialGradient, Rect, Stop } from 'react-native-svg';
+import { useAppWidth } from '../../utils/layout';
 
 const LIME = 'rgba(185,242,39,';
 const CELL = 44;
@@ -51,7 +52,8 @@ function Streak({ i, areaH, x }: { i: number; areaH: number; x: number }) {
 
 /** Perspektifli neon yol animasyonu (giriş ekranı arka planı). */
 export default function LoginBackground() {
-  const { width, height } = useWindowDimensions();
+  const { height } = useWindowDimensions();
+  const width = useAppWidth();
   const areaH = height * 0.64;
   const horizon = areaH * 0.44;
   const gridH = areaH * 0.86;

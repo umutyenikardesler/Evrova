@@ -1,0 +1,5 @@
+{
+  "ios": {
+    "NSLocationWhenInUseUsageDescription": "Yakınındaki şarj noktalarını göstermek için konumuna erişim gerekiyor."
+  }
+}

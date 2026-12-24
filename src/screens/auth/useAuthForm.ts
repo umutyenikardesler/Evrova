@@ -1,9 +1,11 @@
 import { useState } from 'react';
 import { authErrorKey } from '../../firebase/auth';
 import { SOCIAL_UNAVAILABLE, type SocialKind } from '../../firebase/social';
-import type { LegalDocId } from '../../i18n/legal';
 import { useApp } from '../../context/AppContext';
 import { EMAIL_RE } from '../../utils/text';
+
+/** Kayıtta kabul edilmesi gereken metinler. */
+type LegalDocId = 'terms' | 'privacy';
 
 export type AuthMode = 'login' | 'signup';
 type Field = 'email' | 'pw' | 'first' | 'last' | 'terms' | null;

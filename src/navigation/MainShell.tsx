@@ -1,5 +1,5 @@
 import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
-import { Animated, Easing, PanResponder, ScrollView, useWindowDimensions, View } from 'react-native';
+import { Animated, Easing, PanResponder, ScrollView, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { GlassTarget } from '../components/Glass';
 import TabBar, { TAB_BAR_SPACE } from '../components/TabBar';
@@ -19,6 +19,7 @@ import { colors } from '../theme/colors';
 import { TAB_ORDER as ORDER, useNav } from './NavContext';
 import { ScrollYContext } from './ScrollContext';
 import { isSwipeLocked } from './swipeLock';
+import { useAppWidth } from '../utils/layout';
 
 /** Olay işleyicilerinin (kaydırma, yatay çekme) okuduğu güncel değerler; ekranda tek MainShell bulunur. */
 const live = { key: '', nav: null as ReturnType<typeof useNav> | null, offsets: {} as Record<string, number> };
@@ -42,7 +43,7 @@ function CurrentScreen() {
 export default function MainShell() {
   const nav = useNav();
   const insets = useSafeAreaInsets();
-  const { width } = useWindowDimensions();
+  const width = useAppWidth();
   const blurTarget = useRef<View>(null); // Android: menünün bulanıklaştıracağı içerik
   // Ekran değişince kaydırma başa döner (key değişir); aynı sekmede geri gidilirse o ekranın eski konumu geri yüklenir.
   const screenKey = `${nav.tab}:${nav.detailId ?? ''}:${nav.newsId ?? ''}:${nav.vehicleType}:${nav.vehicleBrand ?? ''}:${nav.vehicleModel ?? ''}:${nav.newsCat}:${nav.newsPage}`;

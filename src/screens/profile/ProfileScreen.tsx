@@ -11,6 +11,7 @@ import { colors } from '../../theme/colors';
 import { formatPrice } from '../../utils/format';
 import NameCard from './NameCard';
 import CurrencyRow from './CurrencyRow';
+import HelpLinks from './HelpLinks';
 import LanguageRow from './LanguageRow';
 import ThemeRow from './ThemeRow';
 
@@ -68,6 +69,8 @@ export default function ProfileScreen() {
         <ThemeRow />
         <CurrencyRow />
       </Card>
+
+      <HelpLinks />
 
       <Tap onPress={logout} pressedBg="#e5714a"
         style={{ height: 50, borderRadius: 14, backgroundColor: colors.up, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8 }}>

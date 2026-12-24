@@ -21,7 +21,7 @@ export default function HomeHeader() {
         <Icon name="zap" size={24} color={colors.bg} strokeWidth={2.2} />
       </View>
       <View style={{ flex: 1, minWidth: 0 }}>
-        <AppText weight="extrabold" size={21} style={{ letterSpacing: 0.21, lineHeight: 23 }}>EVROVA</AppText>
+        <AppText weight="extrabold" size={21} style={{ letterSpacing: 0.21, lineHeight: 23 }}>MOBIROTA</AppText>
         <AppText size={13} color={colors.muted}>{t('home.hello', { name })}</AppText>
       </View>
       <Tap onPress={() => nav.go('notif')} accessibilityLabel={t('nav.notifications')} pressedBg={colors.card}

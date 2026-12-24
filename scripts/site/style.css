@@ -1,0 +1,151 @@
+:root{--bg:#f3f5f9;--card:#fff;--card2:#e8ecf3;--ink:#101827;--muted:#5b6675;--accent:#4b7d00;--onaccent:#fff;--line:rgba(16,24,39,.1);--up:#d9542b;--down:#1e9e58}
+@media (prefers-color-scheme:dark){:root{--bg:#101827;--card:#1a2536;--card2:#243249;--ink:#fff;--muted:#9aa4b2;--accent:#b9f227;--onaccent:#101827;--line:rgba(255,255,255,.08);--up:#ff8a65;--down:#6ee09a}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--accent)}img{max-width:100%;display:block}
+.wrap{width:100%;max-width:1240px;margin:0 auto;padding:0 24px}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
+.brand{font-weight:800;font-size:22px;letter-spacing:.04em;color:var(--ink);text-decoration:none}.brand span{color:var(--accent)}
+nav{display:flex;flex-wrap:wrap;gap:18px;font-size:14px;font-weight:600}nav a{color:var(--ink);text-decoration:none}nav a:hover{color:var(--accent)}
+.hero{padding-top:88px;padding-bottom:56px}.hero h1{font-size:clamp(48px,9vw,112px);line-height:.95;margin:0;letter-spacing:-.02em;font-weight:800}
+.hero .slogan{font-size:clamp(24px,3.4vw,40px);font-weight:800;color:var(--accent);margin:12px 0 0}
+.hero .kicker{letter-spacing:.24em;font-size:14px;font-weight:700;color:var(--muted);margin:8px 0 28px}
+.hero p.lead{max-width:640px;font-size:18px;color:var(--muted)}
+.btn{display:inline-block;background:var(--accent);color:var(--onaccent);font-weight:800;padding:13px 22px;border-radius:14px;text-decoration:none;border:0;cursor:pointer;font:inherit;font-weight:800}
+.btn.ghost{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.stats,.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.stats{grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:44px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;min-width:0}
+.stat b{display:block;font-size:34px;color:var(--accent);line-height:1.2}
+section{padding:48px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(26px,3vw,36px);line-height:1.15;margin:0 0 6px}h3{font-size:18px;margin:0 0 6px}
+.sub,.muted{color:var(--muted)}.sub{margin:0 0 22px;max-width:760px}.small{font-size:12px}
+.two{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.scroll{overflow:auto;max-height:520px}table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line)}th{position:sticky;top:0;background:var(--card);font-size:12px;color:var(--muted)}
+td.num,th.num{text-align:right;white-space:nowrap}.up{color:var(--up);font-weight:700}.down{color:var(--down);font-weight:700}
+input,select{font:inherit;color:var(--ink);background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:11px 14px;min-width:0}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}.filters input{flex:1 1 260px}
+.photo{aspect-ratio:16/10;width:100%;object-fit:cover;border-radius:14px;margin-bottom:12px;background:var(--card2)}
+.tag{display:inline-block;font-size:12px;font-weight:700;color:var(--accent);background:var(--card2);border-radius:999px;padding:3px 11px;margin-bottom:8px}
+dl{display:grid;grid-template-columns:1fr auto;gap:6px 12px;margin:14px 0 0}dt{color:var(--muted)}dd{margin:0;text-align:right;font-weight:700}
+footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:14px}footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 24px}footer .row{gap:20px}
+main.doc{max-width:820px;margin:32px auto;padding:28px;background:var(--card);border:1px solid var(--line);border-radius:20px}
+main.doc h1{font-size:30px;line-height:1.2;margin:0 0 12px}main.doc h2{font-size:18px;margin:28px 0 8px}
+@media (max-width:860px){main.doc{margin:16px}.hero{padding-top:48px;padding-bottom:32px}nav{gap:12px;font-size:13px}.wrap{padding:0 16px}}
+/* MTV / ÖTV: metinler sayfa genişliğinde */
+.tax .sub{max-width:none}
+.fields{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin:12px 0}
+.fields label{display:grid;gap:6px;font-size:13px;font-weight:700;color:var(--muted)}
+.tax th{position:static}.tax tbody th{font-size:14px;color:var(--ink)}
+.tax td.rate{color:var(--accent);font-weight:700}
+.tax tr.on>*,.tax td.on{background:var(--card2);color:var(--accent);font-weight:800}
+.tax tr.on td:nth-child(n+3){font-weight:400;color:var(--ink)}
+dt.strong,dd.strong{color:var(--accent);font-size:18px;font-weight:800}
+.notes{margin:16px 0 0;padding-left:18px;color:var(--muted);font-size:14px}
+.xscroll{overflow-x:auto}
+.btn.store{display:inline-flex;align-items:center;gap:10px}
+h1 span{color:var(--accent)}
+/* Dil menüsü: bayrak + ok */
+.lang{position:relative}
+.lang summary{display:flex;align-items:center;gap:8px;list-style:none;cursor:pointer;padding:8px 10px;border-radius:10px;background:var(--card)}
+.lang summary::-webkit-details-marker{display:none}
+.flag{display:block;width:27px;height:18px;border-radius:3px}
+.arrow{width:6px;height:6px;border:solid var(--muted);border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+.lang[open] .arrow{transform:translateY(2px) rotate(225deg)}
+.lang>div{position:absolute;right:0;top:calc(100% + 6px);display:grid;gap:4px;padding:6px;border-radius:10px;background:var(--card);box-shadow:0 8px 24px rgba(0,0,0,.45);z-index:20}
+.lang>div a{display:block;padding:7px 8px;border-radius:8px}
+.lang>div a:hover,.lang>div a[aria-current]{background:var(--card2)}
+/* Üst menü bağlantıları: dil menüsüyle aynı kutu (açık temada beyaz) */
+.top nav{gap:8px}
+.top nav a{display:block;background:var(--card);border-radius:10px;padding:7px 12px}
+/* Bölüm başlıkları yeşil */
+section h2,main.doc h2{color:var(--accent)}
+/* Karşılaştırma: tam genişlik tablo, sağda araç sayısı */
+.cmphead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px 24px;margin-bottom:16px}
+.cmphead .sub{margin-bottom:0}
+.seg{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:var(--muted)}
+.seg button{font:inherit;font-size:16px;width:44px;height:40px;cursor:pointer;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px}
+.seg button[aria-pressed=true]{background:var(--accent);color:var(--onaccent)}
+#cmptable{width:100%;table-layout:fixed;font-size:16px}
+#cmptable th{position:static;vertical-align:top}
+#cmptable tr:first-child>td{width:160px}
+#cmptable th select{width:100%;margin-bottom:12px;font-size:15px;color:var(--ink)}
+#cmptable th .photo{display:block;margin-bottom:6px}
+#cmptable th a{font-weight:400}
+#cmptable tr+tr th{font-size:13px;vertical-align:middle}
+#cmptable td{font-weight:600}
+#cmptable td.best{color:var(--accent);font-weight:800;background:var(--card2)}
+/* Araç seçimi: ok kenardan içeride, başlık yazıları yeşil */
+#cmptable th select{appearance:none;-webkit-appearance:none;color:var(--accent);font-weight:800;padding-right:40px;text-overflow:ellipsis;cursor:pointer;background:var(--card2) linear-gradient(45deg,transparent 50%,var(--accent) 50%) right 21px center/6px 6px no-repeat;background-image:linear-gradient(45deg,transparent 50%,var(--accent) 50%),linear-gradient(135deg,var(--accent) 50%,transparent 50%);background-position:right 22px center,right 16px center}
+#cmptable th select option{color:var(--ink);font-weight:400}
+/* Uzun adlar için kutuya yer aç; kutular yazı boyutundan bağımsız aynı yükseklikte */
+#cmptable tr:first-child>td{width:128px}
+#cmptable tr:first-child th{padding-left:6px;padding-right:6px}
+#cmptable th select{height:44px;padding:0 30px 0 10px;background-position:right 17px center,right 11px center}
+/* Telefon: logo ve dil menüsü üst satırda, menü altta tek satır (yana kaydırılır) */
+@media (max-width:860px){
+.top .wrap{gap:8px;padding-top:10px;padding-bottom:10px}
+.top nav{order:3;width:calc(100% + 32px);margin:0 -16px;padding:0 16px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:6px}
+.top nav::-webkit-scrollbar{display:none}
+.top nav a{flex:none;white-space:nowrap}
+}
+/* Telefon düzeni */
+@media (max-width:860px){
+.top nav{width:100%;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);overflow:visible}
+.top nav a{text-align:center;padding:7px 4px}
+}
+@media (max-width:600px){
+.hero .row .btn{justify-content:center;text-align:center}
+.hero .row>.btn:not(.store){flex:1 0 100%}
+.hero .row>.btn.store{flex:1 1 0}
+.stats{grid-template-columns:1fr 1fr;gap:10px}
+.card{padding:14px}
+th,td{padding:8px 5px;font-size:13px}
+/* Karşılaştırma: araç seçimleri alt alta, değerler ekrana sığan sütunlarda, satır adı üstte */
+#cmptable{display:block;min-width:0!important}
+#cmptable tbody{display:block}
+#cmptable tr{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));column-gap:4px}
+#cmptable tr:first-child>td{display:none}
+#cmptable tr:first-child>th{display:contents}
+#cmptable th select{grid-column:1/-1;order:1}
+#cmptable th .photo{order:2;margin:0}
+#cmptable th a{order:3;font-size:10px;overflow-wrap:anywhere;padding-bottom:8px}
+#cmptable tr+tr th{grid-column:1/-1;border:0;padding-bottom:0}
+#cmptable td{overflow-wrap:anywhere;font-size:13px}
+}
+/* Telefon: şarj araması ve konum butonu yan yana */
+@media (max-width:600px){
+#sarj .filters{flex-wrap:nowrap;gap:8px}
+#sarj .filters input{flex:1 1 0;width:0}
+#sarj .filters .btn{flex:none;padding-left:12px;padding-right:12px;font-size:13px;white-space:nowrap}
+}
+/* Telefon: alt bilgideki sözleşme bağlantıları tek satırda */
+@media (max-width:600px){
+footer .row{flex-wrap:nowrap;width:100%;justify-content:space-between;gap:6px}
+footer .row a{white-space:nowrap;font-size:clamp(10px,3.1vw,13px)}
+}
+/* Telefon: telif satırı ortalı */
+@media (max-width:600px){footer .wrap>div:last-child{width:100%;text-align:center}}
+/* Telefon: açılış yazıları ortalı, üstte boşluk, başlık altı yeşil çizgi */
+@media (max-width:860px){
+.wrap.hero{padding-top:36px;padding-bottom:32px}
+.hero h1,.hero .slogan,.hero .kicker,.hero p.lead{text-align:center}
+.hero p.lead{margin-left:auto;margin-right:auto}
+.top{border-bottom:2px solid var(--accent)}
+}
+/* Tür seçimi: ok kenardan içeride */
+#ptype{appearance:none;-webkit-appearance:none;padding-right:40px;cursor:pointer;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:right 22px center,right 16px center;background-size:6px 6px;background-repeat:no-repeat}
+/* Telefon: fiyat araması ve tür seçimi yan yana */
+@media (max-width:600px){
+#fiyatlar .filters{flex-wrap:nowrap;gap:8px}
+#fiyatlar .filters input{flex:1 1 0;width:0}
+#ptype{flex:none;padding-left:12px;padding-right:34px;font-size:14px;background-position:right 18px center,right 12px center}
+}
+@media (max-width:600px){#fiyatlar .filters input,#sarj .filters input{font-size:14px;padding-left:12px;padding-right:8px}}
+/* Menü bağlantıları: bölüm başlığı yapışkan üst menünün hemen altında durur (--top: menü yüksekliği, site.js ölçer;
+   32px = bölümün 48px üst boşluğu eksi başlık üstünde kalacak 16px) */
+section{scroll-margin-top:calc(var(--top,64px) - 32px)}
+@media (max-width:860px){section{scroll-margin-top:calc(var(--top,136px) - 32px)}}

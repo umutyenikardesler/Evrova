@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
+import { Linking } from 'react-native';
 
 export type Coords = { lat: number; lon: number };
 export type LocStatus = 'idle' | 'loading' | 'ready' | 'denied' | 'unavailable' | 'failed';
@@ -10,7 +11,7 @@ export function useUserLocation() {
   /** "İlçe, İl" (geocoding başarısızsa null). */
   const [place, setPlace] = useState<string | null>(null);
 
-  const locate = useCallback(async (ask: boolean) => {
+  const locate = useCallback(async (manual: boolean) => {
     let Location: typeof import('expo-location');
     try {
       Location = await import('expo-location');
@@ -20,8 +21,10 @@ export function useUserLocation() {
     }
     try {
       let perm = await Location.getForegroundPermissionsAsync();
-      if (!perm.granted && ask && perm.canAskAgain) perm = await Location.requestForegroundPermissionsAsync();
-      if (!perm.granted) { setStatus(ask ? 'denied' : 'idle'); return; }
+      if (!perm.granted && perm.canAskAgain) perm = await Location.requestForegroundPermissionsAsync();
+      // İzin kalıcı olarak reddedildiyse butona basınca cihaz ayarları açılır (sistem penceresi bir daha çıkmaz).
+      else if (!perm.granted && manual) await Linking.openSettings();
+      if (!perm.granted) { setStatus('denied'); return; }
       setStatus('loading');
       const pos = await Location.getCurrentPositionAsync({ accuracy: Location.Accuracy.Balanced });
       setCoords({ lat: pos.coords.latitude, lon: pos.coords.longitude });
@@ -36,11 +39,11 @@ export function useUserLocation() {
         setPlace(null);
       }
     } catch {
-      setStatus('unavailable');
+      setStatus('failed'); // ör. konum servisi kapalı; buton görünür kalır, tekrar denenebilir
     }
   }, []);
 
-  // İzin daha önce verildiyse sayfa açılırken sessizce konumu al.
+  // Sayfa açılınca konum otomatik alınır (gerekirse izin istenir).
   useEffect(() => {
     const timer = setTimeout(() => { void locate(false); }, 0);
     return () => clearTimeout(timer);

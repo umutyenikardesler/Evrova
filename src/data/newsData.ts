@@ -3,6 +3,726 @@ import type { NewsItem } from '../types.ts';
 
 export const NEWS_DATA: NewsItem[] = [
   {
+    "id": "n92",
+    "cat": "software",
+    "published": "2026-12-24",
+    "readMin": 2,
+    "source": {
+      "name": "donanimhaber",
+      "url": "https://www.donanimhaber.com/tesla-nin-direksiyonsuz-otomobili-ilk-sahibine-ulasti--214601"
+    },
+    "title": {
+      "tr": "Tesla'nın direksiyonsuz Cybercab'i otonom sürüşle ilk sahibine ulaştı",
+      "en": "Tesla's steering-wheel-free Cybercab drove itself to its first owner"
+    },
+    "body": {
+      "tr": [
+        "Tesla, direksiyon ve pedalı bulunmayan iki kişilik elektrikli aracı Cybercab'in ilk bireysel teslimatını gerçekleştirdi. Elon Musk'ın sosyal medyada duyurduğu teslimatta araç, Austin, Teksas'taki yerel Tesla Owners Club kurucusu Matt Holm'un evine sürücüsüz olarak gitti; Holm aracı, çok düşük hızlarda çalışan dokunmatik ekrandaki sanal joystick ile kendi garaj yoluna park etti.",
+        "2024'te tanıtılan ve geçen eylül ayında Austin'de ticari olarak hizmete giren Cybercab'in ABD liste fiyatı 29.990 dolar; Holm'un vergi ve diğer ücretler dahil toplam ödemesi 32.299 doları biraz geçti. Otonom sürüş ilk ay ücretsiz olsa da, satış sözleşmesine göre sonrasında aylık 299 dolarlık abonelik gerekiyor; abonelik olmadan araç otonom sürüş gerçekleştiremiyor.",
+        "Cybercab şu an için yalnızca Tesla'nın robotaksi hizmetinin faaliyet gösterdiği bölgelerde kullanılabiliyor ve özel sahipler aracı ticari amaçla kullanamıyor ya da yeniden satamıyor. Haber, teslimatın mesafe veya güzergah detayını içermiyor; tek belirtilen konum Austin, Teksas."
+      ],
+      "en": [
+        "Tesla has completed the first individual delivery of its two-seat Cybercab, an electric car with no steering wheel or pedals. Announced by Elon Musk on social media, the delivery saw the car drive itself, with no one inside, to the home of Matt Holm, founder of the Austin Tesla Owners Club; Holm then parked it in his driveway using a low-speed virtual joystick on the car's touchscreen.",
+        "Unveiled in 2024 and commercially launched in Austin last September, the Cybercab carries a US list price of $29,990; Holm's total with tax and fees came to a little over $32,299. Autonomous driving is free for the first month, but under his purchase contract a $299 monthly subscription applies afterward — without it, the car cannot drive itself at all.",
+        "For now, the Cybercab can only be used in areas where Tesla's robotaxi service operates, and private owners are barred from using it commercially or reselling it. The report gives no details on the delivery's distance or route, naming only Austin, Texas as the location."
+      ]
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla_Model_Y_2025_at_Santana_Row_dllu_01.jpg?width=960",
+      "author": "Dllu",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_2025_at_Santana_Row_dllu_01.jpg"
+    },
+    "date": {
+      "tr": "24 Ara",
+      "en": "Dec 24"
+    }
+  },
+  {
+    "id": "n88",
+    "cat": "battery",
+    "published": "2026-12-23",
+    "readMin": 2,
+    "source": {
+      "name": "electrive",
+      "url": "https://www.electrive.com/2026/12/23/nio-to-use-46-millimetre-catl-cells-from-2028-onwards/"
+    },
+    "title": {
+      "tr": "Nio, 2028'den itibaren CATL'nin 46 mm'lik hücrelerine geçecek",
+      "en": "Nio to switch to CATL's 46mm cells from 2028"
+    },
+    "body": {
+      "tr": [
+        "Çinli elektrikli araç üreticisi Nio, mevcut bataryalarında kullandığı NMC hücreleri CATL'nin 46 milimetre çapındaki silindirik \"46-serisi\" hücreleriyle değiştirmek için anlaşma imzaladı. Taraflar bu hafta ortak geliştirme, doğrulama, devreye alma ve seri üretim tedariki konusunda mutabık kaldı; geçişin 2028'de tamamlanması planlanıyor.",
+        "Nio CEO'su William Li, Aralık başındaki üçüncü çeyrek sonuçları görüşmesinde büyük silindirik hücrelere geçişin standardizasyon amacı taşıdığını, 2027'nin son çeyreğinden itibaren kademeli üretime başlanacağını ve hücre standardizasyonunun NMC batarya paketlerinin toplam maliyetini yüzde 10'dan fazla düşürebileceğini söylemişti. Şirketin Nio, Onvo ve Firefly markalarındaki mevcut paketler 75, 100 ve 102 kWh kapasitelerinde.",
+        "İki şirket aynı zamanda batarya değişim (swap) altyapısı ve standartlarını geliştirme, uzun ömürlü batarya teknolojisinde iş birliğini derinleştirme konusunda da anlaştı; Nio'nun hedefi bataryaların 15 yıl kullanım sonunda yüzde 85 sağlık durumunu (SoH) koruması. Ocak 2026'da imzalanan beş yıllık iş birliği anlaşmasının üzerine inşa edilen bu adım, CATL ile Nio arasındaki rekabetçi ama giderek derinleşen ortaklığın yeni bir aşaması oldu."
+      ],
+      "en": [
+        "Chinese EV maker Nio has signed an agreement with CATL to replace the NMC cells in its current battery packs with CATL's cylindrical \"46-series\" cells, which have a 46-millimetre diameter. The two companies agreed this week on joint development, validation, introduction and mass-production supply, with the switch targeted for completion in 2028.",
+        "Nio CEO William Li said during the company's Q3 earnings call in early December that moving to large cylindrical cells is meant to drive standardisation, with gradual production starting in the fourth quarter of 2027, and that cell standardisation could cut the overall cost of NMC battery packs by more than 10 percent. Nio, Onvo and Firefly vehicles currently use packs in 75, 100 and 102 kWh sizes.",
+        "The two companies also agreed to improve battery-swap infrastructure and standards and to deepen cooperation on long-life battery technology, with Nio aiming for packs to retain 85 percent of their state of health after 15 years of use. The move builds on a five-year cooperation agreement the companies signed in January 2026, marking a new stage in a relationship that is at once competitive and increasingly collaborative."
+      ]
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nio_ET7%2C_IAA_Mobility_2023%2C_Munich_(P1110356).jpg?width=960",
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Nio_ET7%2C_IAA_Mobility_2023%2C_Munich_(P1110356).jpg"
+    },
+    "date": {
+      "tr": "23 Ara",
+      "en": "Dec 23"
+    }
+  },
+  {
+    "id": "n90",
+    "cat": "commercial",
+    "published": "2026-12-22",
+    "readMin": 2,
+    "source": {
+      "name": "electrive",
+      "url": "https://www.electrive.com/2026/12/22/man-delivers-etgl-battery-electric-truck-to-first-german-customers/"
+    },
+    "title": {
+      "tr": "MAN, tam elektrikli eTGL kamyonunu Almanya'daki ilk müşterisine teslim etti",
+      "en": "MAN delivers its all-electric eTGL truck to its first German customer"
+    },
+    "body": {
+      "tr": [
+        "MAN Truck & Bus, 12 tonluk tam elektrikli eTGL modelini Almanya'daki ilk müşterisi, iç mekan yapı malzemeleri toptancısı W. & L. Jordan GmbH'ye teslim etti. Kassel merkezli ve Almanya genelinde 60'tan fazla şubesi, 170'ten fazla kamyonu bulunan şirket, aracı Berlin çevresindeki bölgesel dağıtımda filosunun ilk elektrikli kamyonu olarak kullanacak.",
+        "Şehir içi ve bölgesel dağıtım için tasarlanan eTGL, iki batarya paketiyle toplam 160 kWh kullanılabilir kapasite sunuyor ve bu sayede menzili 310 km'ye kadar çıkıyor; 250 kW'a varan şarj gücüyle bataryalar yaklaşık 35 dakikada yüzde 10'dan 80'e şarj olabiliyor. Araç 6,6 tona kadar yük taşıyabiliyor ve iki vitesli şanzımanla birlikte 210 kW güç üreten elektrikli tahrik sistemi, MAN'ın ağır eTruck serisiyle aynı modüler mimariyi paylaşıyor.",
+        "eTGL, Ekim 2026'dan bu yana MAN'ın Polonya'daki Kraków fabrikasında üretiliyor; bu tesis, ağır eTGX ve eTGS modellerinin üretildiği Münih'in ardından şirketin ikinci elektrikli kamyon üretim üssü oldu. MAN Truck & Bus Almanya Satış Direktörü Stefan Schall, uzun süredir müşterileri olan W. & L. Jordan'ın yeni tam elektrikli 12 tonluk kamyonlarını tercih eden ilk firmalardan biri olmasından memnuniyet duyduklarını belirtti."
+      ],
+      "en": [
+        "MAN Truck & Bus has delivered its 12-tonne, all-electric eTGL to its first German customer, interior-fittings wholesaler W. & L. Jordan GmbH. The Kassel-based company, which operates more than 60 locations and over 170 trucks across Germany, will use the vehicle as the first electric truck in its fleet for regional deliveries around Berlin.",
+        "Designed for urban and regional distribution, the eTGL packs two battery units for a total usable capacity of 160 kWh, giving it a range of up to 310 km, and can charge from 10 to 80 percent in around 35 minutes at up to 250 kW. The truck can carry up to 6.6 tonnes of payload, and its 210 kW electric drive with a two-speed gearbox shares its modular architecture with MAN's heavy eTruck line.",
+        "The eTGL has been rolling off the line at MAN's plant in Kraków, Poland since October 2026, making it the company's second electric-truck production site after Munich, where the heavier eTGX and eTGS are built. Stefan Schall, MAN Truck & Bus Germany's sales director, said the company was pleased that long-standing customer W. & L. Jordan was among the first to choose its new fully electric 12-tonne truck."
+      ]
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MAN_eTGX_20.540_IAA_Transportation_2026_(DSC1445).jpg?width=960",
+      "author": "MarcelX42",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:MAN_eTGX_20.540_IAA_Transportation_2026_(DSC1445).jpg"
+    },
+    "date": {
+      "tr": "22 Ara",
+      "en": "Dec 22"
+    }
+  },
+  {
+    "id": "n91",
+    "cat": "commercial",
+    "published": "2026-12-22",
+    "readMin": 2,
+    "source": {
+      "name": "electrive",
+      "url": "https://www.electrive.com/2026/12/22/hamburg-to-procure-280-additional-battery-electric-buses-by-2030/"
+    },
+    "title": {
+      "tr": "Hamburg, 2030'a kadar 280 ilave elektrikli otobüs alacak",
+      "en": "Hamburg to buy 280 more electric buses by 2030"
+    },
+    "body": {
+      "tr": [
+        "Almanya'nın Hamburg kentindeki iki belediye toplu taşıma işletmecisi Hamburger Hochbahn ve VHH (Verkehrsbetriebe Hamburg-Holstein), 2030'a kadar toplam 280 ilave tam elektrikli otobüs almak için federal hükümetin 500 milyar avroluk özel altyapı ve iklim fonundan yaklaşık 255 milyon avro alacak. Bu tutarın yaklaşık 153 milyon avrosu Hochbahn'a, 102 milyon avrosu ise VHH'ye tahsis edilecek.",
+        "Kent, halihazırda 710 tam elektrikli otobüs (432'si Hochbahn'da, 278'i VHH'de) işletiyor ve ulaşım senatörü Anjes Tjarks'a göre bu, Almanya'da herhangi bir şehrin sahip olduğu en büyük elektrikli otobüs filosu. Yeni siparişlerle birlikte filonun 2030'a kadar yaklaşık 990 araca, yani neredeyse bin otobüse ulaşması bekleniyor.",
+        "Hamburg yönetimi, dizel otobüslere kıyasla yılda yaklaşık 23 bin ton sera gazı emisyonu ve 7,5 milyon litre -kabaca 250 tanker yükü- yakıt tasarrufu öngörüyor. Tjarks, hedefin neredeyse tamamen elektrikli bir otobüs filosuna ulaşmak olduğunu belirtirken, elektrikli otobüslerin satın alma maliyetinin dizel muadillerine kıyasla hâlâ belirgin şekilde yüksek kaldığını ve federal teşvik oranının 2026'da düştüğünü, 2027'de daha da gerilemesinin beklendiğini vurguladı."
+      ],
+      "en": [
+        "Hamburg's two municipal transit operators, Hamburger Hochbahn and VHH (Verkehrsbetriebe Hamburg-Holstein), will receive around €255 million from Germany's federal €500 billion special infrastructure and climate fund to buy a combined 280 additional battery-electric buses by 2030. About €153 million of that will go to Hochbahn and around €102 million to VHH.",
+        "The city already operates 710 battery-electric buses (432 with Hochbahn, 278 with VHH), which transport senator Anjes Tjarks says makes it the largest electric bus fleet of any German city. With the new order, the fleet is expected to grow to around 990 vehicles, nearly 1,000 buses, by 2030.",
+        "Hamburg's government estimates the move will save about 23,000 tonnes of greenhouse gas emissions and around 7.5 million litres of fuel a year compared with diesel buses, roughly 250 tanker loads. Tjarks said the goal is an almost fully electrified bus fleet, while noting that electric buses still cost significantly more to procure than diesel ones, and that the federal subsidy rate for e-buses fell in 2026 and is expected to decline further in 2027."
+      ]
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mercedes-Benz_eCitaro_IAA_2021_1X7A0220.jpg?width=960",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_eCitaro_IAA_2021_1X7A0220.jpg"
+    },
+    "date": {
+      "tr": "22 Ara",
+      "en": "Dec 22"
+    }
+  },
+  {
+    "id": "n89",
+    "cat": "charging",
+    "published": "2026-12-21",
+    "readMin": 2,
+    "source": {
+      "name": "electrive",
+      "url": "https://www.electrive.com/2026/12/21/renault-and-tohmo-bring-bidirectional-charging-to-multi-family-homes/"
+    },
+    "title": {
+      "tr": "Renault ve Tohmo, apartmanlar için çift yönlü şarj hizmeti başlattı",
+      "en": "Renault and Tohmo launch bidirectional charging for apartment buildings"
+    },
+    "body": {
+      "tr": [
+        "Renault, şarj altyapısı şirketi Tohmo (eski adıyla Zeplug) ve enerji toplayıcısı The Mobility House ile birlikte Fransa'da apartman sakinleri için çift yönlü (V2G) şarj hizmeti başlattı. Şirketlere göre bu, Avrupa'da bu türden ilk ticari teklif; araç bataryasından elektriği şebekeye geri vererek müşterilerin belirli koşullarda yılda yaklaşık 120 avro tasarruf etmesi hedefleniyor.",
+        "Hizmet, Renault ve Tohmo'nun geliştirdiği çift yönlü \"Plug Inn Powerbox\" şarj ünitesini gerektiriyor; The Mobility House ise güç akışını şebeke ihtiyacına göre otomatik olarak yönetiyor. Kullanıcılar My Renault veya My Alpine uygulamasından kalkış saatini, şarj seviyesini ve minimum batarya seviyesini belirliyor; araç talebin düşük olduğu saatlerde şarj oluyor, yoğun talep saatlerinde ise şebekeye güç veriyor.",
+        "Hizmetten yararlanmak için binanın en az on araçlık kapalı otoparka sahip olması ve başlangıçta yeni veya altı aydan kısa süre önce alınmış, V2G destekli bir Renault ya da Alpine'e sahip olunması gerekiyor. Şarj ünitesinin maliyeti bina yönetiminin mevcut anlaşmasına göre 799-1.149 avro arasında değişirken, aylık temel ücret ilk altı ay 6,90 avro, sonrasında 16,90 avro olarak uygulanacak; 2027 içinde teklifin Dacia Spring sahiplerine de genişletilmesi planlanıyor."
+      ],
+      "en": [
+        "Renault has teamed up with charging infrastructure company Tohmo (formerly Zeplug) and energy aggregator The Mobility House to launch a bidirectional (V2G) charging service for residents of multi-family buildings in France. The companies describe it as the first commercial offer of its kind in Europe, feeding electricity from the car's battery back into the grid to help customers save an estimated €120 a year under certain conditions.",
+        "The service runs on a bidirectional wallbox called \"Plug Inn Powerbox,\" developed by Renault and operated by Tohmo, while The Mobility House automatically manages power flows according to grid needs. Customers set their departure time, charge level and minimum battery level in the My Renault or My Alpine app; the car charges when demand is low and feeds power back during peak periods.",
+        "To qualify, a building needs indoor parking with at least ten spaces, and initially only owners of new or less-than-six-month-old V2G-capable Renault or Alpine EVs are eligible. The wallbox costs between €799 and €1,149 depending on the building's existing charging agreement, with a monthly base fee of €6.90 for the first six months rising to €16.90 after that; the offer is expected to extend to Dacia Spring owners during 2027."
+      ]
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Renault_Zo%C3%A9_-_Ladestation_Bahnhof_T%C3%A4gerwilen-Dorf.jpg?width=960",
+      "author": "JoachimKohler-HB",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Renault_Zo%C3%A9_-_Ladestation_Bahnhof_T%C3%A4gerwilen-Dorf.jpg"
+    },
+    "date": {
+      "tr": "21 Ara",
+      "en": "Dec 21"
+    }
+  },
+  {
+    "id": "n85",
+    "cat": "moto",
+    "published": "2026-12-20",
+    "readMin": 2,
+    "source": {
+      "name": "donanimhaber.com",
+      "url": "https://www.donanimhaber.com/1-200-dolarlik-elektrikli-motosiklet-vinfast-kinet-tanitildi--214427"
+    },
+    "title": {
+      "tr": "VinFast'ın 1.200 dolarlık elektrikli motosikleti Kinet tanıtıldı",
+      "en": "VinFast unveils $1,200 electric motorcycle Kinet"
+    },
+    "body": {
+      "tr": [
+        "Vietnamlı üretici VinFast, yeni elektrikli motosikleti Kinet'i Filipinler'de satışa sundu. Model, batarya abonelik seçeneğiyle 77.900 Filipin pesosu (yaklaşık 1.200 dolar), her iki bataryanın da dahil olduğu seçenekte ise 103.300 peso (yaklaşık 1.600 dolar) fiyatla sunuluyor.",
+        "Kinet, 5.200 watt gücünde bir göbek motoruyla çalışıyor; 50 km/sa hıza 6 saniyenin altında ulaşabiliyor ve azami hızı 90 km/sa. Araçta toplam 3 kWh kapasiteli, her biri 1,5 kWh'lik iki LFP batarya bulunuyor; tam şarjla menzil 145 km'ye kadar çıkabiliyor.",
+        "Motosiklette 14 inç tekerlekler, TFT ekran, GPS takibi, coğrafi çitleme, akıllı anahtar, yokuş kalkış desteği, geri vites modu, IP67 su ve toz koruması ile 22 litreye kadar sele altı depolama alanı yer alıyor."
+      ],
+      "en": [
+        "Vietnamese manufacturer VinFast has launched its new electric motorcycle, the Kinet, in the Philippines. It is priced at 77,900 Philippine pesos (about $1,200) with a battery subscription, or 103,300 pesos (about $1,600) with both batteries included.",
+        "The Kinet runs on a 5,200-watt hub motor, reaching 50 km/h in under six seconds with a top speed of 90 km/h. It carries two 1.5 kWh LFP batteries for a total of 3 kWh, giving a range of up to 145 km on a full charge.",
+        "The bike features 14-inch wheels, a TFT display, GPS tracking, geofencing, a smart key, hill-start assist, a reverse mode, IP67 water and dust resistance, and up to 22 liters of under-seat storage."
+      ]
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Newone_-_Yellow_VinFast_Evo200_electric_scooter.jpg?width=960",
+      "author": "Newone",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Newone_-_Yellow_VinFast_Evo200_electric_scooter.jpg"
+    },
+    "date": {
+      "tr": "20 Ara",
+      "en": "Dec 20"
+    }
+  },
+  {
+    "id": "n75",
+    "cat": "charging",
+    "published": "2026-12-19",
+    "readMin": 2,
+    "source": {
+      "name": "electrive.com",
+      "url": "https://www.electrive.com/2026/12/19/gm-adds-around-900-red-e-fast-chargers-to-energy-pass-network/"
+    },
+    "title": {
+      "tr": "GM, Energy Pass ağına Red E'nin yaklaşık 900 hızlı şarj noktasını ekliyor",
+      "en": "GM adds around 900 Red E fast chargers to its Energy Pass network"
+    },
+    "body": {
+      "tr": [
+        "General Motors, ABD'deki Energy Pass şarj hizmetini, Red E'nin işlettiği yaklaşık 900 DC hızlı şarj noktasını ekleyerek genişletiyor. Entegrasyon, Chevrolet, GMC ve Cadillac elektrikli araç sahiplerine, kendi marka uygulamaları (myChevrolet, myGMC, myCadillac) üzerinden şarj noktası bulma, oturum başlatma ve ödeme yapma imkânı sunan bir ağ daha kazandırıyor; Energy Pass'e kayıt ücretsiz, sürücüler yalnızca tükettikleri elektrik için ödeme yapıyor.",
+        "GM, Red E'nin eklenmesiyle hizmetin ABD'deki halka açık DC hızlı şarj noktalarının yaklaşık yüzde 70'ini kapsamaya yaklaştığını belirtiyor. Yeni entegre edilen istasyonların konumları henüz açıklanmadı; sürücüler bunları araç uygulamalarındaki haritada Energy Pass kabul eden noktalar olarak görebilecek. Detroit merkezli Red E, Plug & Charge özelliğini destekliyor; bu özellik Energy Pass'te etkinleştirildiğinde uyumlu araçlar şarj cihazına bağlanınca otomatik olarak kimlik doğruluyor ve ödeme arka planda gerçekleşiyor. Birçok Red E istasyonu hem CCS hem de NACS bağlantısı sunarak farklı araç modelleriyle uyumluluğu artırıyor.",
+        "GM'nin halka açık şarjdan sorumlu yöneticisi Will Hotchkiss, Red E'nin de GM gibi Detroit merkezli olduğunu ve şehir merkezlerinde, kırsal bölgelerde ve otoyol çevresinde şarj altyapısını büyütmede hızla öne çıkan bir oyuncu olduğunu söyledi. Red E CEO'su Abass El-Hage ise iki şirketin basit ve güvenilir halka açık şarj konusunda ortak bir anlayışa sahip olduğunu, Chevrolet, GMC ve Cadillac sürücülerinin artık zaten kullandıkları uygulama üzerinden Red E şarj noktalarına erişebileceğini belirtti. GM, ocak ayında Energy Pass'e 5.000'den fazla Electrify America hızlı şarj noktasını eklemişti."
+      ],
+      "en": [
+        "General Motors is expanding its US Energy Pass charging service by adding around 900 DC fast chargers operated by Red E. The integration gives Chevrolet, GMC and Cadillac EV drivers another network where they can find stations, start sessions and pay through their existing brand apps (myChevrolet, myGMC, myCadillac); joining Energy Pass is free, and drivers pay only for the electricity they use.",
+        "GM says adding Red E brings Energy Pass closer to covering about 70% of public DC fast chargers in the US. The newly integrated stations' locations haven't been disclosed yet; drivers will see them marked as accepting Energy Pass on the map in their vehicle app. Detroit-based Red E supports Plug & Charge, so once the feature is activated in Energy Pass, compatible vehicles authenticate automatically when plugged in and payment happens in the background. Many Red E sites offer both CCS and NACS connectors, widening compatibility across vehicle models.",
+        "Will Hotchkiss, GM's head of public charging, said Red E, like GM, is headquartered in Detroit and is growing quickly as a key player in building out charging in city centers, underserved rural areas and along highway corridors. Red E CEO Abass El-Hage said the two companies share a commitment to simple, reliable public charging, and that Chevrolet, GMC and Cadillac drivers can now reach Red E's network through the app they already use. GM had already added more than 5,000 Electrify America fast-charging locations to Energy Pass in January."
+      ]
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chevrolet_Bolt_EV_charging_at_Rivian_fast_charger_in_West_Hartford%2C_CT_July_2026.jpg?width=960",
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chevrolet_Bolt_EV_charging_at_Rivian_fast_charger_in_West_Hartford%2C_CT_July_2026.jpg"
+    },
+    "date": {
+      "tr": "19 Ara",
+      "en": "Dec 19"
+    }
+  },
+  {
+    "id": "n80",
+    "cat": "moto",
+    "published": "2026-12-19",
+    "readMin": 2,
+    "source": {
+      "name": "newatlas.com",
+      "url": "https://newatlas.com/motorcycles/vmoto-ts-street-hunter-s/"
+    },
+    "title": {
+      "tr": "Vmoto TS Street Hunter S: 30 dakikada şarj olan elektrikli şehir motosikleti",
+      "en": "Vmoto TS Street Hunter S: an electric commuter bike that charges in 30 minutes"
+    },
+    "body": {
+      "tr": [
+        "Avustralyalı Vmoto, streetfighter tarzı gövdeye sahip elektrikli şehir motosikleti TS Street Hunter S'i tanıttı. Motosiklet, her biri 74V/30Ah kapasiteli ve çıkarılabilir iki NCM lityum-iyon bataryayla çalışıyor; iki batarya birden takılıyken WMTC Aşama 3 döngüsünde azami 119 km menzil iddia ediliyor.",
+        "Şarj süresi kullanılan cihaza göre değişiyor: standart şarj cihazıyla batarya başına 3 saat, opsiyonel 74V/20A hızlı şarj cihazıyla 1,5 saat sürerken, opsiyonel 6,6 kW'lık süper hızlı şarj cihazı bir bataryayı yalnızca 30 dakikada dolduruyor (Vmoto'nun teknik tablosu bunu yüzde 20'den yüzde 100'e, ürün açıklaması ise yüzde 0'dan yüzde 80'e olarak veriyor). Motor azami 12,6 beygir güç ve 230 Nm tork üretiyor; azami hız 110 km/saat ile klasik bir 125 cc'lik motosikletle kıyaslanabiliyor. Araçta dört sürüş modu, hidrolik amortisör, ABS ve çekiş kontrolü bulunuyor; boş ağırlığı (bataryasız) 124 kg, koltuk yüksekliği 750 mm.",
+        "TS Street Hunter S'in fiyatı ve satışa çıkacağı pazarlar henüz netleşmedi; New Atlas, ABD'de satışa çıkmasının \"pek olası görünmediğini\", Avrupa'da ise kademeli bir lansmanın en iyi ihtimal olduğunu belirtiyor."
+      ],
+      "en": [
+        "Australian company Vmoto has unveiled the TS Street Hunter S, an electric commuter motorcycle with a streetfighter-style body. It runs on two removable 74V, 30Ah NCM lithium-ion batteries, claiming a maximum range of 74 miles (119 km) on the WMTC Stage 3 cycle with both packs installed.",
+        "Charging time depends on the equipment used: 3 hours per battery with the standard charger, 1.5 hours with the optional 74V, 20A fast charger, and as little as 30 minutes per battery with an optional 6.6 kW super-fast charger (Vmoto's spec sheet quotes that figure for 20-100%, while its main product page quotes 0-80%). The motor delivers a peak 12.6 hp and 169.6 lb-ft (230 Nm) of torque, with a top speed of 68 mph (110 km/h) that New Atlas compares to a conventional 125cc motorcycle. The bike has four riding modes, hydraulic damping suspension, ABS and traction control, with a claimed weight of 273 lb (124 kg) without batteries and a 29.5 in (750 mm) seat height.",
+        "Pricing and market availability haven't been confirmed yet; New Atlas says a US launch looks \"highly unlikely,\" while a staggered European rollout is the best-case scenario."
+      ]
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2020_CSC_City_Slicker_electric_motorcycle.jpg?width=960",
+      "author": "Kdavies5",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:2020_CSC_City_Slicker_electric_motorcycle.jpg"
+    },
+    "date": {
+      "tr": "19 Ara",
+      "en": "Dec 19"
+    }
+  },
+  {
+    "id": "n79",
+    "cat": "commercial",
+    "published": "2026-12-18",
+    "readMin": 2,
+    "source": {
+      "name": "electrive.com",
+      "url": "https://www.electrive.com/2026/12/18/geodis-and-sennder-expand-castrols-belgium-germany-electric-truck-corridor/"
+    },
+    "title": {
+      "tr": "Geodis ve Sennder, Castrol'ün Belçika-Almanya elektrikli kamyon koridorunu genişletiyor",
+      "en": "Geodis and Sennder expand Castrol's Belgium-Germany electric truck corridor"
+    },
+    "body": {
+      "tr": [
+        "Lojistik şirketi Geodis ile filo işletmecisi Sennder, petrol şirketi Castrol için Belçika ile Almanya arasında işlettikleri tamamen elektrikli karayolu nakliye koridorunu genişletiyor. Gent, Elsdorf ve Evergem'i birbirine bağlayan koridor, iki adet 42 tonluk bataryalı elektrikli kamyonla başlamıştı ve şimdi dört araca çıkarılıyor; kamyonlar her iş günü Castrol'ün Belçika ve Almanya'daki depoları arasında birden fazla sefer yaparak toplam yaklaşık 2.400 kilometre kat ediyor, şarj ise sürücülerin yasal dinlenme molalarında gerçekleştiriliyor.",
+        "Koridorda Geodis stratejik lojistik ortağı olarak zaman kısıtlarına ve emisyon hedeflerine uygun taşımacılığı koordine ederken, Sennder veri odaklı planlama, yük doluluğu ve şarj uygunluğuyla elektrikli filonun operasyonunu yönetiyor; Castrol ise koridordan elde ettiği bulguları tüm dağıtım ağını elektrikliye geçirmek için kullanıyor. Sennder'in hesaplamalarına göre 17 Temmuz-3 Kasım 2026 arasındaki operasyonlar, aynı güzergahtaki eşdeğer dizel seferlere kıyasla yaklaşık 123 ton CO2 eşdeğeri tasarruf sağladı; bu hesap Smart Freight Centre'ın GLEC çerçevesine dayanıyor.",
+        "Geodis'te Satınalma Sözleşme Yöneticisi Vojkan Antic, yakın iş birliğinin şirketin iddialı karbonsuzlaşma hedeflerini operasyonel gerçekliğe dönüştürdüğünü ve ağır yük taşımacılığının elektrifikasyonunun bu koridorda bugün itibarıyla uygulanabilir olduğunu söyledi. Sennder'in Yeşil İş ve e-Mobilite Başkanı Otto Gussenhoven ise şirketin elektrikli kamyonlarının tek bir günde 600 kilometreye ulaştığını, ortak yaklaşımın elektrikli araçları sıfır egzoz emisyonuyla ekonomik ve operasyonel olarak rekabetçi hale getirdiğini belirtti."
+      ],
+      "en": [
+        "Logistics provider Geodis and fleet operator Sennder are expanding the fully electric road-freight corridor they run for oil company Castrol between Belgium and Germany. Connecting Ghent, Elsdorf and Evergem, the corridor started with two battery-electric 42-tonne trucks and is now growing to four vehicles; the trucks make multiple trips each working day between Castrol's warehouses in Belgium and Germany, covering a combined distance of about 2,400 km, with charging done during drivers' legally mandated rest periods.",
+        "Geodis acts as the strategic logistics partner, coordinating transport within time constraints and emissions targets, while Sennder manages the electric fleet's deployment through data-driven scheduling, load utilization and charging availability; Castrol is using insights from the corridor to inform the electrification of its wider distribution network. Per Sennder's calculations, operations between July 17 and November 3, 2026 avoided an estimated 123 tonnes of CO2-equivalent compared with equivalent diesel trips on the same route, based on the Smart Freight Centre's GLEC framework.",
+        "Vojkan Antic, procurement contract manager at Geodis, said close collaboration is turning the company's ambitious decarbonization goals into operational reality, and that electrifying heavy-duty transport is viable on this corridor today. Otto Gussenhoven, head of commercial for green business and e-mobility at Sennder, said the company's electric trucks have covered 600 km in a single day of operation, and that the joint approach made EVs economically and operationally competitive with zero tailpipe emissions."
+      ]
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IAA_Transportation_2026%2C_Hanover_(20260914-P1087090).jpg?width=960",
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:IAA_Transportation_2026%2C_Hanover_(20260914-P1087090).jpg"
+    },
+    "date": {
+      "tr": "18 Ara",
+      "en": "Dec 18"
+    }
+  },
+  {
+    "id": "n82",
+    "cat": "battery",
+    "published": "2026-12-18",
+    "readMin": 2,
+    "source": {
+      "name": "electrive.com",
+      "url": "https://www.electrive.com/2026/12/18/durr-and-univercell-test-dry-coating-for-battery-cells/"
+    },
+    "title": {
+      "tr": "Dürr ve UniverCell, bataryada çözücüsüz kuru kaplama yöntemini hücre düzeyinde test ediyor",
+      "en": "Dürr and UniverCell test solvent-free dry electrode coating at cell level"
+    },
+    "body": {
+      "tr": [
+        "Tesis üreticisi Dürr Systems ile Alman hücre üreticisi UniverCell, elektrotların çözücü kullanılmadan kaplandığı \"kuru kaplama\" teknolojisini test etmek için yaklaşık altı ay sürecek bir geliştirme ortaklığı kurdu. Çalışma, Dürr'ün X.Cellify DC adını verdiği süreci elektrottan tam hücreye kadar tüm üretim zincirinde deneyecek.",
+        "Yöntemde toz haldeki elektrot malzemesi kalenderlerle bağımsız bir film haline getirilip sıkıştırılıyor, ardından bu film akım toplayıcı folyonun her iki yüzüne lamine ediliyor; teknik şartları karşılamayan malzeme son adımdan önce sürece geri besleniyor. Dürr, çözücü, kurutma fırını veya çözücü geri kazanım sistemi gerekmediği için yöntemin ıslak kaplamaya kıyasla yaklaşık yüzde 65 daha az tesis alanı ve belirgin ölçüde daha az enerji gerektirdiğini söylüyor. Testler önce LFP elektrotlarıyla başlayacak, ardından NMC'ye geçilecek.",
+        "Dürr'e göre süreç prensip olarak katı hal bataryalar için de uygun, ancak seri üretime dair bir takvim henüz açıklanmadı. Volkswagen'in batarya birimi PowerCo da 2023'ten bu yana Koenig & Bauer ile kuru kaplama üzerinde çalışıyor ve o dönem hücre üretiminde yüzde 30'a varan enerji tasarrufu öngörmüştü."
+      ],
+      "en": [
+        "Plant maker Dürr Systems and German cell manufacturer UniverCell have entered a roughly six-month development partnership to test \"dry coating\" technology, in which electrodes are coated without solvents. The project will trial Dürr's X.Cellify DC process across the full production chain, from electrode to finished cell.",
+        "In the process, powdered electrode material is formed into a free-standing film by calenders and compacted, then laminated onto both sides of the current-collector foil; material that fails specification can be fed back in before the final step. Dürr says that because no solvents, drying ovens or solvent-recovery systems are needed, the process requires about 65% less plant space and significantly less energy than wet coating. Testing will begin with LFP electrodes before moving to NMC.",
+        "According to Dürr, the process is in principle suitable for solid-state batteries too, though no production timeline has been announced. Volkswagen's battery unit PowerCo has also been working on dry coating with Koenig & Bauer since 2023, and had projected energy savings of up to 30% in cell production."
+      ]
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lithium-Ionen-Accumulator.jpg?width=960",
+      "author": "Claus Ableiter",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Lithium-Ionen-Accumulator.jpg"
+    },
+    "date": {
+      "tr": "18 Ara",
+      "en": "Dec 18"
+    }
+  },
+  {
+    "id": "n83",
+    "cat": "charging",
+    "published": "2026-12-18",
+    "readMin": 2,
+    "source": {
+      "name": "electrive.com",
+      "url": "https://www.electrive.com/2026/12/18/hubber-plots-30-members-only-ev-charging-hubs-across-london-by-2028/"
+    },
+    "title": {
+      "tr": "Hubber, Londra'da filo araçları için 30 üyelik esaslı hızlı şarj üssü kuracak",
+      "en": "Hubber to build 30 members-only fast-charging hubs across London"
+    },
+    "body": {
+      "tr": [
+        "İngiliz girişim Hubber, ticari elektrikli araç filoları için üyelik esaslı, ultra hızlı şarj üsleri kurmayı planlıyor. Şirketin Southwark'taki ilk tesisi önümüzdeki yılın başında açılacak; 600 kW'a kadar güç sunan 24 şarj noktasına sahip olacak. Hedef, 2028 sonuna kadar Londra'da 30 \"PowerHub\" açmak; planlar Manchester ve diğer İngiltere ile Avrupa şehirlerinde 20 ek tesisi de kapsıyor.",
+        "Üsler; taksi ve özel sürüş hizmeti operatörleri, kurye şirketleri ve zanaatkârlar gibi profesyonel sürücüleri hedefliyor ve sürücü dinlenme alanı, tuvalet, sıcak yemek ile kahve, araç yıkama ve temel bakım gibi hizmetler sunacak. Hubber CEO'su Harry Fox, amacın gelirini aracına bağlı sürücüler için duraksama süresini azaltmak olduğunu, araçların 20 dakikadan kısa sürede şarj olup yola dönebileceğini belirtiyor. Uber, şirketin ilk teyit edilmiş müşterisi.",
+        "Hubber, kentsel şebeke bağlantılarını kullanarak 20 MW'lık modüler veri merkezi kapasitesi için de imar başvurusunda bulundu. Şirket, Energy Impact Partners, Extantia ve Zero Infinity Partners'ın ortaklaşa liderlik ettiği, aşırı talep gören 20 milyon dolarlık bir tohum yatırım turunu tamamladı."
+      ],
+      "en": [
+        "UK startup Hubber plans to build membership-based, ultra-fast charging hubs for commercial EV fleets. Its first site, in Southwark, London, opens early next year with 24 charging bays delivering up to 600 kW. The company aims for 30 \"PowerHubs\" across London by the end of 2028, with plans for 20 more sites in Manchester and other UK and European cities.",
+        "The hubs target professional drivers such as taxi and private-hire operators, delivery companies and tradespeople, offering a driver lounge, toilets, hot food and coffee, vehicle washing and basic maintenance. Hubber CEO Harry Fox says the goal is to cut downtime for drivers whose income depends on their vehicle, with cars able to charge and return to the road in under 20 minutes. Uber is the company's first confirmed customer.",
+        "Hubber has also filed planning applications for 20 MW of modular data-center capacity, using its urban grid connections. The company closed an oversubscribed $20 million seed round co-led by Energy Impact Partners, Extantia and Zero Infinity Partners."
+      ]
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Electrify_America_public_DC_fast-charging_terminal.jpg?width=960",
+      "author": "Oleg Yunakov",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Electrify_America_public_DC_fast-charging_terminal.jpg"
+    },
+    "date": {
+      "tr": "18 Ara",
+      "en": "Dec 18"
+    }
+  },
+  {
+    "id": "n73",
+    "cat": "battery",
+    "published": "2026-12-17",
+    "readMin": 2,
+    "source": {
+      "name": "electrive.com",
+      "url": "https://www.electrive.com/2026/12/17/catl-advances-solid-state-battery-development-with-seven-patent-applications/"
+    },
+    "title": {
+      "tr": "CATL, yedi yeni patent başvurusuyla katı hal batarya çalışmalarını ilerletiyor",
+      "en": "CATL advances solid-state battery development with seven new patent applications"
+    },
+    "body": {
+      "tr": [
+        "CarNewsChina'nın haberine göre CATL'nin üç patent başvurusu 15 Aralık'ta Çin'de yayımlandı; WIPO ise şirketin dört uluslararası patent başvurusunu 3 ve 10 Aralık'ta yayımlamıştı. Başvurular hem hücre yapısını hem de tekil bileşenlerin üretimini kapsıyor ve CATL'nin sülfür bazlı katı hal bataryasına odaklandığını gösteriyor.",
+        "Çin'deki üç başvurudan biri, katot ile elektrolit arasındaki temas sorununu hedefliyor: lityum geçiş metali oksit katot parçacıklarının çapı, sülfür elektrolit parçacıklarının en az 1,5 katı büyüklükte tutularak küçük elektrolit taneciklerinin büyük katot taneleri arasındaki boşlukları doldurması sağlanıyor; katot parçacıkları ayrıca istenmeyen kimyasal reaksiyonları sınırlamak için iki katmanlı koruyucu kaplamayla kaplanıyor. İkinci başvuru, iki katı elektrolit katmanı arasına yerleştirilen ince bir referans elektrotla hücre durumunu (elektrot potansiyeli ve iç empedans) sürekli izlemeyi hedefliyor; üçüncü başvuru ise beton güçlendirmesine benzetilen bir yöntemle, bağlayıcı ve yüzeyi değiştirilmiş fiberler ekleyerek katı elektrolit membranlarının çatlamaya karşı mekanik dayanımını artırıyor. Dört uluslararası başvuru ise lityum metal anot, katı elektrolit ve katot aktif malzeme üretim süreçlerini; ayrıca işlevi açıklanmayan galyum bazlı bir alaşımın üretimini kapsıyor.",
+        "CATL, sülfür bazlı katı hal bataryalarında hücre bazında yaklaşık 500 Wh/kg enerji yoğunluğu hedefliyor ve halen 20 Ah'lik test hücreleriyle çalışıyor; küçük ölçekli üretimi 2027'ye, geniş çaplı ticarileşmeyi ise 2030 civarına planlıyor. CEO Robin Zeng haziran ayında seri üretime geçişin hâlâ yıllar alacağını belirtmişti. Baş rakibi BYD de ağustosta katot ile katı elektrolit arasındaki temas sorununu hedefleyen altı patent başvurusu yapmış ve Çin medyasına göre 2027'de küçük ölçekli üretime geçmeyi planlıyor; CATL'nin Ar-Ge harcaması 2026'nın ilk yarısında yıllık bazda yüzde 12,7 artışla 11,38 milyar yuana (yaklaşık 1,58 milyar dolar) ulaştı."
+      ],
+      "en": [
+        "According to a CarNewsChina report, three of CATL's patent applications were published in China on December 15, while WIPO had already published four of the company's international applications on December 3 and 10. Together the filings cover both cell architecture and the production of individual components, and point to CATL's continued focus on a sulphide-based solid-state battery.",
+        "One of the Chinese filings targets the contact problem between cathode and electrolyte: it keeps the diameter of lithium transition-metal-oxide cathode particles at least 1.5 times that of the sulphide electrolyte particles, so the smaller electrolyte grains fill the gaps between the larger cathode particles, while a two-layer protective coating on the cathode particles limits unwanted chemical reactions with the electrolyte. A second filing places a thin reference electrode between two solid-electrolyte layers to continuously monitor cell state, such as electrode potential and internal impedance. A third filing, compared in the report to reinforcing concrete, adds a binder and surface-modified fibres to make solid-electrolyte membranes more resistant to cracking. The four international filings cover manufacturing processes for lithium-metal anodes, solid electrolytes and cathode active materials, plus a process for a gallium-based alloy whose role in the battery wasn't explained.",
+        "CATL is targeting a cell-level energy density of around 500 Wh/kg for its sulphide-based solid-state cells, currently working with 20 Ah test cells, and is aiming for small-scale production in 2027 with broader commercialization around 2030. CEO Robin Zeng said in June that mass production remains years away. Rival BYD filed six patent applications in August addressing the same cathode-electrolyte contact problem and, per Chinese media, is also targeting small-scale production in 2027; CATL's R&D spending rose 12.7% year-on-year in the first half of 2026 to 11.38 billion yuan (about $1.58 billion)."
+      ]
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lithium_Energy_Japan_LEV50_Rechargeable_Li-ion_battery_cell_in_Tokyo_Motor_Show_2011.jpg?width=960",
+      "author": "photo: Qurren (talk) Taken with Canon IXY 10S",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Lithium_Energy_Japan_LEV50_Rechargeable_Li-ion_battery_cell_in_Tokyo_Motor_Show_2011.jpg"
+    },
+    "date": {
+      "tr": "17 Ara",
+      "en": "Dec 17"
+    }
+  },
+  {
+    "id": "n78",
+    "cat": "commercial",
+    "published": "2026-12-17",
+    "readMin": 2,
+    "source": {
+      "name": "electrive.com",
+      "url": "https://www.electrive.com/2026/12/17/janus-electric-to-build-battery-swap-corridor-for-trucks-in-australia/"
+    },
+    "title": {
+      "tr": "Janus Electric, Avustralya'da kamyonlar için batarya değişim koridoru kuracak",
+      "en": "Janus Electric to build a battery-swap corridor for trucks in Australia"
+    },
+    "body": {
+      "tr": [
+        "Dizel kamyonları bataryalı elektrikliye dönüştüren Avustralyalı şirket Janus Electric, ülkenin Yenilenebilir Enerji Ajansı ARENA'dan 26,1 milyon Avustralya doları (yaklaşık 15,6 milyon euro) tutarında koşullu finansman onayı aldı. 60,4 milyon Avustralya dolarlık \"Battery Swap Network\" projesi kapsamında, Melbourne ile Newcastle arasındaki yaklaşık 1.030 kilometrelik bir güzergahta 50 dönüştürülmüş bataryalı elektrikli kamyon, on şarj/batarya değişim istasyonu ve 90 değiştirilebilir batarya devreye alınması planlanıyor; ARENA'nın onayı toplam bütçenin yaklaşık yarısını karşılayacak ve belirli aşamaların doğrulanmasına bağlı olarak kademeli şekilde ödenecek.",
+        "Şirket, kamyon dönüşümünü kiralama ve abonelik modelleriyle birleştirerek bölgesel nakliyecilerin, küçük filoların ve tek araç sahibi işletmecilerin peşin maliyetini azaltmayı hedefliyor. Her batarya değişim istasyonu dört batarya kapasiteli olacak, 500 kVA'lık bir şebeke bağlantısıyla çalışacak ve teorik olarak günde 18 batarya değişimine kadar destek verebilecek. Avustralya pilot uygulaması iki aşamada ilerleyecek: önce Goulburn ile Newcastle arasındaki hat bağlanacak, ardından ağ Melbourne'e kadar genişletilecek. Janus Electric geçtiğimiz yıl Kanadalı batarya üreticisi Electrovaya'yı tedarikçi olarak seçmişti.",
+        "Janus Electric Genel Müdürü ve CEO'su Ben Hutt, ARENA'nın desteğinden dolayı heyecanlı olduklarını ve bunun, şirketin son iki yıldır Avustralya karayollarında test ettiği batarya değişim modelinin güçlü bir teyidi olduğunu söyledi."
+      ],
+      "en": [
+        "Janus Electric, the Australian company that converts diesel trucks to battery-electric vehicles, has received conditional funding approval of AU$26.1 million (about €15.6 million) from the Australian Renewable Energy Agency (ARENA). The AU$60.4 million \"Battery Swap Network\" project plans to deploy 50 converted battery-electric trucks, ten charging and battery-swap stations, and 90 interchangeable batteries along a freight corridor of about 1,030 km between Melbourne and Newcastle; ARENA's funding would cover nearly half the total budget and is paid incrementally, tied to verified milestones.",
+        "The company pairs truck conversion with leasing and subscription models aimed at cutting upfront costs for regional hauliers, smaller fleets and owner-operators. Each battery-swap station is designed to hold four batteries, runs on a 500 kVA grid connection, and can theoretically support up to 18 swaps a day. The Australian pilot will roll out in two phases, first connecting Goulburn and Newcastle before extending the network to Melbourne. Janus Electric selected Canadian battery maker Electrovaya as its supplier last year.",
+        "Janus Electric Managing Director and CEO Ben Hutt said the company is thrilled with ARENA's support, calling it a strong endorsement of the battery-swap model it has been testing on Australian roads over the past two years."
+      ]
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Volvo_FM_Electric%2C_VCV_Australia%2C_Brisbane_South_Branch%2C_2023%2C_02.jpg?width=960",
+      "author": "Kgbo",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Volvo_FM_Electric%2C_VCV_Australia%2C_Brisbane_South_Branch%2C_2023%2C_02.jpg"
+    },
+    "date": {
+      "tr": "17 Ara",
+      "en": "Dec 17"
+    }
+  },
+  {
+    "id": "n81",
+    "cat": "battery",
+    "published": "2026-12-17",
+    "readMin": 2,
+    "source": {
+      "name": "electrive.com",
+      "url": "https://www.electrive.com/2026/12/17/tesa-and-trumpf-aim-to-reduce-rejection-rates-in-battery-cell-production/"
+    },
+    "title": {
+      "tr": "Tesa ve Trumpf, batarya hücresi üretiminde lazerle yapışkan bant sökme teknolojisi geliştiriyor",
+      "en": "Tesa and Trumpf develop laser-based adhesive-release process for battery cells"
+    },
+    "body": {
+      "tr": [
+        "Yapışkan bant üreticisi Tesa ile lazer teknolojisi şirketi Trumpf, batarya hücrelerinde kullanılan izolasyon bantlarının hem uygulanmasını hem de gerektiğinde sökülmesini kolaylaştıracak ortak bir süreç geliştiriyor. İşbirliğinin odağında, yapışkan bağın hedefe yönelik olarak çözülmesini sağlayan \"Debonding on Demand\" adlı teknoloji bulunuyor; bu sayede hücrelerin üretim sonrası işlenmesi basitleşecek, ayrıca yöntemin batarya onarımı ve geri dönüşümünde de kullanılabileceği belirtiliyor.",
+        "İki şirket, hücrelerin elektriksel izolasyonu için kullanılan yüksek performanslı yapışkan bantlarda lazeri hem bağı hazırlamak hem de bandı daha sonra sökmek için kullanıyor. Trumpf'un lazerleri, bant yapışmasını iyileştirmek üzere alüminyum yüzeyleri temizleyip ön işlemden geçiriyor; enerji temassız ve hassas biçimde aktarıldığından bant, hassas bileşenlere zarar vermeden sökülebiliyor. Tesa, otomotivde geliştirdiği bantların artık tek bir elektrikli araçta 130'dan fazla farklı uygulamada kullanılabildiğini aktarıyor.",
+        "Şirketler, yöntemin manuel işlemlere kıyasla işlem süresini ve maliyetini önemli ölçüde azaltabileceğini, hücre sarma hatalarından kaynaklanan fireyi de düşürebileceğini söylüyor; ancak somut bir tasarruf rakamı paylaşmıyor. İlk müşteri testleri başlamış durumda ve sonuçların Şubat 2027'de düzenlenecek EALA (European Automotive Laser Applications) konferansında sunulması planlanıyor."
+      ],
+      "en": [
+        "Adhesive tape maker Tesa and laser specialist Trumpf are jointly developing a process to make applying and removing insulating tapes on battery cells easier. At the center of the partnership is \"Debonding on Demand\" technology, which releases adhesive bonds on demand, simplifying post-production handling of cells and potentially enabling use in battery repair and recycling.",
+        "The two companies use laser technology on the high-performance insulating tapes applied to battery cells, both to prepare the bond and later to remove the tape. Trumpf's lasers clean and pre-treat aluminum surfaces to improve tape adhesion; because the energy is transferred precisely and without contact, tape can be removed without damaging sensitive components. Tesa says its automotive tapes are now used in more than 130 different applications within a single electric vehicle.",
+        "The companies say the method can significantly cut post-processing time and cost compared with manual methods, and reduce scrap from cell-wrapping errors, though no concrete savings figures were shared. Initial customer trials have begun, and results are expected to be presented at the EALA (European Automotive Laser Applications) conference in February 2027."
+      ]
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lithium-Ion_Cell_cylindric.JPG?width=960",
+      "author": "RudolfSimon",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Lithium-Ion_Cell_cylindric.JPG"
+    },
+    "date": {
+      "tr": "17 Ara",
+      "en": "Dec 17"
+    }
+  },
+  {
+    "id": "n84",
+    "cat": "charging",
+    "published": "2026-12-17",
+    "readMin": 2,
+    "source": {
+      "name": "electrive.com",
+      "url": "https://www.electrive.com/2026/12/17/voltera-adds-45-mw-of-charging-capacity-with-12-new-us-hubs/"
+    },
+    "title": {
+      "tr": "Voltera, ABD'de robotaksi filoları için 12 yeni şarj üssü açtı",
+      "en": "Voltera opens 12 new US charging hubs for robotaxi fleets"
+    },
+    "body": {
+      "tr": [
+        "ABD'li şarj sağlayıcısı Voltera, elektrikli ticari sürüş hizmeti ve robotaksi filoları için 2026 içinde 12 yeni şarj üssünü devreye aldı; bu üslerle ağa 400'den fazla şarj noktası ve 45 megavatın üzerinde kapasite eklendi. Şirketin ağı artık toplam 26 aktif tesis, 822 şarj noktası ve 86 megavatı aşan kapasiteye ulaştı.",
+        "Yeni tesisler Atlanta, Las Vegas ve Miami gibi şehirlerde açılırken, Los Angeles, San Francisco, New York ve Austin'deki mevcut varlık da genişletildi. Şimdiye dek açıklanan en büyük yeni tesis, Miami şehir merkezi ile havalimanına yakın konumdaki 79 noktalı hızlı şarj üssü; Las Vegas'ta Strip yakınında 50 noktalı, New York'ta Queens'te sürüş hizmeti sürücülerine yönelik 48 noktalı tesisler de açıldı.",
+        "Büyüme, Voltera'nın bu yıl Revel ile birleşmesinin ardından geldi; şirket bu birleşmenin coğrafi ayak izini ikiye katladığını belirtiyor. CEO Frank Reig, robotaksi hizmetini büyütmenin her şehirde doğru altyapıyı kurmaktan geçtiğini söylüyor."
+      ],
+      "en": [
+        "US charging provider Voltera brought 12 new hubs online in 2026 for electric ride-hailing and robotaxi fleets, adding more than 400 charging stalls and over 45 MW of capacity. Its network now totals 26 active sites, 822 stalls and more than 86 MW.",
+        "New sites opened in cities including Atlanta, Las Vegas and Miami, while existing locations in Los Angeles, San Francisco, New York and Austin were expanded. The largest new site disclosed is a 79-stall fast-charging hub near downtown Miami and the international airport; a 50-stall facility near the Las Vegas Strip and a 48-stall site in Queens, New York serving ride-hail drivers also opened.",
+        "The expansion follows Voltera's merger with Revel earlier this year, which the company says doubled its geographic footprint. CEO Frank Reig says scaling robotaxi service means getting the infrastructure right in every city."
+      ]
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chargepoint_DC_fast_charging_station_in_Billerica%2C_MA_June_2026_2.jpg?width=960",
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chargepoint_DC_fast_charging_station_in_Billerica%2C_MA_June_2026_2.jpg"
+    },
+    "date": {
+      "tr": "17 Ara",
+      "en": "Dec 17"
+    }
+  },
+  {
+    "id": "n86",
+    "cat": "commercial",
+    "published": "2026-12-17",
+    "readMin": 2,
+    "source": {
+      "name": "electrive.com",
+      "url": "https://www.electrive.com/2026/12/17/vietnam-kim-long-motor-starts-fulfilling-600-unit-e-bus-order-from-myanmar/"
+    },
+    "title": {
+      "tr": "Kim Long Motor, Myanmar'a 600 adetlik elektrikli otobüs siparişini teslim etmeye başladı",
+      "en": "Kim Long Motor begins fulfilling 600-unit e-bus order for Myanmar"
+    },
+    "body": {
+      "tr": [
+        "Vietnamlı elektrikli ticari araç üreticisi Kim Long Motor, Myanmar merkezli distribütör General Arr Mahn Thit (GAMT) için 600 adetlik elektrikli otobüs siparişinin sevkiyatına başladı. İlk parti dört farklı modelden oluşuyor: B30-EV, B40-EV, B60-EV ve B80-EV.",
+        "En küçük model B30-EV, 6,5 metre uzunluğunda, 130 kW motor ve BYD'nin FinDreams birimine ait 138,26 kWh'lik LFP bataryaya sahip; WLTP menzili 276,5 km. 59 kişilik B60-EV ise 245 kW motor, CATL üretimi 231,84 kWh'lik batarya ve 347,8 km WLTP menziliyle serinin en güçlü modeli. Şirket, gemi kapasitesi sıkıntısı yaşadığını belirterek 100 otobüslük bir sonraki partiyi 25 Aralık'tan önce sevk etmeyi, siparişin tamamını ise Ocak 2027 sonuna kadar teslim etmeyi hedefliyor.",
+        "Myanmar, Kim Long Motor için Tayland, Filipinler ve Kosta Rika'nın ardından girdiği en yeni ihracat pazarı oldu. Şirket Genel Müdürü Dao Viet Anh, GAMT ortaklığıyla gerçekleşen bu ihracat anlaşmasını Vietnam'da araştırılıp üretilen ürünleri dünyaya taşımada önemli bir kilometre taşı olarak nitelendirdi."
+      ],
+      "en": [
+        "Vietnamese electric commercial vehicle maker Kim Long Motor has started shipping e-buses under a 600-unit order for Myanmar-based distributor General Arr Mahn Thit (GAMT). The first batch includes four models: B30-EV, B40-EV, B60-EV and B80-EV.",
+        "The smallest, the B30-EV, is 6.5 meters long with a 130 kW motor and a 138.26 kWh LFP battery from BYD's FinDreams unit, giving a WLTP range of 276.5 km. The 59-seat B60-EV is the most powerful of the lineup, with a 245 kW motor, a 231.84 kWh CATL battery and a WLTP range of 347.8 km. Citing a shortage of shipping vessels, the company aims to load the next batch of 100 buses before December 25 and deliver the full order by the end of January 2027.",
+        "Myanmar is Kim Long Motor's newest export market, following Thailand, the Philippines and Costa Rica. General Director Dao Viet Anh called the export deal with GAMT a significant milestone in bringing Vietnamese-researched and manufactured products to the world."
+      ]
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Futa_City_Bus_-_Tuy%E1%BA%BFn_103_-_Kim_Long_B30EV.jpg?width=960",
+      "author": "Mrnhan16201",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Futa_City_Bus_-_Tuy%E1%BA%BFn_103_-_Kim_Long_B30EV.jpg"
+    },
+    "date": {
+      "tr": "17 Ara",
+      "en": "Dec 17"
+    }
+  },
+  {
+    "id": "n87",
+    "cat": "commercial",
+    "published": "2026-12-17",
+    "readMin": 2,
+    "source": {
+      "name": "electrive.com",
+      "url": "https://www.electrive.com/2026/12/17/green-sm-launches-electric-taxi-service-in-stockholm/"
+    },
+    "title": {
+      "tr": "Green SM, Stockholm'de elektrikli taksi hizmetine başladı",
+      "en": "Green SM launches electric taxi service in Stockholm"
+    },
+    "body": {
+      "tr": [
+        "Vietnam merkezli mobilite şirketi Green SM, İsveç'in başkenti Stockholm'de VinFast VF 6 elektrikli SUV'lerle tam elektrikli taksi hizmetini başlattı. İsveç, şirket için dünya genelinde 10'uncu, Avrupa'da ise Danimarka ve Hollanda'nın ardından üçüncü pazar oldu. Hizmet, beş günlük deneme sürecinin ardından 12 Aralık'ta resmen başladı ve gün boyu kesintisiz işletiliyor.",
+        "Yolcular hizmeti uygulama üzerinden rezerve edebiliyor ya da sokakta araç çevirebiliyor; ödemeler kart ve temassız yöntemlerle yapılabiliyor. Şirket, araçları kendisi işletiyor ve sürücüleri resmi sözleşmeyle istihdam ediyor; şarj, temizlik, bakım ve sigorta masraflarını üstleniyor. Sürücülere, 173,3 saatlik çalışma esasına göre aylık yaklaşık 27.830 İsveç kronu (yaklaşık 2.500 avro) garantili asgari gelir sağlanıyor.",
+        "Green SM, Vingroup bünyesinde yer alıyor ve kardeş şirketi VinFast'ın araçlarını kullanıyor. Şirket, Haziran 2026'da Kazakistan'a (Almatı), Ekim 2026'da ise ABD'ye (Los Angeles, VinFast VF 8 ile) giriş yapmıştı. İsveç ülke direktörü Tran Thi Thu Thuy, İsveç'e girişi Avrupa'daki genişlemede önemli bir kilometre taşı olarak nitelendirdi."
+      ],
+      "en": [
+        "Vietnam-based mobility company Green SM has launched an all-electric taxi service in Stockholm, Sweden, using VinFast VF 6 electric SUVs. Sweden is the company's 10th market worldwide and its third in Europe, after Denmark and the Netherlands. The service officially began on December 12 after a five-day trial and runs around the clock.",
+        "Passengers can book through the app or hail a car on the street, with card and contactless payment accepted. Green SM operates the vehicles itself and employs its drivers under formal contracts, covering charging, cleaning, maintenance and insurance. Drivers receive a guaranteed minimum income of about 27,830 Swedish kronor (roughly €2,500) per month, based on 173.3 working hours.",
+        "Green SM is part of Vingroup and uses vehicles from sister company VinFast. It entered Kazakhstan (Almaty) in June 2026 and the United States (Los Angeles, with VinFast VF 8 taxis) in October 2026. Sweden country director Tran Thi Thu Thuy called the Swedish launch an important milestone in the company's European expansion."
+      ]
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NewOne_-_red_electric_Suv_VinFast_VF_6.jpg?width=960",
+      "author": "Newone",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:NewOne_-_red_electric_Suv_VinFast_VF_6.jpg"
+    },
+    "date": {
+      "tr": "17 Ara",
+      "en": "Dec 17"
+    }
+  },
+  {
+    "id": "n74",
+    "cat": "battery",
+    "published": "2026-12-16",
+    "readMin": 2,
+    "source": {
+      "name": "electrive.com",
+      "url": "https://www.electrive.com/2026/12/16/china-installs-over-100-gwh-of-ev-batteries-for-the-first-time/"
+    },
+    "title": {
+      "tr": "Çin'de aylık elektrikli araç bataryası kurulumu ilk kez 100 GWh'i aştı",
+      "en": "China's monthly EV battery installations top 100 GWh for the first time"
+    },
+    "body": {
+      "tr": [
+        "Çin Otomotiv Bataryası İnovasyon İttifakı'nın (CABIA) verilerine göre Kasım 2026'da ülkede toplam 123,3 GWh'lik elektrikli araç bataryası kuruldu; bu, aylık kurulumun ilk kez 100 GWh sınırını aşması anlamına geliyor. Bir önceki rekor, yalnızca bir ay önce ekimde kaydedilen 99,4 GWh'di. Kurulumlar kasımda yıllık bazda yüzde 31,8 artarken, bu büyümenin büyük kısmı lityum demir fosfat (LFP) bataryalardan geldi; Çin ilk kez eylül 2024'te 50 GWh sınırını geçmişti.",
+        "Pazar payında CATL kasımda 52,44 GWh ile yüzde 42,74'lük payla liderliğini sürdürdü ve payını ekime göre 2,74 puan artırarak altı aylık gerileme eğilimini geçici olarak durdurdu; BYD ise 22,88 GWh ile yüzde 18,65 pay aldı, payı 2,71 puan düşse de hacmi yaklaşık yüzde 8 büyüdü. İki şirket birlikte kasımda yüzde 61,39'luk paya sahipken, bu oran kasım 2025'te yüzde 64,07 idi. LFP kurulumları kasımda 108,8 GWh'e ulaşarak tüm kimyasallar arasında tek bir ayda görülen en yüksek rakamı kırdı ve LFP payı rekor seviye olan yüzde 88,2'ye çıktı; NMC/NCA bataryaların kurulumu ise yüzde 23,1 düşüşle 14,0 GWh'e geriledi.",
+        "Ocak-kasım 2026 döneminde Çin'de toplam 798,9 GWh batarya kuruldu; bu rakam, 2025'in tamamındaki 769,7 GWh'lik toplamı şimdiden geçti. Kasımda üretim yüzde 49,6 artışla 263,7 GWh'e, ihracat ise ilk kez 50 GWh sınırını aşarak yüzde 65,2 artışla 53,2 GWh'e ulaştı. SNE Research'e göre CATL, BYD, Gotion, SVOLT, CALB ve EVE Energy, 2026'nın ilk dokuz ayında Çin dışındaki elektrikli araç batarya pazarının yüzde 56,4'ünü elinde tutarken, Fraunhofer ISI analizine göre Avrupa'da 2025'te yeni tescil edilen elektrikli araçların yüzde 37'si Çinli tedarikçilerin hücrelerini kullandı."
+      ],
+      "en": [
+        "According to data from the China Automotive Battery Innovation Alliance (CABIA), China installed a total of 123.3 GWh of EV batteries in November 2026, the first time monthly installations have topped 100 GWh. The previous record, 99.4 GWh, had been set just a month earlier in October. Installations grew 31.8% year-on-year in November, with most of the growth coming from lithium iron phosphate (LFP) batteries; China first crossed the 50 GWh mark in September 2024.",
+        "CATL kept its lead in November with 52.44 GWh and a 42.74% share, up 2.74 points from October, temporarily halting a six-month slide in its domestic market share. BYD came second with 22.88 GWh and an 18.65% share; its share fell 2.71 points even as its volume grew about 8%. Together the two held 61.39% of the market in November, down from 64.07% a year earlier. LFP installations reached 108.8 GWh in November, more than any chemistry has reached in a single month before, pushing LFP's share to a record 88.2%, while NMC/NCA installations fell 23.1% to 14.0 GWh.",
+        "Over January-November 2026, China installed 798.9 GWh of batteries in total, already surpassing the full-year 2025 figure of 769.7 GWh. Production rose 49.6% to 263.7 GWh in November, and exports topped 50 GWh for the first time, up 65.2% to 53.2 GWh. Per SNE Research, CATL, BYD, Gotion, SVOLT, CALB and EVE Energy together held 56.4% of the EV battery market outside China in the first nine months of 2026, while a Fraunhofer ISI analysis found that 37% of EVs newly registered in Europe in 2025 used cells from Chinese suppliers."
+      ]
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lithium-Ion_Battery_for_BMW_i3_-_SB-LiMotive_Cells.JPG?width=960",
+      "author": "RudolfSimon",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Lithium-Ion_Battery_for_BMW_i3_-_SB-LiMotive_Cells.JPG"
+    },
+    "date": {
+      "tr": "16 Ara",
+      "en": "Dec 16"
+    }
+  },
+  {
+    "id": "n77",
+    "cat": "software",
+    "published": "2026-12-15",
+    "readMin": 2,
+    "source": {
+      "name": "electrive.com",
+      "url": "https://www.electrive.com/2026/12/15/tesla-assisted-driving-set-to-gain-eu-wide-approval/"
+    },
+    "title": {
+      "tr": "Tesla'nın sürücü destek yazılımı AB genelinde onay almaya yaklaştı",
+      "en": "Tesla's driver-assistance software nears EU-wide approval"
+    },
+    "body": {
+      "tr": [
+        "Tesla'nın sürücü destek yazılımı Tesla Assisted Driving (TAD), AB genelinde onay almaya yaklaştı. AB üye devletleri, 15 Aralık'ta Motorlu Taşıtlar Teknik Komitesi'nde (TCMV) nitelikli çoğunlukla, Hollanda tip onay kurumu RDW'nin nisan 2026'da verdiği geçici onayın AB genelinde tanınması lehine oy kullandı; onay için en az 27 üye devletten 15'inin, AB nüfusunun en az yüzde 65'ini temsil ederek evet oyu vermesi gerekiyordu. Almanya Federal Ulaştırma Bakanlığı, Almanya'nın başvuruyu komitede onayladığını duyurdu. Olumlu oyun ardından Avrupa Komisyonu'nun ilgili uygulama kararını kabul etmesi bekleniyor; Reuters'e göre bu adım RDW'nin AB genelinde geçerli bir tip onayı verebilmesinin önünü açabilir.",
+        "TAD şu anda Belçika, Finlandiya ve İtalya dahil 12 AB üyesinde kullanılabiliyor; Reuters'e göre AB düzeyinde bir ret, bu ülkelerdeki mevcut ulusal onayları da geçersiz kılacaktı. Fransa ve İsveç daha önce güvenlik endişeleriyle itiraz etmiş, Almanya ise desteğini ayarlanabilir hız toleransına net bir sınır getirilmesi ve sistemin açıkça bir sürücü destek sistemi olarak tanımlanması şartına bağlamıştı; Federal Ulaştırma Bakanı Steffen Bilger bunu \"Alman uzlaşısı\" olarak nitelendirmişti. RDW kasımda ayarlanabilir hız toleransını yüzde 50'den en fazla yüzde 10'a indirme onayı vermiş, bu fonksiyonun her seyahat öncesi yeniden onaylanması şartı getirilmişti; Tesla ayrıca Avrupa için sürücü takibini sıkılaştırarak daha erken dikkat uyarıları eklemiş ve 130 km/s üzerinde sürücünün ellerinin direksiyonda kalmasını zorunlu kılmıştı. Fransa, kendi yol testleri ve Tesla'dan gelen ek taahhütlerin ardından aralık başında olumsuz tutumunu değiştirdi.",
+        "Reuters'e göre AB onayı, Tesla'yı sürücü destek sistemiyle otoyol dışında da eller serbest sürüşe izin veren ilk otomobil üreticisi yapacak; yine de sistem Seviye 2 bir sürücü destek sistemi olarak kalacak, sürücünün sistemi izlemeye ve müdahaleye hazır olmaya devam etmesi gerekecek ve tüm trafik kuralları geçerliliğini koruyacak. RDW onayı yalnızca Tesla'nın dördüncü nesil otomasyon donanımına (HW4/AI4) sahip araçları kapsıyor, eski HW3 donanımlı araçlar şimdilik kapsam dışında kalıyor. Tesla oyun ardından X.com'da yazılımın esasen hazır olduğunu, Avrupa Komisyonu onayı yayımlar yayımlamaz kullanıma sunulacağını açıkladı; yazılım İtalya'da aylık 99 euroluk abonelik olarak sunuluyor."
+      ],
+      "en": [
+        "Tesla's driver-assistance software, Tesla Assisted Driving (TAD), has moved a step closer to approval across the EU. On December 15, EU member states voted by qualified majority in the Technical Committee on Motor Vehicles (TCMV) to recognize EU-wide the provisional approval Dutch type-approval authority RDW granted in April 2026; the vote needed at least 15 of 27 member states, representing at least 65% of the EU's population. Germany's Federal Ministry of Transport said the country had approved Tesla's application in committee. Following the positive vote, the European Commission is expected to adopt a corresponding implementing act, which, per Reuters, could let RDW issue a type approval valid across the whole EU.",
+        "TAD is already available in twelve EU member states, including Belgium, Finland and Italy; per Reuters, a rejection at EU level would have invalidated those existing national approvals. France and Sweden had earlier raised safety objections, while Germany tied its support to a firm cap on the adjustable speed tolerance and an explicit classification as a driver-assistance system, something Federal Transport Minister Steffen Bilger called the \"German compromise.\" In November, RDW approved cutting the adjustable speed tolerance from 50% to a maximum of 10%, requiring the feature to be reconfirmed before every trip; Tesla also tightened driver monitoring for Europe, adding earlier inattention warnings and requiring hands on the wheel above 130 km/h. France dropped its initial objections in early December after its own road tests and further commitments from Tesla.",
+        "Per Reuters, EU approval would make Tesla the first automaker whose driver-assistance system allows hands-free driving across the EU, including off motorways; the system remains Level 2, so the driver must still monitor it and be ready to intervene, and all traffic rules continue to apply. RDW's approval covers only vehicles with Tesla's fourth-generation autonomy hardware (HW4/AI4), leaving older HW3 cars excluded for now. After the vote, Tesla said on X that the software is essentially ready and will roll out as soon as the European Commission publishes the approval; the software is offered as a €99-a-month subscription in Italy."
+      ]
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla_Autopilot_engaged_on_I-80_near_Lake_Tahoe.jpg?width=960",
+      "author": "Natecation",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tesla_Autopilot_engaged_on_I-80_near_Lake_Tahoe.jpg"
+    },
+    "date": {
+      "tr": "15 Ara",
+      "en": "Dec 15"
+    }
+  },
+  {
+    "id": "n76",
+    "cat": "charging",
+    "published": "2026-12-14",
+    "readMin": 2,
+    "source": {
+      "name": "electrive.com",
+      "url": "https://www.electrive.com/2026/12/14/munich-tenders-2650-charging-points/"
+    },
+    "title": {
+      "tr": "Münih, yıllar süren hukuki anlaşmazlığın ardından 2.650 şarj noktası için ihaleye çıktı",
+      "en": "After years of legal disputes, Munich tenders 2,650 charging points"
+    },
+    "body": {
+      "tr": [
+        "Almanya'nın Münih kenti, kamusal alanlarda şarj altyapısı kurulması için yeni bir ihale başlattı; ihale, Stadtwerke München'in (SWM) işlettiği yaklaşık 1.200 mevcut noktayı da içeren toplam 2.650 şarj noktasını kapsıyor. Konsesyonlar altı eşit büyüklükteki (442-448 nokta arasında) kısma bölünerek altı farklı operatöre verilecek; her operatör birden fazla kısma teklif verebilecek ama yalnızca birini kazanabilecek. Şehir yetkilileri bunun Almanya'daki en büyük belediye şarj ihalesi olduğunu, Hamburg'un 2.500 noktalık ihalesini geride bıraktığını belirtiyor.",
+        "Konsesyonlar 1 Temmuz 2027'de yürürlüğe girecek ve on yıl sürecek; bir ila dört yıl uzatma opsiyonu bulunuyor. İhale AC veya DC ayrımı yapmıyor, ancak şehrin ulaşım dairesi her nokta için en az 11 kW gücü hedef olarak belirliyor; ihale duyurusu operatörün nokta başına 50 kW'a kadar hem AC hem DC şarj cihazı kurabileceğini belirtiyor. SWM'nin işlettiği yaklaşık 1.200 noktanın hukuki dayanağı olan özel kullanım izinleri yalnızca haziran 2027'ye kadar geçerli; SWM yeni operatörlerle ekipmanı devralma konusunda anlaşamazsa bu istasyonların bir kısmını veya tamamını sökmek zorunda kalabilir.",
+        "Süreç, 2020'de başlatılan bir ihalenin 2023 sonbaharında Bavyera Kamu İhale Dairesi tarafından iptal edilmesi (istasyonların hizmet değil konsesyon olarak ihale edilmesi gerektiği gerekçesiyle) ve 2025'te başlatılan yeni sürecin şubat 2026'da Münih İdare Mahkemesi tarafından, şarj operatörü Qwello'nun açtığı dava sonucunda eksik bulunmasıyla uzayan yıllar süren bir anlaşmazlığın ardından geldi. İlgilenen operatörlerin başvuruları 18 Ocak 2027 saat 12.00'ye kadar yapması gerekiyor; şehir ardından dokuz uygun operatörü ilk teklif vermeye davet edecek ve konsesyonların 1 Temmuz 2027'ye kadar verilmesini hedefliyor. Ulaşımdan sorumlu Belediye Başkan Yardımcısı Mona Fuchs, bunun Münih için daha fazla e-mobilite ve daha iyi şarj kapsamına yönelik önemli bir adım olduğunu söyledi."
+      ],
+      "en": [
+        "The German city of Munich has launched a new tender for charging infrastructure on public land, covering a total of 2,650 charging points, including about 1,200 existing points currently run by municipal utility Stadtwerke München (SWM). The concessions are split into six similarly sized lots (442 to 448 points each) awarded to six different operators; any operator may bid for several lots but can win only one. City officials describe it as Germany's largest municipal charging tender to date, surpassing Hamburg's earlier tender for 2,500 points.",
+        "The concessions take effect on July 1, 2027 and run for ten years, with an option to extend by one to four years. The tender doesn't specify AC or DC, though the city's mobility department sets a target of at least 11 kW per point, and the announcement says operators may install both AC and DC chargers rated up to 50 kW per unit. The roughly 1,200 points currently run by SWM have operated under special-use permits valid only until June 2027; SWM may have to dismantle some or all of its stations if it can't agree with the new operators on taking over the equipment.",
+        "The tender follows a years-long saga: an earlier 2020 tender was revoked by Bavaria's Public Procurement Chamber in autumn 2023, on the grounds that the stations should have been tendered as concessions rather than services, and a new procurement process launched in 2025 was found deficient by the Munich Administrative Court in February 2026 following a lawsuit from charging provider Qwello. Interested operators must apply by 12:00 on January 18, 2027; the city will then invite nine qualifying operators to submit initial bids, aiming to award the concessions by July 1, 2027. Deputy Mayor for Mobility Mona Fuchs called it an important step toward more e-mobility and better charging coverage for Munich."
+      ]
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Solar_car_charger_near_BMW_headquarters_in_Munich%2C_Bayern.JPG?width=960",
+      "author": "Jiří Sedláček",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Solar_car_charger_near_BMW_headquarters_in_Munich%2C_Bayern.JPG"
+    },
+    "date": {
+      "tr": "14 Ara",
+      "en": "Dec 14"
+    }
+  },
+  {
     "id": "n68",
     "cat": "charging",
     "published": "2026-12-12",

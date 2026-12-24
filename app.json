@@ -1,27 +1,28 @@
 {
   "expo": {
-    "name": "Evrova",
+    "name": "Mobirota",
     "slug": "evrova",
-    "scheme": "evrova",
+    "scheme": "mobirota",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
     "backgroundColor": "#101827",
-    "splash": {
-      "image": "./assets/splash-icon.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#101827"
-    },
     "ios": {
       "supportsTablet": false,
       "bundleIdentifier": "com.tumurelsedrakiney.evrova",
       "infoPlist": {
         "UIBackgroundModes": [
-          "remote-notification",
           "remote-notification"
         ],
-        "ITSAppUsesNonExemptEncryption": false
+        "ITSAppUsesNonExemptEncryption": false,
+        "CFBundleAllowMixedLocalizations": true,
+        "LSApplicationQueriesSchemes": [
+          "comgooglemaps",
+          "yandexmaps",
+          "yandexnavi",
+          "waze"
+        ]
       }
     },
     "android": {
@@ -50,7 +51,18 @@
       [
         "expo-location",
         {
-          "locationWhenInUsePermission": "Yakınındaki şarj noktalarını göstermek için konumuna erişim gerekiyor."
+          "locationWhenInUsePermission": "Your location is needed to show charging points near you.",
+          "locationAlwaysAndWhenInUsePermission": false,
+          "locationAlwaysPermission": false
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#101827"
         }
       ]
     ],
@@ -59,6 +71,10 @@
         "projectId": "ed29df1c-b7f8-46d3-9c3d-70c0ca581491"
       }
     },
-    "owner": "tumurelsedrakiney"
+    "owner": "tumurelsedrakiney",
+    "locales": {
+      "tr": "./locales/tr.json",
+      "en": "./locales/en.json"
+    }
   }
 }
