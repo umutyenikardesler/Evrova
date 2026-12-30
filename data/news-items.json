@@ -1,5 +1,121 @@
 [
   {
+    "id": "n93",
+    "cat": "battery",
+    "published": "2026-12-30",
+    "readMin": 2,
+    "source": {
+      "name": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/30/leapmotor-signs-100-gwh-battery-deal-gotion/"
+    },
+    "images": [
+      "Karluna battery production line.jpg"
+    ],
+    "title": {
+      "tr": "Leapmotor ve Gotion, 3 yıllık 100 GWh'lik batarya anlaşması imzaladı",
+      "en": "Leapmotor and Gotion sign 3-year, 100 GWh battery deal"
+    },
+    "body": {
+      "tr": [
+        "Çinli elektrikli araç üreticisi Leapmotor ile batarya üreticisi Gotion High-tech, 29 Aralık'ta Nanjing'deki Gotion tesisinde üç yıllık, 100 GWh kapasiteli stratejik bir işbirliği anlaşması imzaladı. İmza töreni, Gotion'ın 100 milyonuncu güç bataryası hücresinin teslimatıyla aynı güne denk geldi; törene Leapmotor kurucusu ve CEO'su Zhu Jiangming ile Gotion yönetim kurulu başkanı Li Zhen katıldı.",
+        "İki şirket 2020'den beri çalışıyor; Gotion, 2021'de T03 mini modeliyle başlayan tedarikte bugüne kadar Leapmotor'a 50 GWh'den fazla lityum demir fosfat (LFP) hücre sağladı ve 700 binden fazla aracı güçlendirdi. Gotion yöneticisi Han Ning'e göre yeni 100 GWh'lik anlaşma 1,6-2 milyon araçlık üretime denk geliyor ve Leapmotor'un gelecekteki toplam batarya ihtiyacının yüzde 30-40'ını karşılayacak; bu da Gotion'ı otomobil üreticisinin hem tedarik payı hem de donattığı model sayısı bakımından en büyük batarya tedarikçisi yapıyor.",
+        "Şirketler ayrıca yarı katı hal ve tam katı hal bataryalar dahil yeni nesil ürünleri birlikte geliştirmeyi ve Avrupa, Afrika, Asya-Pasifik ile Amerika kıtalarına açılmayı planlıyor. Haberde, Leapmotor'un 28 Aralık'ta 2026 satış hedefi olan 1 milyon aracı önceden tamamladığı ve 2027 için yüzde 40 büyümeye karşılık gelen 1,4 milyon araçlık yeni bir hedef belirlediği, ayrıca CATL ile batarya değişim işbirliği için görüştüğü belirtiliyor."
+      ],
+      "en": [
+        "Chinese EV maker Leapmotor and battery supplier Gotion High-tech signed a three-year, 100 GWh strategic battery cooperation agreement on December 29 at Gotion's plant in Nanjing. The signing coincided with the delivery of Gotion's 100 millionth power battery cell; Leapmotor founder and CEO Zhu Jiangming and Gotion chairman Li Zhen attended the ceremony.",
+        "The two companies have worked together since 2020, with battery supply starting in 2021 on the T03 mini EV. Gotion has delivered more than 50 GWh of lithium iron phosphate (LFP) cells to Leapmotor so far, powering over 700,000 vehicles. Gotion executive Han Ning said the new 100 GWh deal is equivalent to 1.6-2 million vehicles and is expected to cover 30-40 percent of Leapmotor's future battery demand, making Gotion the automaker's largest battery supplier by both supply share and number of models equipped.",
+        "The companies also plan to jointly develop next-generation products, including hybrid solid-liquid and all-solid-state batteries, and to expand together into Europe, Africa, Asia-Pacific and the Americas. The report notes that Leapmotor hit its 2026 sales target of 1 million vehicles ahead of schedule on December 28 and has set a 2027 target of 1.4 million vehicles, about 40 percent growth, while also reportedly in talks with CATL on battery-swap cooperation."
+      ]
+    }
+  },
+  {
+    "id": "n94",
+    "cat": "charging",
+    "published": "2026-12-29",
+    "readMin": 2,
+    "source": {
+      "name": "electrive.com",
+      "url": "https://www.electrive.com/2026/12/29/eranovum-adopts-ampeco-charging-point-management-in-three-countries/"
+    },
+    "images": [
+      "Punto de recarga de vehículo electrico, Repsol, calle de Los Chulapos.jpg"
+    ],
+    "title": {
+      "tr": "İspanyol enerji şirketi Eranovum, şarj ağını Ampeco yazılımına taşıdı",
+      "en": "Spanish energy firm Eranovum moves its charging network onto Ampeco software"
+    },
+    "body": {
+      "tr": [
+        "Madrid merkezli enerji şirketi Eranovum, İspanya, Fransa ve Belçika'daki şarj ağını Sofya merkezli yazılım sağlayıcısı Ampeco'nun şarj noktası yönetim platformuna taşıdı. Üç ülkede 400 lokasyonda bulunan 1.500'den fazla şarj noktası artık ortak sistem üzerinden çalışıyor ve tamamı yenilenebilir enerjiyle besleniyor.",
+        "Geçiş sayesinde üç ülkede tek tip tarife, ortak marka uygulaması (İspanyolca, Fransızca ve İngilizce) ve şebeke bağlantısı sınırlı noktalarda mevcut gücü verimli kullanan dinamik yük yönetimi uygulanabiliyor. Eranovum CEO'su David Vallespín, sürücülerin öncelikle istedikleri her yerde şarj edebileceklerine güvenmeye ihtiyaç duyduğunu söyledi; şirket 5.000 yeni şarj noktası daha kurmayı planlıyor.",
+        "2019'da kurulan ve güneş enerjisi santrali geliştirmeden e-mobiliteye genişleyen Eranovum, Intermarché, Carrefour ve Bauhaus gibi perakende zincirleriyle 'varış noktası şarjı' stratejisi yürütüyor; Fransa'da Les Mousquetaires marketlerinde 900'den fazla lokasyon planlanıyor. Ampeco CEO'su Orlin Radev, yenilenebilir üretim ile elektrikli araç şarjının artık ayrı sektörler olmadığını vurguladı."
+      ],
+      "en": [
+        "Madrid-based energy company Eranovum has migrated its charging network across Spain, France and Belgium onto the charging-point management platform of Sofia-based software provider Ampeco. More than 1,500 charging points at 400 locations in the three countries now run on the shared system, all powered by renewable energy.",
+        "The move brings uniform tariffs, a shared-brand app available in Spanish, French and English, and dynamic load management at sites with limited grid capacity. Eranovum CEO David Vallespín said drivers above all need confidence that they can charge wherever and whenever they need to; the company plans to add 5,000 new charging points.",
+        "Founded in 2019 and originally a solar-power developer before expanding into e-mobility, Eranovum runs a 'destination charging' strategy with retail partners such as Intermarché, Carrefour and Bauhaus, with more than 900 planned locations at France's Les Mousquetaires supermarkets. Ampeco CEO Orlin Radev said renewable generation and EV charging are no longer separate industries."
+      ]
+    }
+  },
+  {
+    "id": "n95",
+    "cat": "commercial",
+    "published": "2026-12-29",
+    "readMin": 2,
+    "source": {
+      "name": "electrive.com",
+      "url": "https://www.electrive.com/2026/12/29/byd-introduces-flash-charging-to-its-electric-trucks/"
+    },
+    "images": [
+      "BYD E-Vali IAA Transportation 2026 (DSC8560).jpg"
+    ],
+    "title": {
+      "tr": "BYD, hafif ticari kamyonu T5'e Flash Charging hızlı şarj teknolojisini getirdi",
+      "en": "BYD brings Flash Charging ultra-fast charging to its T5 light truck"
+    },
+    "body": {
+      "tr": [
+        "BYD, hafif ticari kamyonu T5'in yeni bir versiyonuna ikinci nesil Blade Battery'nin ticari araç uyarlamasını ve 'Flash Charging' hızlı şarj desteğini ekledi. Üreticiye göre batarya oda sıcaklığında yüzde 10'dan 70'e 8 dakikada, yüzde 10'dan 97'ye yaklaşık 15 dakikada şarj olabiliyor; eksi 20 derecede yüzde 20'den 97'ye şarj 18 dakika sürüyor.",
+        "Araç 1.000 voltluk mimari ve bataryanın şasiye entegre edildiği Cell-to-Chassis yapısı kullanıyor; motor gücü yaklaşık 250 kW'a çıkıyor. Mevcut T5 EV'nin motor gücü 150 kW, batarya kapasitesi 82-132 kWh ve şarj hızı 2C seviyesinde kalıyor; BYD yeni versiyonun batarya kapasitesini ve menzilini henüz açıklamadı. Araç, Çin standardındaki hızlı şarj soketi sayesinde BYD'nin binek araçlarıyla aynı Flash Charger istasyonlarını (azami 1.500 kW) kullanabiliyor.",
+        "BYD'nin Çin'deki Flash Charging ağı 345 şehirde 31.014 soketten oluşuyor ve şirket 2026 sonuna kadar 20.000 istasyona ulaşmayı hedefliyor. Yeni T5 kurye, soğuk zincir lojistiği ve bölgesel taşımacılık segmentlerini hedefliyor; Kasım ayında Çin'de 3,5-6 ton sınıfı hafif kamyon satışlarının yüzde 50,92'si yeni enerjili araçlardan oluştu."
+      ],
+      "en": [
+        "BYD has added a commercial-vehicle version of its second-generation Blade Battery, along with 'Flash Charging' ultra-fast charging support, to a new variant of its T5 light truck. BYD says the battery charges from 10 to 70 percent in about eight minutes at room temperature, and from 10 to 97 percent in roughly 15 minutes; at -20°C, charging from 20 to 97 percent takes 18 minutes.",
+        "The truck uses a 1,000-volt architecture with Cell-to-Chassis integration, where the battery pack is built into the chassis, and peak output reaches about 250 kW. By comparison, the current T5 EV has a 150 kW motor, 82-132 kWh of battery capacity and 2C charging; BYD has not disclosed the new variant's capacity or range. Thanks to its Chinese-standard fast-charging port, the truck can use the same Flash Charger stations as BYD's passenger cars, rated up to 1,500 kW.",
+        "BYD's Flash Charging network in China already spans 31,014 connectors across 345 cities, and the company aims to reach 20,000 such stations by the end of 2026. The new T5 targets courier services, cold-chain logistics and regional freight; in November, new-energy vehicles made up 50.92 percent of light-truck (3.5-6 tonne) sales in China."
+      ]
+    }
+  },
+  {
+    "id": "n96",
+    "cat": "software",
+    "published": "2026-12-28",
+    "readMin": 2,
+    "source": {
+      "name": "donanimhaber.com",
+      "url": "https://www.donanimhaber.com/tesla-fsd-15-2-yayinlandi-araclar-artik-sesle-kontrol-ediliyor--214753"
+    },
+    "images": [
+      "Digital control screen Tesla Model 3 DCA 08 2018 0268.jpg"
+    ],
+    "title": {
+      "tr": "Tesla FSD 15.2 yayınlandı: Araçlar artık Grok ile sesle yönlendiriliyor",
+      "en": "Tesla rolls out FSD 15.2 with Grok voice control"
+    },
+    "body": {
+      "tr": [
+        "Tesla, 2026.44.25.15 yazılım sürümüyle FSD 15.2'yi yayınladı; güncelleme şimdilik yalnızca AI4 (HW4) donanımlı erken erişim programı araçlarını kapsıyor. Yapay zeka asistanı Grok üzerinden gelen sesli komutlarla sürücüler artık otonom sürüşü başlatabiliyor, navigasyon rotasını değiştirebiliyor (belirli bir otoyol çıkışını kullanmak veya bir caddede kalmak gibi), hız profilini ayarlayabiliyor ve seyahat sırasında durak ekleyip hedefi değiştirebiliyor.",
+        "'Tap to Go' adlı yeni özellikle sürücüler, Reality View ekranındaki bir noktaya dokunarak aracı park yerine, yol kenarında bir durma noktasına veya garajdan çıkışta bir alış noktasına yönlendirebiliyor; park sırasında 3D araç simgesi konumu gösteriyor ve dokunarak ileri ya da geri park arasında geçiş yapılabiliyor. Bu özellik yalnızca saatte 25 km'ye kadar hızlarda ve azami 40 km/s hız sınırlı yollarda çalışıyor.",
+        "Reality View görüntüleme gecikmesi FSD 15.0.1'deki 501 milisaniyeden FSD 15.2'de 409 milisaniyeye indi; bu, ilk FSD 15 sürümüne göre yaklaşık yüzde 18'lik bir iyileşmeye denk geliyor. Tabela, şerit çizgileri, sokak lambaları, benzin istasyonu tabelaları ve bina detayları gibi görsel unsurların netliği de arttı."
+      ],
+      "en": [
+        "Tesla has rolled out FSD 15.2, software version 2026.44.25.15, for now limited to Early Access Program vehicles with AI4 (HW4) hardware. Through voice commands routed via the Grok AI assistant, drivers can now start autonomous driving, change the navigation route (for example take a specific highway exit or stay on a given street), adjust the speed profile, and add a stop or change the destination mid-trip.",
+        "A new 'Tap to Go' feature lets drivers tap a point on the Reality View screen to send the car to a parking spot, a roadside stopping point, or a pickup point when leaving a garage. While parking, a 3D car icon shows the spot and orientation, and tapping it switches between front-in and reverse-in parking. Tap to Go only works up to 25 km/h and on roads with a speed limit of 40 km/h or lower.",
+        "Reality View display latency dropped from 501 milliseconds in FSD 15.0.1 to 409 milliseconds in FSD 15.2, roughly an 18 percent improvement over the first FSD 15 release. Visual clarity also improved for road signs, lane lines, street lights, fuel station signs and building details."
+      ]
+    }
+  },
+  {
     "id": "n88",
     "cat": "battery",
     "published": "2026-12-23",

@@ -47,3 +47,4 @@ yarn-error.*
 google-services.json
 GoogleService-Info.plist
 serviceAccount.json
+app-review-account.json

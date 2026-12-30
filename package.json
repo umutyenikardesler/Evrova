@@ -47,6 +47,8 @@
     "typecheck": "tsc --noEmit",
     "seed": "node scripts/seed.mjs",
     "icons": "node scripts/build-icons.mjs",
+    "store-assets": "node scripts/build-store-assets.mjs",
+    "store-screenshots": "node scripts/build-store-screenshots.mjs",
     "prices": "node scripts/update-prices.mjs",
     "seed:news": "node scripts/seed.mjs --news-only",
     "news:build": "node scripts/fetch-news-images.mjs && node scripts/news-build.mjs",
