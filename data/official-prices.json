@@ -845,6 +845,10 @@
       "price": 6040000,
       "src": "hyundai.com/tr/tr/satis/fiyat-listesi.html (13.12.2026; azami kampanyalı satış fiyatı; değişmedi)"
     },
+    "kgm-torres-evx-73-4-kwh-agustos": {
+      "price": 2474830,
+      "src": "ssangyong.com.tr/torres-evx ve ssangyong.com.tr/fiyat-listesi (KGM Türkiye hâlâ ssangyong.com.tr alan adında; 13.12.2026; ÖTV+KDV dahil, MTV/sigorta/tescil hariç; tek versiyon \"4x2 Panoramik Cam Tavanlı (Telematik Uzaktan Erişimli)\"; ÖNCEKİ 2.487.420'den -%0,5)"
+    },
     "kia-ev2-cool-107-8-kw": {
       "price": 1819000,
       "src": "kia.com/tr/modeller/ev2/fiyat-listesi.html (Aralık 2026 fiyat listesi, 01.12.2026'dan itibaren geçerli; tavsiye fiyat, kampanyalı 1.749.000; değişmedi)"
@@ -980,10 +984,168 @@
     "togg-t10x-v2-rwd-uzun-menzil": {
       "price": 2411000,
       "src": "togg.com.tr/en/price-list (13.12.2026 kontrol edildi; değişmedi)"
+    }
+  },
+  "2027-01": {
+    "byd-seal-excellence": {
+      "price": 4089000,
+      "src": "bydauto.com.tr/fiyat-listesi — \"BYD SEAL 390 kW AWD Excellence\" tavsiye edilen liste fiyatı 4.089.000 TL, kontrol: 2027-01-01"
+    },
+    "byd-tang-flagship": {
+      "price": 5430000,
+      "src": "bydauto.com.tr/fiyat-listesi — \"BYD TANG 380 kW AWD Flagship\" tavsiye edilen liste fiyatı 5.430.000 TL, kontrol: 2027-01-01"
+    },
+    "citroen-ami-6-kw": {
+      "price": 605000,
+      "src": "talep.citroen.com.tr/fiyat-listesi/arac/ami — 'Ami (MY2026)' Tavsiye Edilen Anahtar Teslim Fiyatı; kontrol: 2027-01-01"
+    },
+    "citroen-ami-sunrise-6-kw": {
+      "price": 645000,
+      "src": "talep.citroen.com.tr/fiyat-listesi/arac/ami — 'Ami Sunrise (MY2026)' Tavsiye Edilen Anahtar Teslim Fiyatı; kontrol: 2027-01-01"
+    },
+    "citroen-ami-sunset-6-kw": {
+      "price": 645000,
+      "src": "talep.citroen.com.tr/fiyat-listesi/arac/ami — 'Ami Sunset (MY2026)' Tavsiye Edilen Anahtar Teslim Fiyatı; kontrol: 2027-01-01"
+    },
+    "citroen-e-c3-83-kw-max": {
+      "price": 1740000,
+      "src": "talep.citroen.com.tr/fiyat-listesi/arac/yeni-ec3 — '83 kW Max (MY2026)' Tavsiye Edilen Anahtar Teslim Fiyatı; kontrol: 2027-01-01"
+    },
+    "citroen-e-c3-aircross-83-kw-collection-uzun-menzil": {
+      "price": 1990000,
+      "src": "talep.citroen.com.tr/fiyat-listesi/arac/e-c3-aircross — 'Uzun Menzil, Collection' Tavsiye Edilen Anahtar Teslim Fiyatı; kontrol: 2027-01-01"
+    },
+    "citroen-e-c3-aircross-83-kw-max-standart-menzil": {
+      "price": 1875000,
+      "src": "talep.citroen.com.tr/fiyat-listesi/arac/e-c3-aircross — 'Standart Menzil, 83 kW, Max' Tavsiye Edilen Anahtar Teslim Fiyatı; kontrol: 2027-01-01"
+    },
+    "citroen-e-c3-aircross-83-kw-max-uzun-menzil": {
+      "price": 2020000,
+      "src": "talep.citroen.com.tr/fiyat-listesi/arac/e-c3-aircross — 'Uzun Menzil, Max' Tavsiye Edilen Anahtar Teslim Fiyatı; kontrol: 2027-01-01"
+    },
+    "citroen-e-c4-115-kw-max": {
+      "price": 2375000,
+      "src": "talep.citroen.com.tr/fiyat-listesi/arac/e-c4 — 'Max (115 kW, MY2026)' Tavsiye Edilen Anahtar Teslim Fiyatı; kontrol: 2027-01-01"
+    },
+    "citroen-e-c4-x-115-kw-max": {
+      "price": 2340000,
+      "src": "talep.citroen.com.tr/fiyat-listesi/arac/e-c4x — 'Max (115 kW, MY2026)' Tavsiye Edilen Anahtar Teslim Fiyatı; kontrol: 2027-01-01"
+    },
+    "fiat-e-doblo-cargo": {
+      "price": 2116900,
+      "src": "talep.fiat.com.tr Ticari Araç Fiyat Listesi (Doblo/E-Doblo Cargo sayfası) -- arama motoru snippet'i ile görüldü (Maxi 50 kWh 100 kW versiyonu, 2026 model yılı, nakit kampanyalı); doğrudan WebFetch/tarayıcı ile sayfa JS tabanlı SPA olduğu için açılamadı. 2027-01-01 kontrol edildi."
+    },
+    "fiat-grande-panda-la-prima-44-kwh": {
+      "price": 1609900,
+      "src": "fiat.com.tr/kampanyalar/satis/grande-panda-pozitif-enerji-her-anda (arama motoru snippet'iyle görüldü, WebFetch doğrudan erişimde 403 döndürdü); çapraz kontrol: kampanya.fiat.com.tr resmi PDF fiyat listesi (MAYIS 2026) taban fiyatı 1.584.900 TL. 2027-01-01 kontrol edildi."
+    },
+    "horwin-ek3-extended": {
+      "price": 199900,
+      "src": "https://www.isotlarmotor.com/fiyatlistesi/ — 'EK3 Extended 2 batt' satırı, 199.900 TL (KDV+ÖTV dahil, peşin fiyat), liste 1 Aralık 2026'dan itibaren geçerli — kontrol tarihi 1 Ocak 2027"
+    },
+    "horwin-ek3-standart": {
+      "price": 149900,
+      "src": "https://www.isotlarmotor.com/fiyatlistesi/ — 'EK3 Standart 1 batt' satırı, 149.900 TL (KDV+ÖTV dahil, peşin fiyat), liste 1 Aralık 2026'dan itibaren geçerli — kontrol tarihi 1 Ocak 2027"
+    },
+    "horwin-sk3-extended": {
+      "price": 189900,
+      "src": "https://www.isotlarmotor.com/fiyatlistesi/ — 'SK3 Extended 2 batt' satırı, 189.900 TL (KDV+ÖTV dahil, peşin fiyat), liste 1 Aralık 2026'dan itibaren geçerli — kontrol tarihi 1 Ocak 2027"
+    },
+    "horwin-sk3-plus-extended": {
+      "price": 199900,
+      "src": "https://www.isotlarmotor.com/fiyatlistesi/ — 'SK3 PLUS Extended 2 batt' satırı, 199.900 TL (KDV+ÖTV dahil, peşin fiyat), liste 1 Aralık 2026'dan itibaren geçerli — kontrol tarihi 1 Ocak 2027"
+    },
+    "horwin-sk3-standart": {
+      "price": 119900,
+      "src": "https://www.isotlarmotor.com/fiyatlistesi/ — 'SK3 Standart 1 batt' satırı, 119.900 TL (KDV+ÖTV dahil, peşin fiyat), liste 1 Aralık 2026'dan itibaren geçerli — kontrol tarihi 1 Ocak 2027"
+    },
+    "hyundai-ioniq-3-select-standart-menzil-107-8-kw-ekim": {
+      "price": 1799000,
+      "src": "hyundai.com/tr/tr/satis/fiyat-listesi.html — 'IONIQ 3 (yerli üretim) Select Standart Menzil 1.799.000 TL'den başlıyor' (azami kampanyalı satış fiyatı). Kontrol: 2027-01-01."
+    },
+    "hyundai-ioniq-5-dynamic-vision-roof-125-kw-4x2": {
+      "price": 3350000,
+      "src": "hyundai.com/tr/tr/satis/fiyat-listesi.html — 'IONIQ 5 Dynamic Vision Roof 125 kW 4x2 modeli 3.350.000 TL'den başlıyor' (azami kampanyalı satış fiyatı). Kontrol: 2027-01-01."
+    },
+    "hyundai-ioniq-6-advance-125-kw-standart-menzil": {
+      "price": 3243000,
+      "src": "hyundai.com/tr/tr/satis/fiyat-listesi.html — 'Yeni IONIQ 6 Advance 125 kW 4X2 modeli 3.243.000 TL'den başlıyor' (azami kampanyalı satış fiyatı); ioniq6/donanimlar.html karşılaştırma tablosu 'Advance 4x2 (Standart Menzil)' olarak doğruluyor. Kontrol: 2027-01-01."
+    },
+    "hyundai-ioniq-9-progressive-160-kw-4x2": {
+      "price": 6040000,
+      "src": "hyundai.com/tr/tr/satis/fiyat-listesi.html — 'IONIQ 9 Progressive 160 kW 4X2 modeli 6.040.000 TL'den başlıyor' (azami kampanyalı satış fiyatı); ioniq9.html sayfası da aynı başlangıç fiyatını gösteriyor. Kontrol: 2027-01-01."
     },
     "kgm-torres-evx-73-4-kwh-agustos": {
       "price": 2474830,
-      "src": "ssangyong.com.tr/torres-evx ve ssangyong.com.tr/fiyat-listesi (KGM Türkiye hâlâ ssangyong.com.tr alan adında; 13.12.2026; ÖTV+KDV dahil, MTV/sigorta/tescil hariç; tek versiyon \"4x2 Panoramik Cam Tavanlı (Telematik Uzaktan Erişimli)\"; ÖNCEKİ 2.487.420'den -%0,5)"
+      "src": "ssangyong.com.tr/fiyat-listesi - 'Torres EVX 4X2 Panoramik Cam Tavanlı (Telematik Uzaktan Erişimli)' satırı, 2026 model tavsiye edilen liste fiyatı 2.474.830 TL - kontrol 2027-01-01"
+    },
+    "kia-ev2-cool-107-8-kw": {
+      "price": 1819000,
+      "src": "kia.com/tr/modeller/ev2/fiyat-listesi.html - 'Cool - Elektrikli 107,8' satırı, anahtar teslim 1.819.000 TL (kampanyalı 1.749.000 TL) - kontrol 2027-01-01"
+    },
+    "kia-ev3-cool-150-kw-uzun-menzil": {
+      "price": 2450000,
+      "src": "kia.com/tr/modeller/ev3/fiyat-listesi.html - 'Cool Long Range - Elektrikli' satırı, anahtar teslim 2.450.000 TL - kontrol 2027-01-01"
+    },
+    "kia-ev6-elegance-standart-menzil-125-kw-4x2": {
+      "price": 3790000,
+      "src": "kia.com/tr/modeller/ev6/fiyat-listesi.html - 'Elegance - Elektrikli 125 kW' satırı, anahtar teslim 3.790.000 TL - kontrol 2027-01-01"
+    },
+    "kia-ev9-prestige-149-kw-7-koltuk": {
+      "price": 6540000,
+      "src": "kia.com/tr/modeller/ev9/fiyat-listesi.html - 'Prestige - Elektrikli, Otomatik 7 Koltuk' satırı, anahtar teslim 6.540.000 TL (kampanyalı 6.390.000 TL) - kontrol 2027-01-01"
+    },
+    "kia-niro-ev-elegance-150-kw": {
+      "price": 2299000,
+      "src": "kia.com/tr/modeller/niro-ev/fiyat-listesi.html - 'Elegance - Elektrikli 150 kW Otomatik' satırı, anahtar teslim 2.299.000 TL - kontrol 2027-01-01"
+    },
+    "mercedes-benz-eqe-280-amg": {
+      "price": 6292000,
+      "src": "fiyat.mercedes-benz.com.tr/model/eqe/fiyat — \"EQE 280 AMG\" satış fiyatı 6.292.000 TL (%55 ÖTV), sayfa güncelleme tarihi 1.10.2026, kontrol: 2027-01-01"
+    },
+    "mercedes-benz-eqe-350-4matic-amg": {
+      "price": 7188000,
+      "src": "fiyat.mercedes-benz.com.tr/model/eqe/fiyat — \"EQE 350 4MATIC AMG\" satış fiyatı 7.188.000 TL (%75 ÖTV), sayfa güncelleme tarihi 1.10.2026, kontrol: 2027-01-01"
+    },
+    "mercedes-benz-g-580-heritage": {
+      "price": 15715000,
+      "src": "fiyat.mercedes-benz.com.tr/model/g-serisi/fiyat/2026 — \"G 580 Heritage\" satış fiyatı 15.715.000 TL (%75 ÖTV), sayfa güncelleme tarihi 1.10.2026, kontrol: 2027-01-01"
+    },
+    "togg-t10f-v1-rwd-standart-menzil": {
+      "price": 1884980,
+      "src": "togg.com.tr/en/t10f-price-list — T10F V1 RWD Standard Range, sayfada \"valid from 15/06/2026\" notu var; kontrol tarihi: 2027-01-01"
+    },
+    "togg-t10f-v1-rwd-uzun-menzil": {
+      "price": 2195600,
+      "src": "togg.com.tr/en/t10f-price-list — T10F V1 RWD Long Range; kontrol tarihi: 2027-01-01"
+    },
+    "togg-t10f-v2-4more": {
+      "price": 3217937,
+      "src": "togg.com.tr/en/t10f-price-list — T10F V2 4More; kontrol tarihi: 2027-01-01"
+    },
+    "togg-t10f-v2-rwd-uzun-menzil": {
+      "price": 2370930,
+      "src": "togg.com.tr/en/t10f-price-list — T10F V2 RWD Long Range; kontrol tarihi: 2027-01-01"
+    },
+    "togg-t10x-std": {
+      "price": 1909048,
+      "src": "togg.com.tr/en/price-list — T10X V1 RWD Standard Range, sayfada \"Prices are valid from 15/06/2026\" notu var; kontrol tarihi: 2027-01-01"
+    },
+    "togg-t10x-v1-rwd-uzun-menzil": {
+      "price": 2219668,
+      "src": "togg.com.tr/en/price-list — T10X V1 RWD Long Range; kontrol tarihi: 2027-01-01"
+    },
+    "togg-t10x-v2-4more-obsidiyen": {
+      "price": 3218137,
+      "src": "togg.com.tr/en/price-list — T10X V2 4More Obsidian; kontrol tarihi: 2027-01-01"
+    },
+    "togg-t10x-v2-rwd-uzun-menzil": {
+      "price": 2411000,
+      "src": "togg.com.tr/en/price-list — T10X V2 RWD Long Range; kontrol tarihi: 2027-01-01"
+    },
+    "yamaha-neo-s-cift-bataryali": {
+      "price": 149500,
+      "src": "https://tr-yamaha-motor.com/fiyat-listesi/road-price-list.html — 'Urban Mobility - Elektrikli' kategorisinde 'NEO's Çift Bataryalı (2024)', KDV ve ÖTV dahil — kontrol tarihi 1 Ocak 2027"
     }
   }
 }
